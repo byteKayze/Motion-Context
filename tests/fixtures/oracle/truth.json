@@ -1,0 +1,809 @@
+{
+  "tween": {
+    "codec": "FFV1 lossless",
+    "frame_count": 96,
+    "fps": 24,
+    "curve": [
+      0.22,
+      1,
+      0.36,
+      1
+    ],
+    "pts_max_error_us": 333,
+    "frames": [
+      {
+        "frame": 0,
+        "timestamp_us": 0,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 1,
+        "timestamp_us": 41667,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 2,
+        "timestamp_us": 83333,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 3,
+        "timestamp_us": 125000,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 4,
+        "timestamp_us": 166667,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 5,
+        "timestamp_us": 208333,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 6,
+        "timestamp_us": 250000,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 7,
+        "timestamp_us": 291667,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 8,
+        "timestamp_us": 333333,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 9,
+        "timestamp_us": 375000,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 10,
+        "timestamp_us": 416667,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 11,
+        "timestamp_us": 458333,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 12,
+        "timestamp_us": 500000,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": true
+      },
+      {
+        "frame": 13,
+        "timestamp_us": 541667,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 14,
+        "timestamp_us": 583333,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 15,
+        "timestamp_us": 625000,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 16,
+        "timestamp_us": 666667,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 17,
+        "timestamp_us": 708333,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 18,
+        "timestamp_us": 750000,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 19,
+        "timestamp_us": 791667,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 20,
+        "timestamp_us": 833333,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 21,
+        "timestamp_us": 875000,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 22,
+        "timestamp_us": 916667,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 23,
+        "timestamp_us": 958333,
+        "cx": 40,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 24,
+        "timestamp_us": 1000000,
+        "cx": 40,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 25,
+        "timestamp_us": 1041667,
+        "cx": 63,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 26,
+        "timestamp_us": 1083333,
+        "cx": 84,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 27,
+        "timestamp_us": 1125000,
+        "cx": 105,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 28,
+        "timestamp_us": 1166667,
+        "cx": 124,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 29,
+        "timestamp_us": 1208333,
+        "cx": 141,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 30,
+        "timestamp_us": 1250000,
+        "cx": 158,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 31,
+        "timestamp_us": 1291667,
+        "cx": 172,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 32,
+        "timestamp_us": 1333333,
+        "cx": 186,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 33,
+        "timestamp_us": 1375000,
+        "cx": 197,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 34,
+        "timestamp_us": 1416667,
+        "cx": 208,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 35,
+        "timestamp_us": 1458333,
+        "cx": 217,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 36,
+        "timestamp_us": 1500000,
+        "cx": 226,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 37,
+        "timestamp_us": 1541667,
+        "cx": 233,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 38,
+        "timestamp_us": 1583333,
+        "cx": 239,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 39,
+        "timestamp_us": 1625000,
+        "cx": 245,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 40,
+        "timestamp_us": 1666667,
+        "cx": 250,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 41,
+        "timestamp_us": 1708333,
+        "cx": 254,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 42,
+        "timestamp_us": 1750000,
+        "cx": 258,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 43,
+        "timestamp_us": 1791667,
+        "cx": 261,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 44,
+        "timestamp_us": 1833333,
+        "cx": 264,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 45,
+        "timestamp_us": 1875000,
+        "cx": 266,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 46,
+        "timestamp_us": 1916667,
+        "cx": 268,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 47,
+        "timestamp_us": 1958333,
+        "cx": 270,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 48,
+        "timestamp_us": 2000000,
+        "cx": 271,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 49,
+        "timestamp_us": 2041667,
+        "cx": 273,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 50,
+        "timestamp_us": 2083333,
+        "cx": 274,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 51,
+        "timestamp_us": 2125000,
+        "cx": 275,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 52,
+        "timestamp_us": 2166667,
+        "cx": 276,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 53,
+        "timestamp_us": 2208333,
+        "cx": 277,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 54,
+        "timestamp_us": 2250000,
+        "cx": 277,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 55,
+        "timestamp_us": 2291667,
+        "cx": 278,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 56,
+        "timestamp_us": 2333333,
+        "cx": 278,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 57,
+        "timestamp_us": 2375000,
+        "cx": 279,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 58,
+        "timestamp_us": 2416667,
+        "cx": 279,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 59,
+        "timestamp_us": 2458333,
+        "cx": 279,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 60,
+        "timestamp_us": 2500000,
+        "cx": 279,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 61,
+        "timestamp_us": 2541667,
+        "cx": 280,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 62,
+        "timestamp_us": 2583333,
+        "cx": 280,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 63,
+        "timestamp_us": 2625000,
+        "cx": 280,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 64,
+        "timestamp_us": 2666667,
+        "cx": 280,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 65,
+        "timestamp_us": 2708333,
+        "cx": 280,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 66,
+        "timestamp_us": 2750000,
+        "cx": 280,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 67,
+        "timestamp_us": 2791667,
+        "cx": 280,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 68,
+        "timestamp_us": 2833333,
+        "cx": 280,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 69,
+        "timestamp_us": 2875000,
+        "cx": 280,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 70,
+        "timestamp_us": 2916667,
+        "cx": 280,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 71,
+        "timestamp_us": 2958333,
+        "cx": 280,
+        "cy": 90,
+        "phase": "tween",
+        "flash": false
+      },
+      {
+        "frame": 72,
+        "timestamp_us": 3000000,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 73,
+        "timestamp_us": 3041667,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 74,
+        "timestamp_us": 3083333,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 75,
+        "timestamp_us": 3125000,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 76,
+        "timestamp_us": 3166667,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 77,
+        "timestamp_us": 3208333,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 78,
+        "timestamp_us": 3250000,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 79,
+        "timestamp_us": 3291667,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 80,
+        "timestamp_us": 3333333,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 81,
+        "timestamp_us": 3375000,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 82,
+        "timestamp_us": 3416667,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 83,
+        "timestamp_us": 3458333,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 84,
+        "timestamp_us": 3500000,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 85,
+        "timestamp_us": 3541667,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 86,
+        "timestamp_us": 3583333,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 87,
+        "timestamp_us": 3625000,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 88,
+        "timestamp_us": 3666667,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 89,
+        "timestamp_us": 3708333,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 90,
+        "timestamp_us": 3750000,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 91,
+        "timestamp_us": 3791667,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 92,
+        "timestamp_us": 3833333,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 93,
+        "timestamp_us": 3875000,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 94,
+        "timestamp_us": 3916667,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      },
+      {
+        "frame": 95,
+        "timestamp_us": 3958333,
+        "cx": 280,
+        "cy": 90,
+        "phase": "hold",
+        "flash": false
+      }
+    ],
+    "audio_impulse_sample_indices": [
+      24000,
+      48000,
+      144000
+    ],
+    "audio_hz": 48000,
+    "intentional_flash_frame": 12
+  },
+  "vfr": {
+    "pts_us": [
+      0,
+      40000,
+      160000,
+      240000,
+      480000,
+      520000
+    ],
+    "frame_count": 6,
+    "interval_us": [
+      40000,
+      120000,
+      80000,
+      240000,
+      40000
+    ]
+  }
+}

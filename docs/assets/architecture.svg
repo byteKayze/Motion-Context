@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="420" viewBox="0 0 1320 420" role="img">
+<title>Motion Context local evidence pipeline</title>
+<rect width="1320" height="420" rx="20" fill="#F3EEE3"/>
+<g font-family="system-ui, sans-serif" fill="#151A2B">
+<text x="54" y="58" font-size="24" font-weight="700">LOCAL WORKSPACE · NO REQUIRED INFERENCE API</text>
+<path d="M56 82 H1264" stroke="#151A2B" stroke-opacity=".22"/>
+<g stroke="#151A2B" stroke-width="2" fill="none">
+<path d="M294 204 H352 M609 204 H665 M918 204 H974"/>
+<path d="M340 197 L352 204 L340 211 M653 197 L665 204 L653 211 M962 197 L974 204 L962 211"/>
+</g>
+<rect x="54" y="144" width="240" height="120" rx="13" fill="#E4DDD2"/>
+<rect x="352" y="144" width="257" height="120" rx="13" fill="#2449DF"/>
+<rect x="665" y="144" width="253" height="120" rx="13" fill="#E4DDD2"/>
+<rect x="974" y="144" width="290" height="120" rx="13" fill="#E4DDD2"/>
+<g font-size="24" font-weight="700">
+<text x="76" y="192">AI client</text><text x="374" y="192" fill="#F3EEE3">Rust MCP</text>
+<text x="687" y="192">Timeline</text><text x="996" y="192">Render + verify</text>
+</g>
+<g font-size="18">
+<text x="76" y="227">MCP / stdio</text><text x="374" y="227" fill="#F3EEE3">Frames · PTS · evidence</text>
+<text x="687" y="227">Layers · keys · curves</text><text x="996" y="227">Local decode &amp; export</text>
+</g>
+<path d="M1119 264 V313 H482 V265" stroke="#2449DF" stroke-width="2.5" fill="none" stroke-dasharray="7 5"/>
+<path d="M474 277 L482 265 L490 277" fill="none" stroke="#2449DF" stroke-width="2.5"/>
+<circle cx="482" cy="313" r="5" fill="#F46842"/>
+<text x="800" y="350" font-size="18" text-anchor="middle" fill="#151A2B">Evidence feeds the next targeted revision</text>
+</g>
+</svg>

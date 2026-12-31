@@ -1,0 +1,446 @@
+{
+  "filter_policy": "native decode, grayscale then optional frozen exact crop x:y:w:h, then area scale to fit square preserving aspect (integer rounding), center-pad black; all 48 source frames decoded, retain frozen 8 indices, no interpolation or retiming.",
+  "rows": [
+    {
+      "row_index": 0,
+      "id": "local_gate/carrier",
+      "clip_id": "local_gate",
+      "mode": "predeclared_roi",
+      "direction": "left",
+      "label": 1,
+      "roi_xywh": [
+        0,
+        205,
+        360,
+        230
+      ],
+      "sample_indices": [
+        0,
+        7,
+        13,
+        20,
+        27,
+        34,
+        40,
+        47
+      ],
+      "native_pts_ticks": [
+        0,
+        7000,
+        13000,
+        20000,
+        27000,
+        34000,
+        40000,
+        47000
+      ],
+      "native_time_base": "1/30000",
+      "native_pts_rational_seconds": [
+        "0",
+        "7/30",
+        "13/30",
+        "2/3",
+        "9/10",
+        "17/15",
+        "4/3",
+        "47/30"
+      ],
+      "encoded_sha256": "f6895d5aeab13023343e4f01f281121afcb603f9cb4d334001f41d422f7bd5ad",
+      "sha256_24": "a61bb5e2901c777b35ca7179171e3498594bb7752a2791c6558ae1323c736f19",
+      "sha256_48": "a646f45f6a36115f44e60b1f89a6b3a1abdb9ff67099625212ce941aa8d66fb2",
+      "samples": {
+        "48": {
+          "decoded_shape": [
+            48,
+            48,
+            48
+          ],
+          "selected_shape": [
+            8,
+            48,
+            48
+          ],
+          "decoded_sha256": "6d0b3d7d8baba3c87681b4b88e57c3b776e485e8701fc41b4a603109363d5cb6",
+          "pixel_sha256": "a646f45f6a36115f44e60b1f89a6b3a1abdb9ff67099625212ce941aa8d66fb2",
+          "mean_adjacent_absdiff": 1.5637,
+          "max_adjacent_absdiff": 1.7964,
+          "endpoint_absdiff": 11.3772,
+          "changed_transitions_gt_0_1": 47,
+          "filter": "format=gray,crop=360:230:0:205:exact=1,scale=48:48:force_original_aspect_ratio=decrease:flags=area,pad=48:48:(ow-iw)/2:(oh-ih)/2:color=black"
+        },
+        "24": {
+          "decoded_shape": [
+            48,
+            24,
+            24
+          ],
+          "selected_shape": [
+            8,
+            24,
+            24
+          ],
+          "decoded_sha256": "a5ad451dd0c49be50fb66b9dea85d7bd5047ae642e0f98735673c55eadf1d24f",
+          "pixel_sha256": "a61bb5e2901c777b35ca7179171e3498594bb7752a2791c6558ae1323c736f19",
+          "mean_adjacent_absdiff": 1.0216,
+          "max_adjacent_absdiff": 1.3299,
+          "endpoint_absdiff": 10.0365,
+          "changed_transitions_gt_0_1": 47,
+          "filter": "format=gray,crop=360:230:0:205:exact=1,scale=24:24:force_original_aspect_ratio=decrease:flags=area,pad=24:24:(ow-iw)/2:(oh-ih)/2:color=black"
+        }
+      }
+    },
+    {
+      "row_index": 1,
+      "id": "opposing_reels/top",
+      "clip_id": "opposing_reels",
+      "mode": "predeclared_roi",
+      "direction": "right",
+      "label": 1,
+      "roi_xywh": [
+        0,
+        65,
+        360,
+        250
+      ],
+      "sample_indices": [
+        0,
+        7,
+        13,
+        20,
+        27,
+        34,
+        40,
+        47
+      ],
+      "native_pts_ticks": [
+        0,
+        7000,
+        13000,
+        20000,
+        27000,
+        34000,
+        40000,
+        47000
+      ],
+      "native_time_base": "1/30000",
+      "native_pts_rational_seconds": [
+        "0",
+        "7/30",
+        "13/30",
+        "2/3",
+        "9/10",
+        "17/15",
+        "4/3",
+        "47/30"
+      ],
+      "encoded_sha256": "a9fb80ad63e0acf969e863a4e0294dc4e778c2ad83ae4a7b7040ca4640eee562",
+      "sha256_24": "30fde7c4f5efd63240fed1c63a16e106f438b484c72a82ae4e65bed4c54d4a27",
+      "sha256_48": "1714c2a709f06bc76e0ce1044e2fb1aa4f78af5bac47d9db8f7679cfaeee3fa4",
+      "samples": {
+        "48": {
+          "decoded_shape": [
+            48,
+            48,
+            48
+          ],
+          "selected_shape": [
+            8,
+            48,
+            48
+          ],
+          "decoded_sha256": "0d0fa2d601c957861d662030edc2c04745a6658418c9c9fd9e002df53155fba2",
+          "pixel_sha256": "1714c2a709f06bc76e0ce1044e2fb1aa4f78af5bac47d9db8f7679cfaeee3fa4",
+          "mean_adjacent_absdiff": 1.156,
+          "max_adjacent_absdiff": 1.2483,
+          "endpoint_absdiff": 8.0851,
+          "changed_transitions_gt_0_1": 47,
+          "filter": "format=gray,crop=360:250:0:65:exact=1,scale=48:48:force_original_aspect_ratio=decrease:flags=area,pad=48:48:(ow-iw)/2:(oh-ih)/2:color=black"
+        },
+        "24": {
+          "decoded_shape": [
+            48,
+            24,
+            24
+          ],
+          "selected_shape": [
+            8,
+            24,
+            24
+          ],
+          "decoded_sha256": "7bf121fd9d673bbbffd7134636a48603477ff2538fda4b0a1d996c75df561001",
+          "pixel_sha256": "30fde7c4f5efd63240fed1c63a16e106f438b484c72a82ae4e65bed4c54d4a27",
+          "mean_adjacent_absdiff": 0.7275,
+          "max_adjacent_absdiff": 0.816,
+          "endpoint_absdiff": 7.0382,
+          "changed_transitions_gt_0_1": 47,
+          "filter": "format=gray,crop=360:250:0:65:exact=1,scale=24:24:force_original_aspect_ratio=decrease:flags=area,pad=24:24:(ow-iw)/2:(oh-ih)/2:color=black"
+        }
+      }
+    },
+    {
+      "row_index": 2,
+      "id": "opposing_reels/bottom",
+      "clip_id": "opposing_reels",
+      "mode": "predeclared_roi",
+      "direction": "left",
+      "label": 1,
+      "roi_xywh": [
+        0,
+        325,
+        360,
+        250
+      ],
+      "sample_indices": [
+        0,
+        7,
+        13,
+        20,
+        27,
+        34,
+        40,
+        47
+      ],
+      "native_pts_ticks": [
+        0,
+        7000,
+        13000,
+        20000,
+        27000,
+        34000,
+        40000,
+        47000
+      ],
+      "native_time_base": "1/30000",
+      "native_pts_rational_seconds": [
+        "0",
+        "7/30",
+        "13/30",
+        "2/3",
+        "9/10",
+        "17/15",
+        "4/3",
+        "47/30"
+      ],
+      "encoded_sha256": "a9fb80ad63e0acf969e863a4e0294dc4e778c2ad83ae4a7b7040ca4640eee562",
+      "sha256_24": "5356b4eb4b13559381d1dc7c1bb1313bf674e6c0b682f998af07bb6aad47eefc",
+      "sha256_48": "e698691e7e7c45e6cced6f370781c4e0ba19bae161bdce64d37692f30b91d174",
+      "samples": {
+        "48": {
+          "decoded_shape": [
+            48,
+            48,
+            48
+          ],
+          "selected_shape": [
+            8,
+            48,
+            48
+          ],
+          "decoded_sha256": "50d8a459855ecd00872e7becf49a5c642ba86768f278e06c33526f77bd9913e5",
+          "pixel_sha256": "e698691e7e7c45e6cced6f370781c4e0ba19bae161bdce64d37692f30b91d174",
+          "mean_adjacent_absdiff": 1.1264,
+          "max_adjacent_absdiff": 1.2201,
+          "endpoint_absdiff": 8.1654,
+          "changed_transitions_gt_0_1": 47,
+          "filter": "format=gray,crop=360:250:0:325:exact=1,scale=48:48:force_original_aspect_ratio=decrease:flags=area,pad=48:48:(ow-iw)/2:(oh-ih)/2:color=black"
+        },
+        "24": {
+          "decoded_shape": [
+            48,
+            24,
+            24
+          ],
+          "selected_shape": [
+            8,
+            24,
+            24
+          ],
+          "decoded_sha256": "1b722bb97214794b9e6561330fca00fbfdce5361a55772c537fc3924412ba023",
+          "pixel_sha256": "5356b4eb4b13559381d1dc7c1bb1313bf674e6c0b682f998af07bb6aad47eefc",
+          "mean_adjacent_absdiff": 0.7166,
+          "max_adjacent_absdiff": 0.7865,
+          "endpoint_absdiff": 7.2205,
+          "changed_transitions_gt_0_1": 47,
+          "filter": "format=gray,crop=360:250:0:325:exact=1,scale=24:24:force_original_aspect_ratio=decrease:flags=area,pad=24:24:(ow-iw)/2:(oh-ih)/2:color=black"
+        }
+      }
+    },
+    {
+      "row_index": 3,
+      "id": "periodic_film/film",
+      "clip_id": "periodic_film",
+      "mode": "predeclared_roi",
+      "direction": null,
+      "label": -1,
+      "roi_xywh": [
+        72,
+        0,
+        216,
+        640
+      ],
+      "sample_indices": [
+        0,
+        7,
+        13,
+        20,
+        27,
+        34,
+        40,
+        47
+      ],
+      "native_pts_ticks": [
+        0,
+        7000,
+        13000,
+        20000,
+        27000,
+        34000,
+        40000,
+        47000
+      ],
+      "native_time_base": "1/30000",
+      "native_pts_rational_seconds": [
+        "0",
+        "7/30",
+        "13/30",
+        "2/3",
+        "9/10",
+        "17/15",
+        "4/3",
+        "47/30"
+      ],
+      "encoded_sha256": "ae514fd5c5cb0f6350856c865feb84f225c5c121ef1a1a097beb8732a5baa73d",
+      "sha256_24": "f844b966654c0c6428a9164535777f8d93f24f7af7f0220b7dc1e33921ef8dcf",
+      "sha256_48": "256c8d92194b1524cafdc4177219243bceb8e664b36672d6d1dc1c6940337835",
+      "samples": {
+        "48": {
+          "decoded_shape": [
+            48,
+            48,
+            48
+          ],
+          "selected_shape": [
+            8,
+            48,
+            48
+          ],
+          "decoded_sha256": "42b2e96f82cce43898686ab81a5d85ca683879496a3138eeb6136b9857b0bfb8",
+          "pixel_sha256": "256c8d92194b1524cafdc4177219243bceb8e664b36672d6d1dc1c6940337835",
+          "mean_adjacent_absdiff": 1.3296,
+          "max_adjacent_absdiff": 1.4093,
+          "endpoint_absdiff": 0.1003,
+          "changed_transitions_gt_0_1": 47,
+          "filter": "format=gray,crop=216:640:72:0:exact=1,scale=48:48:force_original_aspect_ratio=decrease:flags=area,pad=48:48:(ow-iw)/2:(oh-ih)/2:color=black"
+        },
+        "24": {
+          "decoded_shape": [
+            48,
+            24,
+            24
+          ],
+          "selected_shape": [
+            8,
+            24,
+            24
+          ],
+          "decoded_sha256": "89e91f2e1587920cfe77f5a41963897f4a4f562de201798906968d0c33028e48",
+          "pixel_sha256": "f844b966654c0c6428a9164535777f8d93f24f7af7f0220b7dc1e33921ef8dcf",
+          "mean_adjacent_absdiff": 0.9666,
+          "max_adjacent_absdiff": 1.0278,
+          "endpoint_absdiff": 0.092,
+          "changed_transitions_gt_0_1": 47,
+          "filter": "format=gray,crop=216:640:72:0:exact=1,scale=24:24:force_original_aspect_ratio=decrease:flags=area,pad=24:24:(ow-iw)/2:(oh-ih)/2:color=black"
+        }
+      }
+    },
+    {
+      "row_index": 4,
+      "id": "iris/lens",
+      "clip_id": "iris",
+      "mode": "predeclared_roi",
+      "direction": null,
+      "label": 0,
+      "roi_xywh": [
+        5,
+        145,
+        350,
+        350
+      ],
+      "sample_indices": [
+        0,
+        7,
+        13,
+        20,
+        27,
+        34,
+        40,
+        47
+      ],
+      "native_pts_ticks": [
+        0,
+        7000,
+        13000,
+        20000,
+        27000,
+        34000,
+        40000,
+        47000
+      ],
+      "native_time_base": "1/30000",
+      "native_pts_rational_seconds": [
+        "0",
+        "7/30",
+        "13/30",
+        "2/3",
+        "9/10",
+        "17/15",
+        "4/3",
+        "47/30"
+      ],
+      "encoded_sha256": "852784e085e720acc21a09033c2deaaa8eb835b2e8e77d51b49f2b03f59b96b0",
+      "sha256_24": "8d75accff8d49c24fd3242fb01ccc168ee04e0933674519c157019df29bff9cc",
+      "sha256_48": "9865ee92fb320d8e785e3ffffdbe8e9a0ffe7a72dde6f1ee214bf64a65786330",
+      "samples": {
+        "48": {
+          "decoded_shape": [
+            48,
+            48,
+            48
+          ],
+          "selected_shape": [
+            8,
+            48,
+            48
+          ],
+          "decoded_sha256": "69aea0a29712df6029ecbcd94be9f65a6e736268d719dac1c19e071acfbd5c4a",
+          "pixel_sha256": "9865ee92fb320d8e785e3ffffdbe8e9a0ffe7a72dde6f1ee214bf64a65786330",
+          "mean_adjacent_absdiff": 0.1288,
+          "max_adjacent_absdiff": 0.2661,
+          "endpoint_absdiff": 4.1233,
+          "changed_transitions_gt_0_1": 31,
+          "filter": "format=gray,crop=350:350:5:145:exact=1,scale=48:48:force_original_aspect_ratio=decrease:flags=area,pad=48:48:(ow-iw)/2:(oh-ih)/2:color=black"
+        },
+        "24": {
+          "decoded_shape": [
+            48,
+            24,
+            24
+          ],
+          "selected_shape": [
+            8,
+            24,
+            24
+          ],
+          "decoded_sha256": "a3d54831330fc3e318f12596930f7c5aca84ca8a7a42e30b52f7373bbbcd8374",
+          "pixel_sha256": "8d75accff8d49c24fd3242fb01ccc168ee04e0933674519c157019df29bff9cc",
+          "mean_adjacent_absdiff": 0.1029,
+          "max_adjacent_absdiff": 0.2257,
+          "endpoint_absdiff": 3.651,
+          "changed_transitions_gt_0_1": 26,
+          "filter": "format=gray,crop=350:350:5:145:exact=1,scale=24:24:force_original_aspect_ratio=decrease:flags=area,pad=24:24:(ow-iw)/2:(oh-ih)/2:color=black"
+        }
+      }
+    }
+  ],
+  "periodic_film_note": "Physical UV moves up by exactly two pitches; identical endpoints and repeated cells make labels disputed, excluded from binary accuracy."
+}

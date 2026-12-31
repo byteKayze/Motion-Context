@@ -1,0 +1,708 @@
+[
+  {
+    "tags": [
+      "easing",
+      "bezier",
+      "cubic-bezier",
+      "tween",
+      "изинг",
+      "безье",
+      "кривая",
+      "плавность",
+      "ускорение"
+    ],
+    "title": "Cubic Bézier easing: solve time before value",
+    "guidance": "Normalize progress to 0..1. For a cubic Bézier timing curve, invert the x coordinate to find the parameter, then evaluate y; directly evaluating y at elapsed progress gives the wrong timing. Verify endpoints, midpoint, monotonic x and sampled positions. Choose ease-out for a decisive arrival, not a random preset.",
+    "primary_source": "https://www.w3.org/TR/css-easing-2/",
+    "category": "animation"
+  },
+  {
+    "tags": [
+      "keyframe",
+      "keyframes",
+      "timing",
+      "timeline",
+      "ключевые",
+      "ключи",
+      "тайминг",
+      "кадры",
+      "длительность"
+    ],
+    "title": "Keyframe timing and pose design",
+    "guidance": "Create a readable start, important intermediate pose, and arrival before filling the intervals. Assign time in milliseconds or rational frames; separate position, rotation, scale and opacity tracks. Use visible holds where the viewer needs information. Check every authored boundary and actual export frame count.",
+    "primary_source": "https://www.w3.org/TR/web-animations-1/",
+    "category": "animation"
+  },
+  {
+    "tags": [
+      "spatial",
+      "temporal",
+      "motion path",
+      "interpolation",
+      "траектория",
+      "интерполяция",
+      "скорость",
+      "путь"
+    ],
+    "title": "Spatial path versus temporal speed",
+    "guidance": "Design the geometric path independently from how quickly it is traversed. A curved motion path can still accelerate badly; a straight path can have excellent timing. Inspect a position-versus-time graph or equal-time ghost frames, then adjust the handles without unintentionally changing the path.",
+    "primary_source": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animation-keyframes/keyframe-interpolation.html",
+    "category": "animation"
+  },
+  {
+    "tags": [
+      "overshoot",
+      "settle",
+      "bounce",
+      "anticipation",
+      "отскок",
+      "перелёт",
+      "предвосхищение",
+      "инерция",
+      "пружина"
+    ],
+    "title": "Anticipation, overshoot and controlled settle",
+    "guidance": "Use a small preparation pose when it clarifies direction, a decisive movement, and restrained overshoot only if the object feels elastic or energetic. Keep the final pose stable. Clamp curves that must never exceed a safe range (opacity, crop, progress); inspect derivative and overshoot near endpoints.",
+    "primary_source": "https://docs.blender.org/manual/en/5.0/editors/graph_editor/fcurves/properties.html",
+    "category": "animation"
+  },
+  {
+    "tags": [
+      "hold",
+      "stagger",
+      "overlap",
+      "follow-through",
+      "offset",
+      "задержка",
+      "холд",
+      "нахлёст",
+      "вторичное",
+      "стаггер"
+    ],
+    "title": "Stagger and secondary action",
+    "guidance": "Offset related layers slightly instead of animating everything in lockstep. Let the main action arrive first and secondary elements finish after it, while preserving the readable focal pose and explicit exit. Test whether the sequence still communicates if decorative movement is disabled.",
+    "primary_source": "https://www.w3.org/TR/web-animations-1/",
+    "category": "animation"
+  },
+  {
+    "tags": [
+      "pivot",
+      "anchor",
+      "transform origin",
+      "rotation",
+      "scale",
+      "пивот",
+      "якорь",
+      "центр",
+      "вращение",
+      "масштаб"
+    ],
+    "title": "Anchor points and transformed bounds",
+    "guidance": "Assign each element an explicit origin suited to its action, such as a joint or visual center. Define transform order and coordinate space. Rotation changes the enclosing rectangle, so verify all four transformed corners, crop margins and endpoint poses rather than assuming untransformed width fits.",
+    "primary_source": "https://www.w3.org/TR/css-transforms-1/",
+    "category": "animation"
+  },
+  {
+    "tags": [
+      "rig",
+      "rigging",
+      "parent",
+      "bone",
+      "armature",
+      "2d",
+      "риг",
+      "скелет",
+      "кости",
+      "иерархия",
+      "персонаж"
+    ],
+    "title": "2D rigging and original character articulation",
+    "guidance": "Build independently drawn body-part layers with consistent joints and parent transforms. Establish neutral poses, then animate hips or torso before dependent limbs and props. Check seams, silhouette, foot contact and extreme poses. Use deformed strokes or replacement drawings when rigid rotation cannot express the action.",
+    "primary_source": "https://docs.blender.org/manual/en/5.0/grease_pencil/animation/introduction.html",
+    "category": "animation"
+  },
+  {
+    "tags": [
+      "onion skin",
+      "frame by frame",
+      "pose",
+      "drawing",
+      "кадровая",
+      "рисованная",
+      "позы",
+      "силуэт",
+      "шлейф"
+    ],
+    "title": "Frame-by-frame poses and silhouette",
+    "guidance": "Use onion-skin views or transparent neighboring frames to check spacing, arcs and continuity of hand-drawn movement. Establish the key poses and meaningful breakdowns before adding in-betweens. Inspect silhouettes and contact points; avoid changing volume accidentally unless it is an intentional graphic squash/stretch.",
+    "primary_source": "https://docs.blender.org/manual/en/5.0/grease_pencil/animation/introduction.html",
+    "category": "animation"
+  },
+  {
+    "tags": [
+      "motion blur",
+      "shutter",
+      "blur",
+      "smear",
+      "размытие",
+      "смаз",
+      "шторка",
+      "затвор"
+    ],
+    "title": "Motion blur derived from motion",
+    "guidance": "Compute blur over the motion during a fraction of a frame, not as a static blur applied to everything. Keep readable text and resting objects crisp. Test rapid movements at final export FPS; shorten exposure when trails hide edges or obscure an important pose.",
+    "primary_source": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html",
+    "category": "animation"
+  },
+  {
+    "tags": [
+      "visual hierarchy",
+      "focus",
+      "focal point",
+      "negative space",
+      "whitespace",
+      "иерархия",
+      "фокус",
+      "акцент",
+      "воздух",
+      "композиция"
+    ],
+    "title": "Focal hierarchy and negative space",
+    "guidance": "Choose one dominant subject per moment. Use scale, contrast, isolation and placement to make it obvious, then subordinate secondary information. Reserve blank space intentionally. Review at thumbnail and full size: if several elements compete for attention, remove or quiet the weaker ones.",
+    "primary_source": "https://www.adobe.com/learn/illustrator/web/layout-basics",
+    "category": "composition"
+  },
+  {
+    "tags": [
+      "grid",
+      "alignment",
+      "spacing",
+      "margin",
+      "layout",
+      "safe area",
+      "сетка",
+      "отступы",
+      "поля",
+      "выравнивание",
+      "компоновка"
+    ],
+    "title": "Grid, alignment and safe margins",
+    "guidance": "Set a compositional grid, repeated margins and consistent gaps. Align related cards and captions to the same guide; establish exceptions only for a clear expressive purpose. Preview every target aspect ratio, avoiding a single crop that unexpectedly cuts text. Platform-specific safe zones must be checked separately.",
+    "primary_source": "https://www.adobe.com/learn/illustrator/web/layout-basics",
+    "category": "composition"
+  },
+  {
+    "tags": [
+      "parallax",
+      "depth",
+      "perspective",
+      "camera",
+      "layer",
+      "параллакс",
+      "глубина",
+      "перспектива",
+      "камера",
+      "слои"
+    ],
+    "title": "2D parallax and depth cues",
+    "guidance": "Organize independent background, middle-ground and foreground planes. Let nearer planes move more than distant ones during simulated camera travel; use relative size, overlap and selective blur to reinforce depth. Keep the main focus readable, and test perspective transformations and clipping at every extreme.",
+    "primary_source": "https://www.w3.org/TR/css-transforms-2/",
+    "category": "composition"
+  },
+  {
+    "tags": [
+      "vector",
+      "raster",
+      "svg",
+      "resolution",
+      "pixel",
+      "вектор",
+      "растр",
+      "масштабирование",
+      "растровый",
+      "пиксели"
+    ],
+    "title": "Vector versus raster assets",
+    "guidance": "Keep geometric icons, paths and masks as vectors for scaling and clean transforms; use raster images for textured artwork or real footage. Rasterize at the target output size with suitable anti-aliasing; don't upsample a tiny bitmap expecting new detail. Compare sharpness at native size, not only the preview.",
+    "primary_source": "https://www.w3.org/TR/SVG2/",
+    "category": "composition"
+  },
+  {
+    "tags": [
+      "typography",
+      "type scale",
+      "headline",
+      "caption",
+      "font weight",
+      "типографика",
+      "заголовок",
+      "подпись",
+      "шрифт",
+      "вес"
+    ],
+    "title": "Type scale and caption hierarchy",
+    "guidance": "Choose a primary display size, secondary label size and readable caption size. Use weight and color intentionally rather than random font changes. Keep line spacing and recurring baseline consistent; confirm in portrait, square and landscape previews at realistic viewing size.",
+    "primary_source": "https://www.adobe.com/learn/illustrator/web/layout-basics",
+    "category": "typography"
+  },
+  {
+    "tags": [
+      "shaping",
+      "glyphs",
+      "ligatures",
+      "cyrillic",
+      "unicode",
+      "шейпинг",
+      "глифы",
+      "лигатуры",
+      "кириллица",
+      "русский"
+    ],
+    "title": "Shape text before rasterizing it",
+    "guidance": "Convert Unicode text into positioned glyphs using a shaping engine and the selected script/language. Do not iterate code points as independent glyphs. Verify Cyrillic and combining marks, missing glyphs, actual font coverage and layout output; avoid silently substituting a broken box glyph.",
+    "primary_source": "https://harfbuzz.github.io/shaping-and-shape-plans.html",
+    "category": "typography"
+  },
+  {
+    "tags": [
+      "kerning",
+      "tracking",
+      "baseline",
+      "gpos",
+      "letter spacing",
+      "кернинг",
+      "трекинг",
+      "базовая",
+      "межбуквенный",
+      "интервал"
+    ],
+    "title": "Kerning, tracking and baseline",
+    "guidance": "Kerning adjusts particular glyph pairs; tracking is deliberate spacing across a run. Keep both separate from line spacing. Measure the shaped advance and ink bounds, then align multiple labels by baseline. Check combinations such as AV, descending glyphs and Cyrillic in the actual rendered frame.",
+    "primary_source": "https://learn.microsoft.com/en-us/typography/opentype/spec/gpos",
+    "category": "typography"
+  },
+  {
+    "tags": [
+      "font",
+      "fallback",
+      "variable font",
+      "weights",
+      "missing glyph",
+      "шрифты",
+      "фолбэк",
+      "вариативный",
+      "гарнитура",
+      "начертание"
+    ],
+    "title": "Explicit font coverage and alternatives",
+    "guidance": "Choose a licensed font with required scripts, correct face/weight and documented variable axes when used. Pin the exact font file for reproducible render. Validate missing glyphs and report the unsupported script rather than silently switching; test a known fallback only when deliberately configured.",
+    "primary_source": "https://www.w3.org/TR/css-fonts-4/",
+    "category": "typography"
+  },
+  {
+    "tags": [
+      "text wrap",
+      "line break",
+      "wrapping",
+      "overflow",
+      "caption length",
+      "перенос",
+      "строки",
+      "переполнение",
+      "текст",
+      "обрезка"
+    ],
+    "title": "Line breaking and text overflow",
+    "guidance": "Measure shaped line widths against an explicit safe text area. Add intentional line breaks at meaningful phrases; avoid crowding long words into the margin. Test the narrowest target format, diacritics and accents; inspect the rendered animation for clipped characters at every keyframe.",
+    "primary_source": "https://www.w3.org/TR/css-text-3/",
+    "category": "typography"
+  },
+  {
+    "tags": [
+      "text reveal",
+      "wipe text",
+      "reveal",
+      "mask text",
+      "раскрытие",
+      "появление",
+      "маска",
+      "титры"
+    ],
+    "title": "Text reveal without broken glyphs",
+    "guidance": "Shape the complete line once, then animate a clipping/matte region or whole-word opacity so the baseline and advance do not jump during reveal. If per-character animation is needed, use shaped clusters instead of raw bytes. Verify zero and full mask states, transcript legibility and no leakage past the reveal boundary.",
+    "primary_source": "https://www.w3.org/TR/css-masking-1/",
+    "category": "typography"
+  },
+  {
+    "tags": [
+      "alpha matte",
+      "luma matte",
+      "masking",
+      "track matte",
+      "clipping",
+      "альфа",
+      "люма",
+      "матт",
+      "маскирование",
+      "маска",
+      "клиппинг"
+    ],
+    "title": "Mask, alpha matte and luma matte",
+    "guidance": "A geometric clip selects a shape, while a matte modulates transparency. Use explicit alpha for precise silhouettes, luminance if a grayscale image deliberately carries the mask, and invert only when intended. Test fully transparent/opaque states, anti-aliased boundaries and a moving matte independent of the subject.",
+    "primary_source": "https://www.w3.org/TR/css-masking-1/",
+    "category": "compositing"
+  },
+  {
+    "tags": [
+      "premultiplied",
+      "straight alpha",
+      "source over",
+      "premultiply",
+      "compositing",
+      "премультипликация",
+      "прямой",
+      "альфа",
+      "композитинг",
+      "ореол"
+    ],
+    "title": "Straight versus premultiplied alpha",
+    "guidance": "Know whether RGB is already multiplied by alpha. Convert exactly once when moving between representations. Composite source-over using consistent math; avoid accidentally multiplying twice or filtering unassociated color incorrectly. Test semi-transparent edges over black, white and saturated backgrounds to reveal dark/color halos.",
+    "primary_source": "https://www.w3.org/TR/compositing-1/",
+    "category": "compositing"
+  },
+  {
+    "tags": [
+      "blend modes",
+      "multiply",
+      "screen",
+      "overlay",
+      "isolation",
+      "режимы",
+      "наложение",
+      "умножение",
+      "экран",
+      "изоляция"
+    ],
+    "title": "Blend modes and isolated layer groups",
+    "guidance": "Choose ordinary source-over for predictable layers, other blend modes only for a specific effect. A group can blend differently when isolated, especially with translucency. Compare the same foreground over contrasting backdrops; confirm that a group's inner layers do not accidentally interact with unrelated content.",
+    "primary_source": "https://www.w3.org/TR/compositing-1/",
+    "category": "compositing"
+  },
+  {
+    "tags": [
+      "edge feather",
+      "soft mask",
+      "feather",
+      "outline",
+      "rotoscope",
+      "растушевка",
+      "контур",
+      "маска",
+      "обводка",
+      "мягкая"
+    ],
+    "title": "Clean cutout edges and feathering",
+    "guidance": "Inspect keyed/masked silhouettes on bright and dark backgrounds. Add a narrow controlled feather if the edge is too harsh, and an outline only if it improves separation. Avoid broad halos, lost fine detail or jittering edges; keep mask motion synchronized with the original layer.",
+    "primary_source": "https://www.w3.org/TR/css-masking-1/",
+    "category": "compositing"
+  },
+  {
+    "tags": [
+      "glow",
+      "bloom",
+      "neon",
+      "emissive",
+      "highlight",
+      "свечение",
+      "глов",
+      "блум",
+      "неон",
+      "блики"
+    ],
+    "title": "Thresholded bloom and local lighting",
+    "guidance": "Extract bright accents into a separate glow pass. Control threshold, blur radius and intensity; leave most of the background dark or neutral. Compare the glow-off render against glow-on to ensure local details and text stay readable. Avoid a full-screen haze that destroys contrast.",
+    "primary_source": "https://docs.blender.org/manual/en/4.5/compositing/types/filter/glare.html",
+    "category": "lighting"
+  },
+  {
+    "tags": [
+      "shadow",
+      "drop shadow",
+      "gaussian blur",
+      "depth",
+      "backdrop",
+      "тени",
+      "тень",
+      "гаусс",
+      "размытие",
+      "глубина"
+    ],
+    "title": "Shadows and soft depth",
+    "guidance": "Use a consistent light direction, a small contact shadow near adjacent surfaces and broader softer shadows only for separated planes. Gaussian blur should operate on an appropriate channel and bounds. Compare overlap at target scale; avoid making every shape float without a coherent lighting model.",
+    "primary_source": "https://www.w3.org/TR/filter-effects-1/",
+    "category": "lighting"
+  },
+  {
+    "tags": [
+      "color interpolation",
+      "oklab",
+      "linear light",
+      "srgb",
+      "gradient",
+      "градиент",
+      "цвет",
+      "интерполяция",
+      "цветовое"
+    ],
+    "title": "Color interpolation and gradients",
+    "guidance": "Choose interpolation space intentionally: linear light for appropriate physical blend/compositing operations and a perceptual space for visually even ramps when useful. Do not mix gamma-encoded values unknowingly. Inspect the midpoint, gamut clipping, banding and final display conversion, not only endpoint colors.",
+    "primary_source": "https://www.w3.org/TR/css-color-4/",
+    "category": "lighting"
+  },
+  {
+    "tags": [
+      "chromatic aberration",
+      "rgb split",
+      "channel offset",
+      "color fringe",
+      "хроматика",
+      "аберрация",
+      "ргб",
+      "цветные",
+      "края"
+    ],
+    "title": "Subtle channel offsets and colored edges",
+    "guidance": "Treat colored edge fringing as a narrowly scoped stylistic effect. Offset or transform selected color channels around a subject or moment, rather than washing the whole image. Compare against a clean baseline and limit offsets where essential text or thin lines lose legibility. Channel-matrix transforms can help isolate test passes.",
+    "primary_source": "https://www.w3.org/TR/filter-effects-1/",
+    "category": "lighting"
+  },
+  {
+    "tags": [
+      "cut",
+      "transition",
+      "match cut",
+      "dissolve",
+      "wipe",
+      "монтаж",
+      "склейка",
+      "переход",
+      "стык",
+      "вайп"
+    ],
+    "title": "Choose a cut or transition for a reason",
+    "guidance": "Use a direct cut when the action reads cleanly. Reserve a dissolve, wipe or masked transition for a distinct continuity or stylistic purpose. Preserve useful edge motion, screen direction and visual anchors across the join; inspect the final outgoing and first incoming frames and check the surrounding sequence at normal speed.",
+    "primary_source": "https://docs.kdenlive.org/en/compositing/transitions.html",
+    "category": "editing"
+  },
+  {
+    "tags": [
+      "j cut",
+      "l cut",
+      "audio lead",
+      "audio overlap",
+      "split edit",
+      "j-склейка",
+      "l-склейка",
+      "звук",
+      "перекрытие",
+      "диалог"
+    ],
+    "title": "Independent audio and picture edits",
+    "guidance": "Picture and soundtrack can have different edit boundaries: leading audio can prepare the next shot, trailing audio can connect a prior one. Use short fades or room tone where appropriate. Keep original or explicitly authorized material only and test lip-sync/continuity; avoid cutting every audio track abruptly at a picture boundary.",
+    "primary_source": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-j-cuts-and-l-cuts.html",
+    "category": "editing"
+  },
+  {
+    "tags": [
+      "clip",
+      "track",
+      "source range",
+      "transition offset",
+      "timeline structure",
+      "клип",
+      "дорожки",
+      "таймлайн",
+      "диапазон",
+      "перехлёст"
+    ],
+    "title": "Timeline ranges and transition handles",
+    "guidance": "Distinguish source media available range from the portion used in the timeline. Represent clips, gaps, layered tracks and transitions explicitly in one clock. Check transition handles fit the adjacent clips and verify exact total duration/frame count. Never guess missing source frames or overwrite inputs.",
+    "primary_source": "https://opentimelineio.readthedocs.io/en/latest/tutorials/otio-timeline-structure.html",
+    "category": "editing"
+  },
+  {
+    "tags": [
+      "pts",
+      "vfr",
+      "time base",
+      "timestamps",
+      "frame count",
+      "птс",
+      "переменный",
+      "частота",
+      "таймкод",
+      "метка"
+    ],
+    "title": "Actual PTS and variable frame rate",
+    "guidance": "Use decoded presentation timestamps and stream time base, not frame index divided by nominal FPS. Verify monotonically ordered presentation times as appropriate, start offset and effective duration. If a seek returns a neighboring frame, report its actual PTS and sampled coverage; do not pretend requested time equals decoded time.",
+    "primary_source": "https://ffmpeg.org/ffprobe.html",
+    "category": "analysis"
+  },
+  {
+    "tags": [
+      "scene detection",
+      "flash",
+      "cut candidates",
+      "freeze",
+      "blackdetect",
+      "заморозка",
+      "вспышки",
+      "детектор",
+      "черный",
+      "кадр"
+    ],
+    "title": "Separate scene changes from flash and freeze candidates",
+    "guidance": "Thresholded frame differences identify candidates, not editorial intent. Inspect adjacent frames densely, compare region-specific changes and consider intentional white fields, black borders, holds and flashes. Keep candidate timestamps as evidence with detector settings; a low global delta can hide a changed foreground.",
+    "primary_source": "https://ffmpeg.org/ffmpeg-filters.html",
+    "category": "analysis"
+  },
+  {
+    "tags": [
+      "lufs",
+      "loudness",
+      "true peak",
+      "r128",
+      "bs.1770",
+      "громкость",
+      "люфс",
+      "истинный пик",
+      "нормализация",
+      "уровень"
+    ],
+    "title": "Loudness versus peak versus RMS",
+    "guidance": "RMS amplitude, sample peak, integrated loudness and true peak answer different questions. Use a BS.1770-style meter for programme loudness/true peak rather than labeling sample RMS as LUFS. Measure before and after encode, use the actual delivery target and leave headroom. R128 is a broadcast recommendation, not every platform's rule.",
+    "primary_source": "https://www.itu.int/rec/R-REC-BS.1770",
+    "category": "audio"
+  },
+  {
+    "tags": [
+      "r128 target",
+      "broadcast",
+      "delivery",
+      "headroom",
+      "quiet",
+      "эбу",
+      "вещание",
+      "хедрум",
+      "запас",
+      "мастер"
+    ],
+    "title": "Audio delivery targets and headroom",
+    "guidance": "Pick the destination's published loudness/peak requirements before normalizing the final mix. Use measured integrated programme loudness and permitted maximum level from the applicable delivery specification; separate a loudness target from a hard ceiling. Assess silence/short clips and encoded output without blindly boosting every source.",
+    "primary_source": "https://tech.ebu.ch/publications/r128",
+    "category": "audio"
+  },
+  {
+    "tags": [
+      "audio sync",
+      "av sync",
+      "time offset",
+      "onset",
+      "impulse",
+      "синхронизация",
+      "офсет",
+      "звук",
+      "кадр",
+      "маркер"
+    ],
+    "title": "Frame-to-audio synchronization checks",
+    "guidance": "Create a synthetic timing fixture with a visible one-frame marker and an isolated diagnostic pulse at a known source time. Decode the actual export, measure the visual PTS and audio sample index, account for resampling/encoder delay, and compare within a declared tolerance. For creative work use newly authored or user-authorized sound.",
+    "primary_source": "https://ffmpeg.org/ffprobe.html",
+    "category": "audio"
+  },
+  {
+    "tags": [
+      "contrast",
+      "readability",
+      "wcag",
+      "accessibility",
+      "контраст",
+      "читаемость",
+      "доступность",
+      "текст"
+    ],
+    "title": "Contrast and legibility in final video",
+    "guidance": "Compare foreground text luminance against its actual composited background, including the brightest and darkest frames behind it. WCAG normal-text contrast 4.5:1 and large-text 3:1 are useful web benchmarks, not a universal video certification. Use readable size, backdrop or outline only as necessary and test small-screen playback.",
+    "primary_source": "https://www.w3.org/TR/WCAG22/",
+    "category": "quality"
+  },
+  {
+    "tags": [
+      "photosensitivity",
+      "red flash",
+      "flicker",
+      "three flashes",
+      "эпилепсия",
+      "мерцание",
+      "вспышки",
+      "фотосенситивность"
+    ],
+    "title": "Flash safety and motion accessibility",
+    "guidance": "Flag rapid bright or saturated-red changes during render review. WCAG's three-flash-or-below-threshold criterion is a useful conservative gate; assess luminance, area and timing with an appropriate checker rather than counting guessed cuts. Reduce flashes and needless motion; preserve readable alternatives and review problematic segments densely.",
+    "primary_source": "https://www.w3.org/TR/WCAG22/",
+    "category": "quality"
+  },
+  {
+    "tags": [
+      "preview",
+      "proxy",
+      "performance",
+      "cache",
+      "export",
+      "прокси",
+      "превью",
+      "быстродействие",
+      "кэш",
+      "рендер"
+    ],
+    "title": "Preview performance without false final quality claims",
+    "guidance": "Use bounded low-resolution proxy renders for iteration and cheap frame metrics. Cache immutable assets and shaped text layers, limit expensive effects to affected regions, then render full output settings for acceptance. Measure wall time, peak memory, actual decoded frame count and output quality separately; do not mistake proxy speed for final export speed.",
+    "primary_source": "https://ffmpeg.org/ffmpeg-filters.html",
+    "category": "quality"
+  },
+  {
+    "tags": [
+      "ssim",
+      "psnr",
+      "vmaf",
+      "regression",
+      "decoded compare",
+      "сравнение",
+      "метрики",
+      "регрессия",
+      "качество",
+      "декод"
+    ],
+    "title": "Decoded render regression tests",
+    "guidance": "Compare actual decoded outputs to an independent expected fixture or accepted version. Use exact pixel/frame checks for lossless deterministic paths and declared perceptual/error thresholds for lossy encodes. Include PTS, dimensions, opacity/transform extrema, audio presence, black/freeze checks and source hashes; visual judgment remains separate.",
+    "primary_source": "https://ffmpeg.org/ffmpeg-filters.html",
+    "category": "quality"
+  },
+  {
+    "tags": [
+      "timed text",
+      "subtitle",
+      "caption sync",
+      "cue",
+      "субтитры",
+      "тайминг",
+      "подпись",
+      "титры",
+      "куе"
+    ],
+    "title": "Timed captions and author-owned text",
+    "guidance": "Represent caption cues with explicit begin/end times, language, layout and original text. Align to the intended speech or action where authorized, avoid overlapping unreadable cues, and validate actual PTS and boundaries on export. Do not reconstruct missing copyrighted lyrics or borrow source wording; use original captions.",
+    "primary_source": "https://www.w3.org/TR/ttml2/",
+    "category": "typography"
+  }
+]

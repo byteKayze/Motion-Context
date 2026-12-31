@@ -1,0 +1,242 @@
+[
+  {
+    "scenario": "6fps-native-six",
+    "actual_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ],
+    "span_us": 833333,
+    "frame_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "v3_label": "global_translation",
+    "v3_conf": 0.999866,
+    "v4_raw": "global_translation false true untrusted_model_hypothesis 0.930634 0.000088 0.000003 0.930634 0.000000 0.000110 0.069164",
+    "v4_timed": "timed global_translation false"
+  },
+  {
+    "scenario": "6fps-actual-spaced-six",
+    "actual_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ],
+    "span_us": 833333,
+    "frame_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "v3_label": "global_translation",
+    "v3_conf": 0.999866,
+    "v4_raw": "global_translation false true untrusted_model_hypothesis 0.930634 0.000088 0.000003 0.930634 0.000000 0.000110 0.069164",
+    "v4_timed": "timed global_translation false"
+  },
+  {
+    "scenario": "24fps-native-six",
+    "actual_pts_us": [
+      0,
+      41667,
+      83333,
+      125000,
+      166667,
+      208333
+    ],
+    "span_us": 208333,
+    "frame_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "v3_label": "local_motion",
+    "v3_conf": 0.432765,
+    "v4_raw": "unknown true true untrusted_model_hypothesis 0.546306 0.000000 0.000032 0.452881 0.000395 0.000386 0.546306",
+    "v4_timed": "timed unknown true cadence_outside_supported_window"
+  },
+  {
+    "scenario": "24fps-actual-spaced-six",
+    "actual_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ],
+    "span_us": 833333,
+    "frame_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "v3_label": "global_translation",
+    "v3_conf": 0.99987,
+    "v4_raw": "global_translation false true untrusted_model_hypothesis 0.931556 0.000086 0.000003 0.931556 0.000000 0.000105 0.068250",
+    "v4_timed": "timed global_translation false"
+  },
+  {
+    "scenario": "30fps-native-six",
+    "actual_pts_us": [
+      0,
+      33333,
+      66667,
+      100000,
+      133333,
+      166667
+    ],
+    "span_us": 166667,
+    "frame_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "v3_label": "global_translation",
+    "v3_conf": 0.624976,
+    "v4_raw": "global_translation false true untrusted_model_hypothesis 0.905342 0.000000 0.000031 0.905342 0.000292 0.000169 0.094165",
+    "v4_timed": "timed unknown true cadence_outside_supported_window"
+  },
+  {
+    "scenario": "30fps-actual-spaced-six",
+    "actual_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ],
+    "span_us": 833333,
+    "frame_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "v3_label": "global_translation",
+    "v3_conf": 0.999908,
+    "v4_raw": "unknown true true untrusted_model_hypothesis 0.570748 0.000039 0.000001 0.428956 0.000001 0.000254 0.570748",
+    "v4_timed": "timed unknown true"
+  },
+  {
+    "scenario": "60fps-native-six",
+    "actual_pts_us": [
+      0,
+      16667,
+      33333,
+      50000,
+      66667,
+      83333
+    ],
+    "span_us": 83333,
+    "frame_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "v3_label": "local_motion",
+    "v3_conf": 0.999616,
+    "v4_raw": "unknown true true untrusted_model_hypothesis 0.939779 0.000091 0.018735 0.033265 0.001334 0.006795 0.939779",
+    "v4_timed": "timed unknown true cadence_outside_supported_window"
+  },
+  {
+    "scenario": "60fps-actual-spaced-six",
+    "actual_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ],
+    "span_us": 833333,
+    "frame_indices": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "v3_label": "global_translation",
+    "v3_conf": 0.999903,
+    "v4_raw": "global_translation false true untrusted_model_hypothesis 0.627303 0.000051 0.000002 0.627303 0.000001 0.000196 0.372447",
+    "v4_timed": "timed global_translation false"
+  },
+  {
+    "scenario": "vfr-in-range",
+    "actual_pts_us": [
+      0,
+      150000,
+      333333,
+      483333,
+      683333,
+      833333
+    ],
+    "span_us": 833333,
+    "frame_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "v3_label": "global_translation",
+    "v3_conf": 0.999875,
+    "v4_raw": "unknown true true untrusted_model_hypothesis 0.791681 0.000025 0.000001 0.207943 0.000003 0.000347 0.791681",
+    "v4_timed": "timed unknown true"
+  },
+  {
+    "scenario": "vfr-out-of-range",
+    "actual_pts_us": [
+      0,
+      83333,
+      333333,
+      366667,
+      733333,
+      833333
+    ],
+    "span_us": 833333,
+    "frame_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "v3_label": "global_translation",
+    "v3_conf": 0.999157,
+    "v4_raw": "unknown true true untrusted_model_hypothesis 0.586559 0.000056 0.000116 0.406919 0.002137 0.004212 0.586559",
+    "v4_timed": "timed unknown true cadence_outside_supported_window"
+  }
+]

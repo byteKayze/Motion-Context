@@ -1,0 +1,11 @@
+# llama.cpp integration contract
+
+Verified against primary upstream source, not a local inference runtime:
+
+- [Multimodal setup](https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md) describes the runtime/program choices, manual GGUF + projector pair, and architecture-specific vision support.
+- [Experimental mtmd CLI](https://github.com/ggml-org/llama.cpp/blob/master/tools/mtmd/mtmd-cli.cpp) enters single turn when a prompt and image inputs are supplied, adds missing media markers, loads the images in argument order, and emits generated tokens via the unlevelled logger. Its own source calls this a test-oriented experimental binary. Pin a working upstream build before production use.
+- [Common argument definitions](https://github.com/ggml-org/llama.cpp/blob/master/common/arg.cpp) define local weights, comma-separated image paths, context, threads, output token limit, CPU offloading controls and JSON-schema sampling. The adapter stages safe relative ASCII filenames to avoid CSV path/quote ambiguity and uses only local `-m` and `--mmproj` inputs. Schema-constrained decoding is not a trust or proof mechanism; the adapter independently validates all returned fields.
+- [Logging implementation](https://github.com/ggml-org/llama.cpp/blob/master/common/log.cpp) sends default unlevelled output to stdout and leveled diagnostic output to stderr. Mixed stdout is intentionally rejected rather than searched for JSON fragments. A future release that changes the CLI contract may require a version-specific adapter.
+- [SmolVLM2 Video Instruct model card](https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct) and [Qwen3-VL-2B model card](https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct) describe model-level support. A model's native-video preprocessing still samples or resizes frame inputs under configuration. This adapter does not invoke that mode. Its chronological frame pairs can support qualitative _candidates_, not observations of unsupplied motion or a guarantee of correct semantics.
+
+No hardware/model benchmark or model inference was performed for this adapter release. Keep a runtime version, model/projector identities and independent acceptance metrics with any later benchmark; capture a version-specific invocation using original synthetic frames before testing authorized references.

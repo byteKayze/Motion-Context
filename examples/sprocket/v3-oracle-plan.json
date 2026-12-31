@@ -1,0 +1,69 @@
+{
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration_ms": 2400,
+  "background": "#101827",
+  "layers": [],
+  "ribbon_layers": [
+    {
+      "image_path": "v3-film-tile-hd.png",
+      "insert_before_layer": 0,
+      "center_x": 380,
+      "center_y": 438,
+      "radius_px": 34,
+      "start_deg": -90,
+      "sweep_deg": 90,
+      "lead_in_px": 215,
+      "middle_tangent_px": 434,
+      "second_sweep_deg": 90,
+      "lead_out_px": 215,
+      "strip_width_px": 54,
+      "tile_length_px": 43.92,
+      "flip_texture_x": true,
+      "opacity": 1,
+      "phase_keyframes": [
+        {
+          "time_ms": 0,
+          "phase_px": 241.24707511102648,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 67,
+          "phase_px": 241.9670751110265,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 133,
+          "phase_px": 246.28707511102644,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 267,
+          "phase_px": 258.16707511102646,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 700,
+          "phase_px": 277.2470751110265,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 1400,
+          "phase_px": 316.8470751110265,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 2383,
+          "phase_px": 373.0070751110265,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 2400,
+          "phase_px": 373.0070751110265,
+          "easing": "linear"
+        }
+      ]
+    }
+  ]
+}

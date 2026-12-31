@@ -1,0 +1,2 @@
+96/96 decoded timestamps monotonic, 2/2 known hard cuts precisely 1.5s and 2.5s. Synthetic diagnostic only, no claim of motion quality or real reference understanding.
+Observation schema 1 valid + 6 invalid rejected (missing proof, out-of-range, inverted range, missing limitation, bad evidence timestamp, duplicate ID).

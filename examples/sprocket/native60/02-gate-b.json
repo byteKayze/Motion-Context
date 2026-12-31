@@ -1,0 +1,179 @@
+{
+  "width": 720,
+  "height": 1280,
+  "fps": 60,
+  "duration_ms": 1200,
+  "background": "#0B1221",
+  "layers": [
+    {
+      "kind": "image",
+      "image_path": "assets/layer-gate-back-hd.png",
+      "fit": "contain",
+      "width": 1374.9999999999998,
+      "height": 974.9999999999999,
+      "keyframes": [
+        {
+          "time_ms": 0,
+          "x": -327.4999999999999,
+          "y": 132.50000000000006,
+          "scale": 1.0,
+          "rotation_deg": 0.0,
+          "opacity": 1.0
+        },
+        {
+          "time_ms": 1200,
+          "x": -327.4999999999999,
+          "y": 132.50000000000006,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 1,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "kind": "image",
+      "image_path": "assets/macro-strip-8.png",
+      "fit": "contain",
+      "width": 374.99999999999994,
+      "height": 2439.9999999999995,
+      "keyframes": [
+        {
+          "time_ms": 0,
+          "x": 172.50000000000003,
+          "y": -752.5,
+          "scale": 1.0,
+          "rotation_deg": 0.0,
+          "opacity": 1.0
+        },
+        {
+          "time_ms": 200,
+          "x": 172.50000000000003,
+          "y": -752.5,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 267,
+          "x": 172.50000000000003,
+          "y": -737.4999999999998,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 333,
+          "x": 172.50000000000003,
+          "y": -679.9999999999998,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 1183,
+          "x": 172.50000000000003,
+          "y": -142.4999999999999,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 1,
+          "easing": "cubic_bezier",
+          "bezier": [
+            0.3333333333333333,
+            0.45465116279069767,
+            0.6666666666666666,
+            1
+          ]
+        },
+        {
+          "time_ms": 1200,
+          "x": 172.50000000000003,
+          "y": -142.4999999999999,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 1,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "kind": "image",
+      "image_path": "assets/layer-gate-hd.png",
+      "fit": "contain",
+      "width": 1374.9999999999998,
+      "height": 974.9999999999999,
+      "keyframes": [
+        {
+          "time_ms": 0,
+          "x": -327.4999999999999,
+          "y": 132.50000000000006,
+          "scale": 1.0,
+          "rotation_deg": 0.0,
+          "opacity": 1.0
+        },
+        {
+          "time_ms": 1200,
+          "x": -327.4999999999999,
+          "y": 132.50000000000006,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 1,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "kind": "image",
+      "image_path": "assets/layer-highlight.png",
+      "fit": "contain",
+      "width": 440,
+      "height": 440,
+      "keyframes": [
+        {
+          "time_ms": 0,
+          "x": 140.0,
+          "y": 400.0,
+          "scale": 0.9,
+          "rotation_deg": 0.0,
+          "opacity": 0.3844206008583691
+        },
+        {
+          "time_ms": 200,
+          "x": 140.0,
+          "y": 400.0,
+          "scale": 0.9,
+          "rotation_deg": 0,
+          "opacity": 0.29,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 333,
+          "x": 140.0,
+          "y": 400.0,
+          "scale": 0.55,
+          "rotation_deg": 0,
+          "opacity": 0.1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 1200,
+          "x": 140.0,
+          "y": 400.0,
+          "scale": 0.45,
+          "rotation_deg": 0,
+          "opacity": 0.06,
+          "easing": "linear"
+        }
+      ],
+      "clip_rect": {
+        "x": 190,
+        "y": 440,
+        "width": 340,
+        "height": 360
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "case": "location1",
+    "exit_code": 0,
+    "timeout": false,
+    "wall_s": 4.435,
+    "peak_rss_kib": 664324,
+    "stdout": "left.",
+    "stderr_tail": "warn: LLAMA_ARG_OFFLINE environment variable is set, but will be overwritten by command line argument --offline\n0.00.326.460 I cmn          init: llama threadpool init, n_threads = 2\n0.00.375.200 W load_tensors: ffn up/down are swapped\n0.00.662.171 I mtmd_cli_context: chat template example:\n<|im_start|>You are a helpful assistant\n\nUser: Hello<end_of_utterance>\nAssistant: Hi there<end_of_utterance>\nUser: How are you?<end_of_utterance>\nAssistant:\n0.00.662.183 I main: loading model: <pilot>/SmolVLM2-500M-Video-Instruct-Q8_0.gguf\n0.00.662.480 W WARN: This is an experimental CLI for testing multimodal capability.\n0.00.662.488 W       For normal use cases, please use the standard llama-cli\n0.00.738.742 I encoding mtmd batch, n_chunks = 1 (done = 1, total = 5)\n0.01.913.243 I mtmd batch encoding done in 1174 ms\n0.02.631.344 I encoding mtmd batch, n_chunks = 1 (done = 3, total = 5)\n0.04.022.580 I mtmd batch encoding done in 1391 ms\n"
+  },
+  {
+    "case": "location2",
+    "exit_code": 0,
+    "timeout": false,
+    "wall_s": 2.797,
+    "peak_rss_kib": 664540,
+    "stdout": "left.",
+    "stderr_tail": "warn: LLAMA_ARG_OFFLINE environment variable is set, but will be overwritten by command line argument --offline\n0.00.134.623 I cmn          init: llama threadpool init, n_threads = 2\n0.00.147.528 W load_tensors: ffn up/down are swapped\n0.00.203.458 I mtmd_cli_context: chat template example:\n<|im_start|>You are a helpful assistant\n\nUser: Hello<end_of_utterance>\nAssistant: Hi there<end_of_utterance>\nUser: How are you?<end_of_utterance>\nAssistant:\n0.00.203.476 I main: loading model: <pilot>/SmolVLM2-500M-Video-Instruct-Q8_0.gguf\n0.00.203.745 W WARN: This is an experimental CLI for testing multimodal capability.\n0.00.203.752 W       For normal use cases, please use the standard llama-cli\n0.00.271.992 I encoding mtmd batch, n_chunks = 1 (done = 1, total = 5)\n0.01.181.601 I mtmd batch encoding done in 909 ms\n0.01.383.645 I encoding mtmd batch, n_chunks = 1 (done = 3, total = 5)\n0.02.434.900 I mtmd batch encoding done in 1052 ms\n"
+  },
+  {
+    "case": "location3",
+    "exit_code": 0,
+    "timeout": false,
+    "wall_s": 2.591,
+    "peak_rss_kib": 664512,
+    "stdout": "Top.",
+    "stderr_tail": "warn: LLAMA_ARG_OFFLINE environment variable is set, but will be overwritten by command line argument --offline\n0.00.146.709 I cmn          init: llama threadpool init, n_threads = 2\n0.00.152.127 W load_tensors: ffn up/down are swapped\n0.00.198.930 I mtmd_cli_context: chat template example:\n<|im_start|>You are a helpful assistant\n\nUser: Hello<end_of_utterance>\nAssistant: Hi there<end_of_utterance>\nUser: How are you?<end_of_utterance>\nAssistant:\n0.00.198.947 I main: loading model: <pilot>/SmolVLM2-500M-Video-Instruct-Q8_0.gguf\n0.00.199.151 W WARN: This is an experimental CLI for testing multimodal capability.\n0.00.199.160 W       For normal use cases, please use the standard llama-cli\n0.00.251.775 I encoding mtmd batch, n_chunks = 1 (done = 1, total = 5)\n0.01.218.199 I mtmd batch encoding done in 966 ms\n0.01.419.896 I encoding mtmd batch, n_chunks = 1 (done = 3, total = 5)\n0.02.271.936 I mtmd batch encoding done in 852 ms\n"
+  },
+  {
+    "case": "video21",
+    "exit_code": 0,
+    "timeout": false,
+    "wall_s": 5.385,
+    "peak_rss_kib": 667984,
+    "stdout": "The object moves from the left to the right.",
+    "stderr_tail": "warn: LLAMA_ARG_OFFLINE environment variable is set, but will be overwritten by command line argument --offline\n0.00.128.900 I cmn          init: llama threadpool init, n_threads = 2\n0.00.134.762 W load_tensors: ffn up/down are swapped\n0.00.177.176 I mtmd_cli_context: chat template example:\n<|im_start|>You are a helpful assistant\n\nUser: Hello<end_of_utterance>\nAssistant: Hi there<end_of_utterance>\nUser: How are you?<end_of_utterance>\nAssistant:\n0.00.177.194 I main: loading model: <pilot>/SmolVLM2-500M-Video-Instruct-Q8_0.gguf\n0.00.177.397 W WARN: This is an experimental CLI for testing multimodal capability.\n0.00.177.405 W       For normal use cases, please use the standard llama-cli\n0.00.343.313 I encoding mtmd batch, n_chunks = 1 (done = 1, total = 9)\n0.01.296.988 I mtmd batch encoding done in 954 ms\n0.01.531.111 I encoding mtmd batch, n_chunks = 1 (done = 3, total = 9)\n0.02.562.188 I mtmd batch encoding done in 1031 ms\n0.02.778.524 I encoding mtmd batch, n_chunks = 1 (done = 5, total = 9)\n0.03.617.377 I mtmd batch encoding done in 839 ms\n0.03.822.687 I encoding mtmd batch, n_chunks = 1 (done = 7, total = 9)\n0.04.743.317 I mtmd batch encoding done in 920 ms\n"
+  },
+  {
+    "case": "adapter-real",
+    "exit_code": 0,
+    "timeout": false,
+    "wall_s": 6.968,
+    "peak_rss_kib": 714100,
+    "stdout": "{\"audio_analyzed\":false,\"claims\":[{\"claim\":\"This is a red circle on a white background.\",\"frame_indices\":[0,1],\"kind\":\"composition\"},{\"claim\":\"This is a red circle on a white background.\",\"frame_indices\":[0,1],\"kind\":\"composition\"}],\"frames\":[{\"height\":384,\"index\":0,\"pts\":0,\"sha256\":\"93c3ed9d4edcd9f3aa729b9270c1c4a4d4a65fb7a3d8a5bd283428a36d1d4116\",\"width\":384},{\"height\":384,\"index\":1,\"pts\":1,\"sha256\":\"0769bdb54343fde07b8ed33cb8512160b3a271efc9012ac0ec68fe9367788739\",\"width\":384}],\"mode\":\"sampled_frame_conditioning\",\"native_video_analyzed\":false,\"process_wall_ms\":6962,\"schema\":1,\"time_base\":[1,1],\"trust\":\"untrusted_model_hypotheses\"}",
+    "stderr_tail": ""
+  }
+]

@@ -1,0 +1,51 @@
+train n=1000 train-only z-score: dimension=71, learnable parameters=1853
+model created; first prior argmax=local_motion learned=hold
+train/learned n=1000, correct=998, accuracy=0.998
+  hold               [200, 0, 0, 0, 0] F1=0.995
+  local_motion       [2, 198, 0, 0, 0] F1=0.995
+  global_translation [0, 0, 200, 0, 0] F1=1.000
+  cut                [0, 0, 0, 200, 0] F1=1.000
+  exposure_flash     [0, 0, 0, 0, 200] F1=1.000
+  macro-F1=0.9980
+train/heuristic n=1000, correct=776, accuracy=0.776
+  hold               [200, 0, 0, 0, 0] F1=0.654
+  local_motion       [200, 0, 0, 0, 0] F1=0.000
+  global_translation [12, 0, 188, 0, 0] F1=0.969
+  cut                [0, 12, 0, 188, 0] F1=0.969
+  exposure_flash     [0, 0, 0, 0, 200] F1=1.000
+  macro-F1=0.7183
+  learned softmax <0.60: 1 (not calibrated)
+dev/learned n=250, correct=247, accuracy=0.988
+  hold               [49, 1, 0, 0, 0] F1=0.970
+  local_motion       [2, 48, 0, 0, 0] F1=0.970
+  global_translation [0, 0, 50, 0, 0] F1=1.000
+  cut                [0, 0, 0, 50, 0] F1=1.000
+  exposure_flash     [0, 0, 0, 0, 50] F1=1.000
+  macro-F1=0.9880
+dev/heuristic n=250, correct=182, accuracy=0.728
+  hold               [50, 0, 0, 0, 0] F1=0.633
+  local_motion       [50, 0, 0, 0, 0] F1=0.000
+  global_translation [8, 0, 42, 0, 0] F1=0.913
+  cut                [0, 10, 0, 40, 0] F1=0.889
+  exposure_flash     [0, 0, 0, 0, 50] F1=1.000
+  macro-F1=0.6870
+  learned softmax <0.60: 0 (not calibrated)
+held-out/learned n=400, correct=399, accuracy=0.998
+  hold               [79, 1, 0, 0, 0] F1=0.994
+  local_motion       [0, 80, 0, 0, 0] F1=0.994
+  global_translation [0, 0, 80, 0, 0] F1=1.000
+  cut                [0, 0, 0, 80, 0] F1=1.000
+  exposure_flash     [0, 0, 0, 0, 80] F1=1.000
+  macro-F1=0.9975
+held-out/heuristic n=400, correct=303, accuracy=0.757
+  hold               [80, 0, 0, 0, 0] F1=0.653
+  local_motion       [80, 0, 0, 0, 0] F1=0.000
+  global_translation [5, 0, 75, 0, 0] F1=0.968
+  cut                [0, 12, 0, 68, 0] F1=0.919
+  exposure_flash     [0, 0, 0, 0, 80] F1=1.000
+  macro-F1=0.7079
+  learned softmax <0.60: 1 (not calibrated)
+challenge monotone_fade (not transient flash): [11, 6, 11, 12, 0]; softmax<0.60=19
+challenge translation+flash (multi-label): [0, 0, 35, 0, 5]; softmax<0.60=6
+challenge second local trajectory: [0, 40, 0, 0, 0]; softmax<0.60=0
+challenge textureless_hold (no motion visible): [12, 28, 0, 0, 0]; softmax<0.60=1

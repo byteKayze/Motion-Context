@@ -1,0 +1,29 @@
+fit raw+decoded train-only n=3680 features=91 parameters=3142
+dev/argmax n=1560 gate known>=0.00, unknown<1.00
+  hold               [360, 0, 0, 0, 0, 0]
+  local_motion       [1, 199, 0, 0, 0, 0]
+  global_translation [0, 0, 200, 0, 0, 0]
+  cut                [0, 0, 0, 200, 0, 0]
+  exposure_flash     [0, 0, 0, 0, 200, 0]
+  unknown            [0, 0, 0, 0, 0, 400]
+  macro-F1=0.9994 OOD abstention recall=1.0000 known coverage=1.0000 accepted known accuracy=0.9991 abstain precision=1.0000
+  OOD kind 0: 80/80 abstained
+  OOD kind 1: 80/80 abstained
+  OOD kind 2: 80/80 abstained
+  OOD kind 3: 80/80 abstained
+  OOD kind 4: 80/80 abstained
+  extra flat hold 160/160 accepted correctly
+dev/calibrated n=1560 gate known>=0.00, unknown<0.35
+  hold               [360, 0, 0, 0, 0, 0]
+  local_motion       [1, 199, 0, 0, 0, 0]
+  global_translation [0, 0, 200, 0, 0, 0]
+  cut                [0, 0, 0, 200, 0, 0]
+  exposure_flash     [0, 0, 0, 0, 200, 0]
+  unknown            [0, 0, 0, 0, 0, 400]
+  macro-F1=0.9994 OOD abstention recall=1.0000 known coverage=1.0000 accepted known accuracy=0.9991 abstain precision=1.0000
+  OOD kind 0: 80/80 abstained
+  OOD kind 1: 80/80 abstained
+  OOD kind 2: 80/80 abstained
+  OOD kind 3: 80/80 abstained
+  OOD kind 4: 80/80 abstained
+  extra flat hold 160/160 accepted correctly

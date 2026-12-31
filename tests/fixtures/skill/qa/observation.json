@@ -1,0 +1,58 @@
+{
+  "schema_version": "0.1",
+  "source": {
+    "sha256": "7cf0797a05f0da48c6d4df8521c3ec4828ff470467642d7a6ee4dc1887b63a92",
+    "duration_us": 4000000,
+    "width": 320,
+    "height": 568,
+    "audio_status": "absent",
+    "review_status": "synthetic_fixture"
+  },
+  "observations": [
+    {
+      "id": "cut-1500000",
+      "start_us": 1458333,
+      "end_us": 1541667,
+      "dimension": "transition",
+      "status": "measured",
+      "finding": "Known synthetic color/shape hard cut detected at exact presentation timestamp.",
+      "evidence": [
+        {
+          "timestamp_us": 1500000,
+          "kind": "renderer_log",
+          "ref": "cuts.log"
+        }
+      ],
+      "transfer": "Use detector output as a review candidate, not an aesthetic score.",
+      "limitations": "Synthetic fixture; transition detector not validated on real edits."
+    },
+    {
+      "id": "cut-2500000",
+      "start_us": 2458333,
+      "end_us": 2541667,
+      "dimension": "transition",
+      "status": "measured",
+      "finding": "Known synthetic color/shape hard cut detected at exact presentation timestamp.",
+      "evidence": [
+        {
+          "timestamp_us": 2500000,
+          "kind": "renderer_log",
+          "ref": "cuts.log"
+        }
+      ],
+      "transfer": "Use detector output as a review candidate, not an aesthetic score.",
+      "limitations": "Synthetic fixture; transition detector not validated on real edits."
+    },
+    {
+      "id": "audio",
+      "start_us": 0,
+      "end_us": 4000000,
+      "dimension": "audio_sync",
+      "status": "unavailable",
+      "finding": "No audio track in deliberately silent fixture.",
+      "evidence": [],
+      "transfer": "No sync assessment.",
+      "limitations": "Silent fixture only."
+    }
+  ]
+}

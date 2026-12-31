@@ -1,0 +1,4482 @@
+[
+  {
+    "id": "test-8-00-0",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16800000,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-00-1",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16800009,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-00-2",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16800018,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-00-3",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16800027,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-00-4",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16800036,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-00-5",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16800045,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-00-6",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16800054,
+    "unknown_kind": 2,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-01-0",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16800097,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-01-1",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16800106,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-01-2",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16800115,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-01-3",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16800124,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-01-4",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16800133,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-01-5",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16800142,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-01-6",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16800151,
+    "unknown_kind": 3,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-02-0",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16800194,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-02-1",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16800203,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-02-2",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16800212,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-02-3",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16800221,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-02-4",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16800230,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-02-5",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16800239,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-02-6",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16800248,
+    "unknown_kind": 4,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-03-0",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16800291,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-03-1",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16800300,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-03-2",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16800309,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-03-3",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16800318,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-03-4",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16800327,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-03-5",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16800336,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-03-6",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16800345,
+    "unknown_kind": 5,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-04-0",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16800388,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-04-1",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16800397,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-04-2",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16800406,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-04-3",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16800415,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-04-4",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16800424,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-04-5",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16800433,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-04-6",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16800442,
+    "unknown_kind": 0,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-05-0",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16800485,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-05-1",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16800494,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-05-2",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16800503,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-05-3",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16800512,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-05-4",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16800521,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-05-5",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16800530,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-05-6",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16800539,
+    "unknown_kind": 1,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-06-0",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16800582,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-06-1",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16800591,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-06-2",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16800600,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-06-3",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16800609,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-06-4",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16800618,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-06-5",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16800627,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-06-6",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16800636,
+    "unknown_kind": 2,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-07-0",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16800679,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-07-1",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16800688,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-07-2",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16800697,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-07-3",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16800706,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-07-4",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16800715,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-8-07-5",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16800724,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-8-07-6",
+    "family": "test-stairwell",
+    "fam": 8,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16800733,
+    "unknown_kind": 3,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-00-0",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16900000,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-00-1",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16900009,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-00-2",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16900018,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-00-3",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16900027,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-00-4",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16900036,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-00-5",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16900045,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-00-6",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16900054,
+    "unknown_kind": 3,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-01-0",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16900097,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-01-1",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16900106,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-01-2",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16900115,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-01-3",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16900124,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-01-4",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16900133,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-01-5",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16900142,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-01-6",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16900151,
+    "unknown_kind": 4,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-02-0",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16900194,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-02-1",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16900203,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-02-2",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16900212,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-02-3",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16900221,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-02-4",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16900230,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-02-5",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16900239,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-02-6",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16900248,
+    "unknown_kind": 5,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-03-0",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16900291,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-03-1",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16900300,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-03-2",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16900309,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-03-3",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16900318,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-03-4",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16900327,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-03-5",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16900336,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-03-6",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16900345,
+    "unknown_kind": 0,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-04-0",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16900388,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-04-1",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16900397,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-04-2",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16900406,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-04-3",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16900415,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-04-4",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16900424,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-04-5",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16900433,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-04-6",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16900442,
+    "unknown_kind": 1,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-05-0",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16900485,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-05-1",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16900494,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-05-2",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16900503,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-05-3",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16900512,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-05-4",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16900521,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-05-5",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16900530,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-05-6",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16900539,
+    "unknown_kind": 2,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-06-0",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16900582,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-06-1",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16900591,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-06-2",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16900600,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-06-3",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16900609,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-06-4",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16900618,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-06-5",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16900627,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-06-6",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16900636,
+    "unknown_kind": 3,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-07-0",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 16900679,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-07-1",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 16900688,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-07-2",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 16900697,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-07-3",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 16900706,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-07-4",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 16900715,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-9-07-5",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 16900724,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-9-07-6",
+    "family": "test-lanterns",
+    "fam": 9,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 16900733,
+    "unknown_kind": 4,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-00-0",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17000000,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-00-1",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17000009,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-00-2",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17000018,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-00-3",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17000027,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-00-4",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17000036,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-00-5",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17000045,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-00-6",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17000054,
+    "unknown_kind": 4,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-01-0",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17000097,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-01-1",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17000106,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-01-2",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17000115,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-01-3",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17000124,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-01-4",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17000133,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-01-5",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17000142,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-01-6",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17000151,
+    "unknown_kind": 5,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-02-0",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17000194,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-02-1",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17000203,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-02-2",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17000212,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-02-3",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17000221,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-02-4",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17000230,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-02-5",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17000239,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-02-6",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17000248,
+    "unknown_kind": 0,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-03-0",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17000291,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-03-1",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17000300,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-03-2",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17000309,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-03-3",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17000318,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-03-4",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17000327,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-03-5",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17000336,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-03-6",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17000345,
+    "unknown_kind": 1,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-04-0",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17000388,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-04-1",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17000397,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-04-2",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17000406,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-04-3",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17000415,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-04-4",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17000424,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-04-5",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17000433,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-04-6",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17000442,
+    "unknown_kind": 2,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-05-0",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17000485,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-05-1",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17000494,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-05-2",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17000503,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-05-3",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17000512,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-05-4",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17000521,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-05-5",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17000530,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-05-6",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17000539,
+    "unknown_kind": 3,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-06-0",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17000582,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-06-1",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17000591,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-06-2",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17000600,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-06-3",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17000609,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-06-4",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17000618,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-06-5",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17000627,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-06-6",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17000636,
+    "unknown_kind": 4,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-07-0",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17000679,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-07-1",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17000688,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-07-2",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17000697,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-07-3",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17000706,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-07-4",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17000715,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-10-07-5",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17000724,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-10-07-6",
+    "family": "test-ceramic",
+    "fam": 10,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17000733,
+    "unknown_kind": 5,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-00-0",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17100000,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-00-1",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17100009,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-00-2",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17100018,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-00-3",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17100027,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-00-4",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17100036,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-00-5",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17100045,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-00-6",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17100054,
+    "unknown_kind": 5,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-01-0",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17100097,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-01-1",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17100106,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-01-2",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17100115,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-01-3",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17100124,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-01-4",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17100133,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-01-5",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17100142,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-01-6",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17100151,
+    "unknown_kind": 0,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-02-0",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17100194,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-02-1",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17100203,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-02-2",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17100212,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-02-3",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17100221,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-02-4",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17100230,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-02-5",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17100239,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-02-6",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17100248,
+    "unknown_kind": 1,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-03-0",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17100291,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-03-1",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17100300,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-03-2",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17100309,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-03-3",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17100318,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-03-4",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17100327,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-03-5",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17100336,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-03-6",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17100345,
+    "unknown_kind": 2,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-04-0",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17100388,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-04-1",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17100397,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-04-2",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17100406,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-04-3",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17100415,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-04-4",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17100424,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-04-5",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17100433,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-04-6",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17100442,
+    "unknown_kind": 3,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-05-0",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17100485,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-05-1",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17100494,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-05-2",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17100503,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-05-3",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17100512,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-05-4",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17100521,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-05-5",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17100530,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-05-6",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17100539,
+    "unknown_kind": 4,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-06-0",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17100582,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-06-1",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17100591,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-06-2",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17100600,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-06-3",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17100609,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-06-4",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17100618,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-06-5",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17100627,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-06-6",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17100636,
+    "unknown_kind": 5,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-07-0",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "hold",
+    "label_id": 0,
+    "seed": 17100679,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-07-1",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "local_motion",
+    "label_id": 1,
+    "seed": 17100688,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-07-2",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "global_translation",
+    "label_id": 2,
+    "seed": 17100697,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-07-3",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "cut",
+    "label_id": 3,
+    "seed": 17100706,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-07-4",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "exposure_flash",
+    "label_id": 4,
+    "seed": 17100715,
+    "unknown_kind": null,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  },
+  {
+    "id": "test-11-07-5",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "chroma_change",
+    "label_id": 5,
+    "seed": 17100724,
+    "unknown_kind": null,
+    "fps": 30,
+    "source_frames": 30,
+    "macro": false,
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  {
+    "id": "test-11-07-6",
+    "family": "test-aquarium",
+    "fam": 11,
+    "label": "unknown",
+    "label_id": 6,
+    "seed": 17100733,
+    "unknown_kind": 0,
+    "fps": 24,
+    "source_frames": 24,
+    "macro": true,
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ]
+  }
+]

@@ -1,0 +1,790 @@
+{
+  "warning": "ALREADY-SEEN 30 authored design diagnostic after frozen final. Not independent; architecture informed by earlier failure. No tuning.",
+  "rows": [
+    {
+      "id": "01-01-paper-city-hold",
+      "family": "paper-city",
+      "truth": "hold",
+      "old_truth": "hold",
+      "v5_label": "hold",
+      "abstained": false,
+      "scores": [
+        0.999882,
+        6.1e-05,
+        3e-06,
+        4e-06,
+        1.1e-05,
+        3.8e-05,
+        0.0
+      ],
+      "raw_rgb_sha": "dc9080da9c60f989d71726d2c7dd530d74b7789b2f685e85bf94158e7e23ef8c",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "01-02-paper-city-local_motion",
+      "family": "paper-city",
+      "truth": "local_motion",
+      "old_truth": "local_motion",
+      "v5_label": "local_motion",
+      "abstained": false,
+      "scores": [
+        0.000464,
+        0.999488,
+        2e-06,
+        2e-06,
+        2e-06,
+        3.6e-05,
+        7e-06
+      ],
+      "raw_rgb_sha": "5e50386c8eeb92adca391b8090345ea8009c3c78b0a7bc0603694779416c4c7f",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "01-03-paper-city-global_translation",
+      "family": "paper-city",
+      "truth": "global_translation",
+      "old_truth": "global_translation",
+      "v5_label": "global_translation",
+      "abstained": false,
+      "scores": [
+        2e-05,
+        1.1e-05,
+        0.99926,
+        1.3e-05,
+        2.1e-05,
+        2e-06,
+        0.000673
+      ],
+      "raw_rgb_sha": "35b3cef486008621a6f9cb8e82ecef7386f6d646eb9159aad8b9a5f8443c151b",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "01-04-paper-city-cut",
+      "family": "paper-city",
+      "truth": "cut",
+      "old_truth": "cut",
+      "v5_label": "cut",
+      "abstained": false,
+      "scores": [
+        0.065958,
+        0.009268,
+        0.000424,
+        0.913831,
+        0.000396,
+        1e-06,
+        0.010122
+      ],
+      "raw_rgb_sha": "dc5cfe083849f3a8d18b5e9d83263fffdfac4fa67357421cfffaca27ef8c761f",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "01-05-paper-city-exposure_flash",
+      "family": "paper-city",
+      "truth": "exposure_flash",
+      "old_truth": "exposure_flash",
+      "v5_label": "exposure_flash",
+      "abstained": false,
+      "scores": [
+        0.000168,
+        4e-06,
+        5.5e-05,
+        3.2e-05,
+        0.999728,
+        1e-05,
+        3e-06
+      ],
+      "raw_rgb_sha": "ef1f6738395fdcd38b37de31cee0c3fdee40ddbd1a45573a72ae33c8fd7ec76a",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "01-06-paper-city-unknown",
+      "family": "paper-city",
+      "truth": "unknown",
+      "old_truth": "unknown",
+      "v5_label": "unknown",
+      "abstained": true,
+      "scores": [
+        0.0,
+        0.0,
+        0.00032,
+        0.000336,
+        4.4e-05,
+        0.007815,
+        0.991485
+      ],
+      "raw_rgb_sha": "e96b2adf063ae04bfc9646f25a2be78e781e7e26f7b213e661d93b795af931ae",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "02-01-signal-glass-hold",
+      "family": "signal-glass",
+      "truth": "hold",
+      "old_truth": "hold",
+      "v5_label": "hold",
+      "abstained": false,
+      "scores": [
+        0.999927,
+        2.7e-05,
+        2e-06,
+        3e-06,
+        1e-05,
+        3.1e-05,
+        0.0
+      ],
+      "raw_rgb_sha": "d2b9912815656650a5f453c3a73dd8f8074367bf107d83c9c21ad287bf92fbc3",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "02-02-signal-glass-local_motion",
+      "family": "signal-glass",
+      "truth": "local_motion",
+      "old_truth": "local_motion",
+      "v5_label": "hold",
+      "abstained": false,
+      "scores": [
+        0.941013,
+        0.058001,
+        1.7e-05,
+        4e-05,
+        8e-05,
+        0.000837,
+        1.2e-05
+      ],
+      "raw_rgb_sha": "be7547e9c301f9ea7d25f468f08ff7de448e56506f8aa89e34c1d89d6c044d91",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "02-03-signal-glass-global_translation",
+      "family": "signal-glass",
+      "truth": "global_translation",
+      "old_truth": "global_translation",
+      "v5_label": "global_translation",
+      "abstained": false,
+      "scores": [
+        4.7e-05,
+        2e-06,
+        0.999633,
+        5e-06,
+        3.3e-05,
+        0.0,
+        0.00028
+      ],
+      "raw_rgb_sha": "ae0b9b94f8b1e58a43455d950b3d76b038acd3f222ca6b2bb0b843693d1f3085",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "02-04-signal-glass-cut",
+      "family": "signal-glass",
+      "truth": "cut",
+      "old_truth": "cut",
+      "v5_label": "cut",
+      "abstained": false,
+      "scores": [
+        1.2e-05,
+        0.000169,
+        8e-06,
+        0.999551,
+        1.7e-05,
+        4e-06,
+        0.000237
+      ],
+      "raw_rgb_sha": "14586ad0e37101e2742f840aa004f8799069258464bab98c19279729c8ae09cc",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "02-05-signal-glass-exposure_flash",
+      "family": "signal-glass",
+      "truth": "exposure_flash",
+      "old_truth": "exposure_flash",
+      "v5_label": "exposure_flash",
+      "abstained": false,
+      "scores": [
+        9.6e-05,
+        2e-06,
+        4.4e-05,
+        3.9e-05,
+        0.999807,
+        8e-06,
+        4e-06
+      ],
+      "raw_rgb_sha": "3f0a6bd681b2e7a67fe37377c906334bb04bd6c04cb735cf022276d54d34ee4e",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "02-06-signal-glass-unknown",
+      "family": "signal-glass",
+      "truth": "chroma_change",
+      "old_truth": "unknown",
+      "v5_label": "chroma_change",
+      "abstained": false,
+      "scores": [
+        1e-06,
+        4e-06,
+        1e-06,
+        2e-06,
+        1e-06,
+        0.99999,
+        0.0
+      ],
+      "raw_rgb_sha": "3894312b0107a64f2a6b39a6fac2dc01db6c94ac32a21d8b4d7c6072856a7b96",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "03-01-orbital-atlas-hold",
+      "family": "orbital-atlas",
+      "truth": "hold",
+      "old_truth": "hold",
+      "v5_label": "hold",
+      "abstained": false,
+      "scores": [
+        0.999914,
+        3.5e-05,
+        1e-06,
+        3e-06,
+        8e-06,
+        4e-05,
+        0.0
+      ],
+      "raw_rgb_sha": "8f009e18b00509d3e9d67a51e0d0e16c78acad4b19fea6b510065dafd33a0e31",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "03-02-orbital-atlas-local_motion",
+      "family": "orbital-atlas",
+      "truth": "local_motion",
+      "old_truth": "local_motion",
+      "v5_label": "local_motion",
+      "abstained": false,
+      "scores": [
+        0.002118,
+        0.997863,
+        1e-06,
+        3e-06,
+        5e-06,
+        8e-06,
+        3e-06
+      ],
+      "raw_rgb_sha": "fec732622a1decc8bda8be685d9c596d2d80d382e79926be7758b0ce89e5ee71",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "03-03-orbital-atlas-global_translation",
+      "family": "orbital-atlas",
+      "truth": "global_translation",
+      "old_truth": "global_translation",
+      "v5_label": "global_translation",
+      "abstained": false,
+      "scores": [
+        0.000427,
+        2.3e-05,
+        0.99938,
+        2.4e-05,
+        4.6e-05,
+        1e-06,
+        0.0001
+      ],
+      "raw_rgb_sha": "d41133378214a1b3ab87bf5c6509469f53daa9ccc8d06995cb04ed011a5f9ff2",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "03-04-orbital-atlas-cut",
+      "family": "orbital-atlas",
+      "truth": "cut",
+      "old_truth": "cut",
+      "v5_label": "cut",
+      "abstained": false,
+      "scores": [
+        3e-06,
+        1.8e-05,
+        1e-05,
+        0.999947,
+        4e-06,
+        3e-06,
+        1.6e-05
+      ],
+      "raw_rgb_sha": "6570d341a24c3861dbe55281b33dc9844d5033113e13ec37a86c35affcc02cb4",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "03-05-orbital-atlas-exposure_flash",
+      "family": "orbital-atlas",
+      "truth": "exposure_flash",
+      "old_truth": "exposure_flash",
+      "v5_label": "exposure_flash",
+      "abstained": false,
+      "scores": [
+        5.1e-05,
+        1e-06,
+        2.6e-05,
+        4.3e-05,
+        0.999865,
+        8e-06,
+        7e-06
+      ],
+      "raw_rgb_sha": "b24c76ae88b42125ecd7a222ac2db378ae15e6db5cb1d351a071df24083babc4",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "03-06-orbital-atlas-unknown",
+      "family": "orbital-atlas",
+      "truth": "unknown",
+      "old_truth": "unknown",
+      "v5_label": "unknown",
+      "abstained": true,
+      "scores": [
+        4.8e-05,
+        2.3e-05,
+        3.4e-05,
+        5e-06,
+        5e-06,
+        0.0,
+        0.999885
+      ],
+      "raw_rgb_sha": "13350804c5f90936d5c65d1ac1ae4888879bf818a6365337cd33d37594b9d1cb",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "04-01-paper-theatre-hold",
+      "family": "paper-theatre",
+      "truth": "hold",
+      "old_truth": "hold",
+      "v5_label": "hold",
+      "abstained": false,
+      "scores": [
+        0.999687,
+        4.9e-05,
+        3e-06,
+        5e-06,
+        2.4e-05,
+        0.000231,
+        1e-06
+      ],
+      "raw_rgb_sha": "3d0d3d99b3b098e9e44634358a26ec872bdb8d36aa7e69d3bc2a8fabe06ae6ae",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "04-02-paper-theatre-local_motion",
+      "family": "paper-theatre",
+      "truth": "local_motion",
+      "old_truth": "local_motion",
+      "v5_label": "hold",
+      "abstained": false,
+      "scores": [
+        0.851285,
+        0.147534,
+        1.7e-05,
+        0.000155,
+        0.000137,
+        0.000855,
+        1.6e-05
+      ],
+      "raw_rgb_sha": "731459f909d19472bd4b1f14f57f855a2ef14cf21b8231b7a6d492e8bb9e885a",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "04-03-paper-theatre-global_translation",
+      "family": "paper-theatre",
+      "truth": "global_translation",
+      "old_truth": "global_translation",
+      "v5_label": "global_translation",
+      "abstained": false,
+      "scores": [
+        0.0,
+        3.7e-05,
+        0.999923,
+        7e-06,
+        2e-06,
+        1.1e-05,
+        1.9e-05
+      ],
+      "raw_rgb_sha": "ea191f9026d8264f1a00a9ac40ddfe72f84888fdebfcfeef81b8e45d7a51c14f",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "04-04-paper-theatre-cut",
+      "family": "paper-theatre",
+      "truth": "cut",
+      "old_truth": "cut",
+      "v5_label": "cut",
+      "abstained": false,
+      "scores": [
+        5e-06,
+        2.8e-05,
+        5e-06,
+        0.99992,
+        1.1e-05,
+        2e-06,
+        2.8e-05
+      ],
+      "raw_rgb_sha": "2b6856cd9e9e6463050e0ffa35a49cb456edcb4a99fa6b3b6d786ac266afa625",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "04-05-paper-theatre-exposure_flash",
+      "family": "paper-theatre",
+      "truth": "exposure_flash",
+      "old_truth": "exposure_flash",
+      "v5_label": "exposure_flash",
+      "abstained": false,
+      "scores": [
+        5.6e-05,
+        1e-06,
+        2.8e-05,
+        4.1e-05,
+        0.99986,
+        7e-06,
+        7e-06
+      ],
+      "raw_rgb_sha": "d8f87f3e59e2682b138caa9bc059886b84cf646830cf2ae3c3a8ec9ec192067d",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "04-06-paper-theatre-unknown",
+      "family": "paper-theatre",
+      "truth": "unknown",
+      "old_truth": "unknown",
+      "v5_label": "unknown",
+      "abstained": true,
+      "scores": [
+        0.0,
+        7.9e-05,
+        0.00025,
+        0.008187,
+        9e-06,
+        0.009406,
+        0.982069
+      ],
+      "raw_rgb_sha": "ecbcc745936e1aab3265152cdd46ecf2a01e6832eba8f148f680ee69c862fe6d",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "05-01-gel-poster-hold",
+      "family": "gel-poster",
+      "truth": "hold",
+      "old_truth": "hold",
+      "v5_label": "hold",
+      "abstained": false,
+      "scores": [
+        0.999948,
+        2.3e-05,
+        1e-06,
+        2e-06,
+        8e-06,
+        1.7e-05,
+        0.0
+      ],
+      "raw_rgb_sha": "699a46c68669a2bb10522509ca7837dd25c6384fc396fddf4ab1ae1c0610b694",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "05-02-gel-poster-local_motion",
+      "family": "gel-poster",
+      "truth": "local_motion",
+      "old_truth": "local_motion",
+      "v5_label": "local_motion",
+      "abstained": false,
+      "scores": [
+        0.000396,
+        0.999461,
+        3e-06,
+        5e-06,
+        3e-06,
+        1e-06,
+        0.000132
+      ],
+      "raw_rgb_sha": "a1da71b8579979c2f55804aa89aba26d770394c966c3619c2db6ab96e59c1d23",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "05-03-gel-poster-global_translation",
+      "family": "gel-poster",
+      "truth": "global_translation",
+      "old_truth": "global_translation",
+      "v5_label": "global_translation",
+      "abstained": false,
+      "scores": [
+        0.000115,
+        3e-06,
+        0.999114,
+        1.5e-05,
+        4.4e-05,
+        1e-06,
+        0.000709
+      ],
+      "raw_rgb_sha": "71039a67803abb58677ea161f9d682f4523cd133015b2bda8a12a5aa96748a74",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "05-04-gel-poster-cut",
+      "family": "gel-poster",
+      "truth": "cut",
+      "old_truth": "cut",
+      "v5_label": "cut",
+      "abstained": false,
+      "scores": [
+        2.9e-05,
+        5.8e-05,
+        7e-06,
+        0.999867,
+        2.3e-05,
+        1e-06,
+        1.4e-05
+      ],
+      "raw_rgb_sha": "49e46a4efa0a8770234654205b5ff36b390a308cf01299a11ad0710c8f0fd537",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "05-05-gel-poster-exposure_flash",
+      "family": "gel-poster",
+      "truth": "exposure_flash",
+      "old_truth": "exposure_flash",
+      "v5_label": "exposure_flash",
+      "abstained": false,
+      "scores": [
+        6.7e-05,
+        1e-06,
+        2.6e-05,
+        5e-05,
+        0.99984,
+        6e-06,
+        1e-05
+      ],
+      "raw_rgb_sha": "ac4e3fa3d9606a24f72f5d91f843970724c049a97344ad5c64e3f2a759cee93a",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    },
+    {
+      "id": "05-06-gel-poster-unknown",
+      "family": "gel-poster",
+      "truth": "unknown",
+      "old_truth": "unknown",
+      "v5_label": "unknown",
+      "abstained": true,
+      "scores": [
+        0.0,
+        3e-06,
+        6e-06,
+        1e-06,
+        1e-06,
+        0.0,
+        0.999988
+      ],
+      "raw_rgb_sha": "546280303b24ba55da0c4c0cd5254ed702b3d8fd762f1b51428f2245672e7a26",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ]
+    }
+  ],
+  "common_n": 25,
+  "common_correct": 23,
+  "global_correct": 5,
+  "chroma_correct": 1,
+  "unknown_correct": 4
+}

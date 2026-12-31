@@ -1,0 +1,23 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Motion evidence matrix v0.1",
+ "type":"object","additionalProperties":false,
+ "required":["schema_version","source","observations"],
+ "properties":{
+  "schema_version":{"const":"0.1"},
+  "source":{"type":"object","additionalProperties":false,"required":["sha256","duration_us","width","height","audio_status","review_status"],"properties":{
+   "sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"},"duration_us":{"type":"integer","minimum":1},"width":{"type":"integer","minimum":1},"height":{"type":"integer","minimum":1},
+   "audio_status":{"enum":["present","absent","unavailable"]},"review_status":{"enum":["fully_reviewed","partial","unavailable","synthetic_fixture"]}
+  }},
+  "observations":{"type":"array","items":{"type":"object","additionalProperties":false,
+   "required":["id","start_us","end_us","dimension","status","finding","evidence","transfer","limitations"],
+   "properties":{
+    "id":{"type":"string","minLength":1},"start_us":{"type":"integer","minimum":0},"end_us":{"type":"integer","minimum":1},
+    "dimension":{"enum":["frame","composition","timing","easing","typography","mask","transition","audio_sync","artifact","quality_gate"]},
+    "status":{"enum":["measured","observed","inferred","unavailable"]},
+    "finding":{"type":"string","minLength":1},"evidence":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["timestamp_us","kind","ref"],"properties":{"timestamp_us":{"type":"integer","minimum":0},"kind":{"enum":["decoded_frame","continuous_preview","probe","audio_measure","manual_review","renderer_log"]},"ref":{"type":"string","minLength":1}}}},
+    "transfer":{"type":"string","description":"Generalized technique for a new original piece, not an instruction to copy."},"limitations":{"type":"string"}
+   },"allOf":[{"if":{"properties":{"status":{"enum":["measured","observed"]}}},"then":{"properties":{"evidence":{"minItems":1}}}},{"if":{"properties":{"status":{"enum":["inferred","unavailable"]}}},"then":{"properties":{"limitations":{"minLength":1}}}}]
+  }}
+ }
+}

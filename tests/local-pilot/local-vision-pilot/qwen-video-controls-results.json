@@ -1,0 +1,20 @@
+[
+  {
+    "case": "qwen-video12-2fps",
+    "exit_code": 0,
+    "timeout": false,
+    "wall_s": 6.309,
+    "peak_rss_kib": 2545804,
+    "stdout": "moves to the right",
+    "stderr_tail": "warn: LLAMA_ARG_OFFLINE environment variable is set, but will be overwritten by command line argument --offline\n0.01.706.919 I cmn          init: llama threadpool init, n_threads = 2\n0.01.847.137 W load_hparams: Qwen-VL models require at minimum 1024 image tokens to function correctly on grounding tasks\n0.01.847.148 W load_hparams: if you encounter problems with accuracy, try adding --image-min-tokens 1024\n0.01.847.149 W load_hparams: more info: https://github.com/ggml-org/llama.cpp/issues/16842\n\n0.01.847.151 W load_hparams: image max tokens is capped to 2116 by default, the model supports up to 4096\n0.01.847.151 W load_hparams: use --image-max-tokens to raise it, this needs more memory\n0.02.855.874 I mtmd_cli_context: chat template example:\n<|im_start|>system\nYou are a helpful assistant<|im_end|>\n<|im_start|>user\nHello<|im_end|>\n<|im_start|>assistant\nHi there<|im_end|>\n<|im_start|>user\nHow are you?<|im_end|>\n<|im_start|>assistant\n\n0.02.855.891 I main: loading model: <pilot>/Qwen3VL-2B-Instruct-Q4_K_M.gguf\n0.02.856.074 W WARN: This is an experimental CLI for testing multimodal capability.\n0.02.856.084 W       For normal use cases, please use the standard llama-cli\n0.03.099.458 I encoding mtmd batch, n_chunks = 1 (done = 1, total = 3)\n0.04.781.321 I mtmd batch encoding done in 1682 ms\n"
+  },
+  {
+    "case": "qwen-video21-2fps",
+    "exit_code": 0,
+    "timeout": false,
+    "wall_s": 4.228,
+    "peak_rss_kib": 2546264,
+    "stdout": "moves to the right",
+    "stderr_tail": "warn: LLAMA_ARG_OFFLINE environment variable is set, but will be overwritten by command line argument --offline\n0.00.783.994 I cmn          init: llama threadpool init, n_threads = 2\n0.00.800.309 W load_hparams: Qwen-VL models require at minimum 1024 image tokens to function correctly on grounding tasks\n0.00.800.319 W load_hparams: if you encounter problems with accuracy, try adding --image-min-tokens 1024\n0.00.800.320 W load_hparams: more info: https://github.com/ggml-org/llama.cpp/issues/16842\n\n0.00.800.322 W load_hparams: image max tokens is capped to 2116 by default, the model supports up to 4096\n0.00.800.322 W load_hparams: use --image-max-tokens to raise it, this needs more memory\n0.01.128.571 I mtmd_cli_context: chat template example:\n<|im_start|>system\nYou are a helpful assistant<|im_end|>\n<|im_start|>user\nHello<|im_end|>\n<|im_start|>assistant\nHi there<|im_end|>\n<|im_start|>user\nHow are you?<|im_end|>\n<|im_start|>assistant\n\n0.01.128.588 I main: loading model: <pilot>/Qwen3VL-2B-Instruct-Q4_K_M.gguf\n0.01.128.892 W WARN: This is an experimental CLI for testing multimodal capability.\n0.01.128.900 W       For normal use cases, please use the standard llama-cli\n0.01.366.566 I encoding mtmd batch, n_chunks = 1 (done = 1, total = 3)\n0.02.944.145 I mtmd batch encoding done in 1578 ms\n"
+  }
+]

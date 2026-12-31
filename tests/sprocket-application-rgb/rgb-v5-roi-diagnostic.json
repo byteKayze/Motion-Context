@@ -1,0 +1,62 @@
+[
+  {
+    "id": "local_gate/carrier",
+    "roi": [
+      0,
+      205,
+      360,
+      230
+    ],
+    "predicted": "global_translation",
+    "score": 0.975798,
+    "note": "Exploratory; no direction or full-scene classification inferred."
+  },
+  {
+    "id": "opposing_reels/top",
+    "roi": [
+      0,
+      65,
+      360,
+      250
+    ],
+    "predicted": "global_translation",
+    "score": 0.999919,
+    "note": "Exploratory; no direction or full-scene classification inferred."
+  },
+  {
+    "id": "opposing_reels/bottom",
+    "roi": [
+      0,
+      325,
+      360,
+      250
+    ],
+    "predicted": "global_translation",
+    "score": 0.999897,
+    "note": "Exploratory; no direction or full-scene classification inferred."
+  },
+  {
+    "id": "periodic_film/film",
+    "roi": [
+      72,
+      0,
+      216,
+      640
+    ],
+    "predicted": "unknown",
+    "score": 0.992747,
+    "note": "Exploratory; no direction or full-scene classification inferred."
+  },
+  {
+    "id": "iris/lens",
+    "roi": [
+      5,
+      145,
+      350,
+      350
+    ],
+    "predicted": "hold",
+    "score": 0.926048,
+    "note": "Exploratory; no direction or full-scene classification inferred."
+  }
+]

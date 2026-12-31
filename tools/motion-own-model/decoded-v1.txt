@@ -1,0 +1,15 @@
+decoded-held-out/learned n=400, correct=383, accuracy=0.957
+  hold               [64, 16, 0, 0, 0] F1=0.883
+  local_motion       [1, 79, 0, 0, 0] F1=0.903
+  global_translation [0, 0, 80, 0, 0] F1=1.000
+  cut                [0, 0, 0, 80, 0] F1=1.000
+  exposure_flash     [0, 0, 0, 0, 80] F1=1.000
+  macro-F1=0.9571
+decoded-held-out/heuristic n=400, correct=301, accuracy=0.752
+  hold               [80, 0, 0, 0, 0] F1=0.650
+  local_motion       [80, 0, 0, 0, 0] F1=0.000
+  global_translation [6, 0, 74, 0, 0] F1=0.961
+  cut                [0, 13, 0, 67, 0] F1=0.912
+  exposure_flash     [0, 0, 0, 0, 80] F1=1.000
+  macro-F1=0.7046
+  learned softmax <0.60: 1 (not calibrated)

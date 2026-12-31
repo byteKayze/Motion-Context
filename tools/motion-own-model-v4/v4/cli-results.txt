@@ -1,0 +1,2 @@
+{"runs": 30, "median_wall_ms": 2.5291195001955202, "p95_wall_ms": 4.607702999692265, "max_rss_kib": 8876, "includes_fork_exec_and_model_load": true}
+86/86 actual CLI assertions passed

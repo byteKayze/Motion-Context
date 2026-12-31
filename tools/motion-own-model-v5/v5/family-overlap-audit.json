@@ -1,0 +1,81 @@
+{
+  "all_noncut": {
+    "n": 192,
+    "v3": {
+      "common_n": 128,
+      "common_correct": 122,
+      "common_accepted": 127,
+      "global_n": 32,
+      "global_correct": 26,
+      "chroma_n": 32,
+      "chroma_correct": 0,
+      "chroma_false_hold": 30,
+      "unknown_n": 32,
+      "unknown_reject": 23
+    },
+    "v4": {
+      "common_n": 128,
+      "common_correct": 93,
+      "common_accepted": 110,
+      "global_n": 32,
+      "global_correct": 5,
+      "chroma_n": 32,
+      "chroma_correct": 0,
+      "chroma_false_hold": 27,
+      "unknown_n": 32,
+      "unknown_reject": 25
+    },
+    "v5": {
+      "common_n": 128,
+      "common_correct": 127,
+      "common_accepted": 127,
+      "global_n": 32,
+      "global_correct": 32,
+      "chroma_n": 32,
+      "chroma_correct": 31,
+      "chroma_false_hold": 1,
+      "unknown_n": 32,
+      "unknown_reject": 31
+    }
+  },
+  "strict_unseen_renderer_noncut": {
+    "n": 144,
+    "v3": {
+      "common_n": 96,
+      "common_correct": 93,
+      "common_accepted": 95,
+      "global_n": 24,
+      "global_correct": 21,
+      "chroma_n": 24,
+      "chroma_correct": 0,
+      "chroma_false_hold": 22,
+      "unknown_n": 24,
+      "unknown_reject": 17
+    },
+    "v4": {
+      "common_n": 96,
+      "common_correct": 70,
+      "common_accepted": 81,
+      "global_n": 24,
+      "global_correct": 4,
+      "chroma_n": 24,
+      "chroma_correct": 0,
+      "chroma_false_hold": 19,
+      "unknown_n": 24,
+      "unknown_reject": 18
+    },
+    "v5": {
+      "common_n": 96,
+      "common_correct": 95,
+      "common_accepted": 95,
+      "global_n": 24,
+      "global_correct": 24,
+      "chroma_n": 24,
+      "chroma_correct": 23,
+      "chroma_false_hold": 1,
+      "unknown_n": 24,
+      "unknown_reject": 24
+    }
+  },
+  "caveat": "All seed/clip identities disjoint; primary family disjoint. Generator uses next-family destination on cut; last train family cuts to dev6, last dev family cuts to test8, final test family cuts to train0. Strict post-hoc subset removes all cuts and entire test family8; no remaining renderer family in fit/dev even as cut destination. This subset was not predesignated and is diagnostic only."
+}

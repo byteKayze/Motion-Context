@@ -1,0 +1,902 @@
+[
+  {
+    "id": "01-01-paper-city-hold",
+    "design_family": "paper-city",
+    "family_index": 0,
+    "label": "hold",
+    "unknown_reason": null,
+    "seed": 190000,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "01-02-paper-city-local_motion",
+    "design_family": "paper-city",
+    "family_index": 0,
+    "label": "local_motion",
+    "unknown_reason": null,
+    "seed": 190019,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "01-03-paper-city-global_translation",
+    "design_family": "paper-city",
+    "family_index": 0,
+    "label": "global_translation",
+    "unknown_reason": null,
+    "seed": 190038,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "01-04-paper-city-cut",
+    "design_family": "paper-city",
+    "family_index": 0,
+    "label": "cut",
+    "unknown_reason": null,
+    "seed": 190057,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": "signal-glass",
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "01-05-paper-city-exposure_flash",
+    "design_family": "paper-city",
+    "family_index": 0,
+    "label": "exposure_flash",
+    "unknown_reason": null,
+    "seed": 190076,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "01-06-paper-city-unknown",
+    "design_family": "paper-city",
+    "family_index": 0,
+    "label": "unknown",
+    "unknown_reason": "gradual_glow_no_return",
+    "seed": 190095,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "02-01-signal-glass-hold",
+    "design_family": "signal-glass",
+    "family_index": 1,
+    "label": "hold",
+    "unknown_reason": null,
+    "seed": 190113,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "02-02-signal-glass-local_motion",
+    "design_family": "signal-glass",
+    "family_index": 1,
+    "label": "local_motion",
+    "unknown_reason": null,
+    "seed": 190132,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "02-03-signal-glass-global_translation",
+    "design_family": "signal-glass",
+    "family_index": 1,
+    "label": "global_translation",
+    "unknown_reason": null,
+    "seed": 190151,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "02-04-signal-glass-cut",
+    "design_family": "signal-glass",
+    "family_index": 1,
+    "label": "cut",
+    "unknown_reason": null,
+    "seed": 190170,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": "orbital-atlas",
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "02-05-signal-glass-exposure_flash",
+    "design_family": "signal-glass",
+    "family_index": 1,
+    "label": "exposure_flash",
+    "unknown_reason": null,
+    "seed": 190189,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "02-06-signal-glass-unknown",
+    "design_family": "signal-glass",
+    "family_index": 1,
+    "label": "unknown",
+    "unknown_reason": "chroma_only_equal_luma",
+    "seed": 190208,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "03-01-orbital-atlas-hold",
+    "design_family": "orbital-atlas",
+    "family_index": 2,
+    "label": "hold",
+    "unknown_reason": null,
+    "seed": 190226,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "03-02-orbital-atlas-local_motion",
+    "design_family": "orbital-atlas",
+    "family_index": 2,
+    "label": "local_motion",
+    "unknown_reason": null,
+    "seed": 190245,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "03-03-orbital-atlas-global_translation",
+    "design_family": "orbital-atlas",
+    "family_index": 2,
+    "label": "global_translation",
+    "unknown_reason": null,
+    "seed": 190264,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "03-04-orbital-atlas-cut",
+    "design_family": "orbital-atlas",
+    "family_index": 2,
+    "label": "cut",
+    "unknown_reason": null,
+    "seed": 190283,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": "paper-theatre",
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "03-05-orbital-atlas-exposure_flash",
+    "design_family": "orbital-atlas",
+    "family_index": 2,
+    "label": "exposure_flash",
+    "unknown_reason": null,
+    "seed": 190302,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "03-06-orbital-atlas-unknown",
+    "design_family": "orbital-atlas",
+    "family_index": 2,
+    "label": "unknown",
+    "unknown_reason": "zoom_rotation",
+    "seed": 190321,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "04-01-paper-theatre-hold",
+    "design_family": "paper-theatre",
+    "family_index": 3,
+    "label": "hold",
+    "unknown_reason": null,
+    "seed": 190339,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "04-02-paper-theatre-local_motion",
+    "design_family": "paper-theatre",
+    "family_index": 3,
+    "label": "local_motion",
+    "unknown_reason": null,
+    "seed": 190358,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "04-03-paper-theatre-global_translation",
+    "design_family": "paper-theatre",
+    "family_index": 3,
+    "label": "global_translation",
+    "unknown_reason": null,
+    "seed": 190377,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "04-04-paper-theatre-cut",
+    "design_family": "paper-theatre",
+    "family_index": 3,
+    "label": "cut",
+    "unknown_reason": null,
+    "seed": 190396,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": "gel-poster",
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "04-05-paper-theatre-exposure_flash",
+    "design_family": "paper-theatre",
+    "family_index": 3,
+    "label": "exposure_flash",
+    "unknown_reason": null,
+    "seed": 190415,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "04-06-paper-theatre-unknown",
+    "design_family": "paper-theatre",
+    "family_index": 3,
+    "label": "unknown",
+    "unknown_reason": "mask_wipe_reveal",
+    "seed": 190434,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "05-01-gel-poster-hold",
+    "design_family": "gel-poster",
+    "family_index": 4,
+    "label": "hold",
+    "unknown_reason": null,
+    "seed": 190452,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "05-02-gel-poster-local_motion",
+    "design_family": "gel-poster",
+    "family_index": 4,
+    "label": "local_motion",
+    "unknown_reason": null,
+    "seed": 190471,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "05-03-gel-poster-global_translation",
+    "design_family": "gel-poster",
+    "family_index": 4,
+    "label": "global_translation",
+    "unknown_reason": null,
+    "seed": 190490,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "05-04-gel-poster-cut",
+    "design_family": "gel-poster",
+    "family_index": 4,
+    "label": "cut",
+    "unknown_reason": null,
+    "seed": 190509,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": "paper-city",
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "05-05-gel-poster-exposure_flash",
+    "design_family": "gel-poster",
+    "family_index": 4,
+    "label": "exposure_flash",
+    "unknown_reason": null,
+    "seed": 190528,
+    "source_fps": 24,
+    "source_frames": 24,
+    "duration_s": 1,
+    "view": "wide",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  },
+  {
+    "id": "05-06-gel-poster-unknown",
+    "design_family": "gel-poster",
+    "family_index": 4,
+    "label": "unknown",
+    "unknown_reason": "mixed_parallax_local_glow",
+    "seed": 190547,
+    "source_fps": 30,
+    "source_frames": 30,
+    "duration_s": 1,
+    "view": "macro",
+    "cut_destination": null,
+    "event": "original authored ground truth; label fixed before inference",
+    "sample_indices": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "expected_pts_us": [
+      0,
+      166667,
+      333333,
+      500000,
+      666667,
+      833333
+    ]
+  }
+]

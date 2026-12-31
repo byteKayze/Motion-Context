@@ -1,0 +1,225 @@
+{
+  "scope": "Original static art-development revision only; no animated render claimed.",
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "fps": 60,
+    "frames": 450,
+    "audio": "none"
+  },
+  "anchors": {
+    "cuts": [
+      144,
+      288
+    ],
+    "seat_hold": [
+      206,
+      228
+    ],
+    "end_hold_after": 349,
+    "projection_center": [
+      360,
+      620
+    ]
+  },
+  "canonical": {
+    "film_wh": [
+      150,
+      122
+    ],
+    "pitch": 122,
+    "cell_rect": [
+      35,
+      15,
+      80,
+      92
+    ],
+    "sun_cell": [
+      58,
+      24,
+      10
+    ],
+    "sun_color": "#F38A57",
+    "gate_source_wh": [
+      550,
+      390
+    ],
+    "gate_source_pivot": [
+      275,
+      195
+    ],
+    "wide_gate_center": [
+      414,
+      620
+    ],
+    "wide_gate_scale": 0.36,
+    "macro_gate_scale": 2.7,
+    "macro_gate_center": [
+      360,
+      620
+    ],
+    "macro_rotation_deg": -12,
+    "projection_source_wh": [
+      200,
+      230
+    ],
+    "projection_scale": 2.5,
+    "blade_source_wh": [
+      500,
+      500
+    ],
+    "blade_pivot": [
+      250,
+      250
+    ],
+    "blade_inner_clip_r": 234,
+    "aperture_final_r": 99,
+    "lens_ring_wh": [
+      690,
+      690
+    ],
+    "lens_ring_pivot": [
+      345,
+      345
+    ]
+  },
+  "phase_source_units": [
+    [
+      0,
+      0
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      8,
+      14
+    ],
+    [
+      16,
+      47
+    ],
+    [
+      42,
+      100
+    ],
+    [
+      84,
+      210
+    ],
+    [
+      143,
+      366
+    ],
+    [
+      144,
+      366
+    ],
+    [
+      152,
+      400
+    ],
+    [
+      180,
+      461
+    ],
+    [
+      206,
+      520
+    ],
+    [
+      228,
+      520
+    ],
+    [
+      232,
+      526
+    ],
+    [
+      236,
+      549
+    ],
+    [
+      287,
+      702
+    ]
+  ],
+  "phase_contract": "phaseUsed=(phaseGlobal-520) rem_euclid 122; tile centers y=phaseUsed + 122*k. At both 143/144 use same 366 global phase (=90 modulo pitch), at 206-228 use zero. Stage mappings must apply same source phase through transport sample/scale and macro transform, never multiply phase by macro scale before modulo. Static wide master uses phase 90 at cut 143/144; macro master uses phase 0 at exposure 206\u2013228.",
+  "wide_route": {
+    "svg": "M 165 404 H 380 A 34 34 0 0 1 414 438 V 872 A 34 34 0 0 1 380 906 H 165",
+    "length_px": 970.814150222053,
+    "gate_arc_length_px": 450.4070751110265,
+    "supply_center": [
+      165,
+      298
+    ],
+    "supply_pack_radius": 106,
+    "takeup_center": [
+      165,
+      1000
+    ],
+    "takeup_pack_radius": 94,
+    "guide_rollers": [
+      [
+        380,
+        438
+      ],
+      [
+        380,
+        872
+      ]
+    ],
+    "centerline_bend_r": 34,
+    "film_width_screen": 54,
+    "path_direction": "right, down, left; reel rotations both negative in SVG screen coordinates for chosen tangencies; derive angle delta=travel_px/effective_pack_radius rad, do not preserve old opposite signs."
+  },
+  "layers": {
+    "wide": [
+      "body",
+      "gear",
+      "roller",
+      "gate-back",
+      "film",
+      "supply-reel",
+      "takeup-reel",
+      "gate",
+      "highlight"
+    ],
+    "macro": [
+      "gate-back",
+      "film-tile",
+      "gate",
+      "highlight"
+    ],
+    "iris": [
+      "body",
+      "ring",
+      "projection clipped circle",
+      "7 independent blade layers clipped inner lens and subtract aperture",
+      "ring front",
+      "local highlight"
+    ]
+  },
+  "alignment": {
+    "canonical_sun_in_projected_screen": [
+      405,
+      565
+    ],
+    "projection_source_transform": "translate(360 620) scale(2.5) translate(-40 -46)"
+  },
+  "changes": [
+    "physically tangent, continuous routed film and guide rollers",
+    "paired gate back/front layers same aspect all shots",
+    "single original canonical landscape cell and orange sun; projection reuses it",
+    "physical alpha perforations in tile and wide transport",
+    "engineered bevels, engraved seams and mechanical shaft; no HUD",
+    "iris clipped to physical circular housing plus separate aperture hole",
+    "local warm optical reflection only"
+  ],
+  "limitations": [
+    "Source is independent static vector master and layer geometry only. Render tool must implement curved film sampling, alpha/masks and temporal keyframes. Do not claim flattened master crossfade is motion.",
+    "Wide master shows the phase-90 cut inspection pose; macro shows seated phase-zero at exposure; use supplied dynamic phase at cuts.",
+    "No external sources or soundtrack."
+  ]
+}

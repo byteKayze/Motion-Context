@@ -1,0 +1,3238 @@
+{
+  "freeze_sha256": "1c83f0d7d934fe26e9aa68767d66c7b29f15c3565e10ce6d15b32c1202559e7d",
+  "frozen_model_hashes": {
+    "v3_weights": "623bc19973bb88e307c9d6d4a9cdbec38366684987fc05cb5a268bc7d88eb838",
+    "v3_gate": "cded9facb659c64e0eb64388c6e4ac357cbd027994bddbdbb30c49c219d0e009",
+    "v4_weights": "6398c5540167e5f82032884e3fc13d176f02c148fda5de00e113fbc4aceaf305",
+    "v4_gate": "e9454fe37693706b65c659481398a51d8f6d3d4b70153c81486ea7d3603e59ee",
+    "v4_timed_module": "11fd9e8ff9a873de3f2e8553fb40489e903f05c53e0a512552426967eed6793f"
+  },
+  "labels": [
+    "hold",
+    "local_motion",
+    "global_translation",
+    "cut",
+    "exposure_flash",
+    "unknown"
+  ],
+  "rows": [
+    {
+      "id": "01-01-paper-city-hold",
+      "family": "paper-city",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "hold",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "hold",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999819,
+        "scores": [
+          0.999819,
+          8.4e-05,
+          5e-06,
+          7.6e-05,
+          1.6e-05,
+          0.0
+        ]
+      },
+      "v4": {
+        "label": "hold",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.69039,
+        "scores": [
+          0.69039,
+          0.0997,
+          0.069534,
+          0.00143,
+          0.138942,
+          3e-06
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "01-02-paper-city-local_motion",
+      "family": "paper-city",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "local_motion",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999783,
+        "scores": [
+          1e-06,
+          0.999783,
+          6e-06,
+          0.000183,
+          2.6e-05,
+          0.0
+        ]
+      },
+      "v4": {
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.978125,
+        "scores": [
+          1e-06,
+          0.978125,
+          0.0,
+          0.000188,
+          0.000409,
+          0.021277
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "01-03-paper-city-global_translation",
+      "family": "paper-city",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "global_translation",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.598087,
+        "scores": [
+          0.0,
+          0.598087,
+          0.391512,
+          0.001739,
+          2.3e-05,
+          0.008639
+        ]
+      },
+      "v4": {
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.883991,
+        "scores": [
+          1e-06,
+          0.883991,
+          0.004911,
+          0.000327,
+          0.007103,
+          0.103666
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "01-04-paper-city-cut",
+      "family": "paper-city",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "cut",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "cut",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999755,
+        "scores": [
+          9.5e-05,
+          9e-05,
+          3.7e-05,
+          0.999755,
+          2.3e-05,
+          0.0
+        ]
+      },
+      "v4": {
+        "label": "cut",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.977981,
+        "scores": [
+          0.0,
+          0.005639,
+          0.010919,
+          0.977981,
+          5.6e-05,
+          0.005405
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "01-05-paper-city-exposure_flash",
+      "family": "paper-city",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "exposure_flash",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "exposure_flash",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.998861,
+        "scores": [
+          0.000494,
+          0.000218,
+          0.0,
+          0.000421,
+          0.998861,
+          6e-06
+        ]
+      },
+      "v4": {
+        "label": "exposure_flash",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.999041,
+        "scores": [
+          0.000646,
+          7e-06,
+          2e-06,
+          7.5e-05,
+          0.999041,
+          0.000228
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "01-06-paper-city-unknown",
+      "family": "paper-city",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "unknown",
+      "unknown_reason": "gradual_glow_no_return",
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "unknown",
+        "abstained": true,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.724345,
+        "scores": [
+          0.0,
+          0.169802,
+          0.060882,
+          0.043724,
+          0.001247,
+          0.724345
+        ]
+      },
+      "v4": {
+        "label": "unknown",
+        "abstained": true,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.956677,
+        "scores": [
+          0.0,
+          0.000158,
+          0.009972,
+          0.005438,
+          0.027755,
+          0.956677
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "02-01-signal-glass-hold",
+      "family": "signal-glass",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "hold",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "hold",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999845,
+        "scores": [
+          0.999845,
+          9.9e-05,
+          5e-06,
+          4.2e-05,
+          9e-06,
+          0.0
+        ]
+      },
+      "v4": {
+        "label": "hold",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.967264,
+        "scores": [
+          0.967264,
+          0.020899,
+          0.004273,
+          5.8e-05,
+          0.007506,
+          1e-06
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "02-02-signal-glass-local_motion",
+      "family": "signal-glass",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "local_motion",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999962,
+        "scores": [
+          3e-06,
+          0.999962,
+          2e-06,
+          2.4e-05,
+          9e-06,
+          0.0
+        ]
+      },
+      "v4": {
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.999942,
+        "scores": [
+          1e-06,
+          0.999942,
+          3e-06,
+          6e-06,
+          4.9e-05,
+          0.0
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "02-03-signal-glass-global_translation",
+      "family": "signal-glass",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "global_translation",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "global_translation",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.997742,
+        "scores": [
+          1e-06,
+          0.00068,
+          0.997742,
+          3.2e-05,
+          1e-06,
+          0.001544
+        ]
+      },
+      "v4": {
+        "label": "unknown",
+        "abstained": true,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.876367,
+        "scores": [
+          8e-06,
+          0.000939,
+          0.120595,
+          8.7e-05,
+          0.002003,
+          0.876367
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "02-04-signal-glass-cut",
+      "family": "signal-glass",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "cut",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "cut",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999842,
+        "scores": [
+          8.9e-05,
+          3.3e-05,
+          1.9e-05,
+          0.999842,
+          1.6e-05,
+          1e-06
+        ]
+      },
+      "v4": {
+        "label": "cut",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.978404,
+        "scores": [
+          0.0,
+          0.007002,
+          0.008842,
+          0.978404,
+          1.1e-05,
+          0.005741
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "02-05-signal-glass-exposure_flash",
+      "family": "signal-glass",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "exposure_flash",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "exposure_flash",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999731,
+        "scores": [
+          8.1e-05,
+          2e-05,
+          0.0,
+          0.00011,
+          0.999731,
+          5.9e-05
+        ]
+      },
+      "v4": {
+        "label": "exposure_flash",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.999107,
+        "scores": [
+          0.000606,
+          4e-06,
+          1e-06,
+          5.4e-05,
+          0.999107,
+          0.000228
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "02-06-signal-glass-unknown",
+      "family": "signal-glass",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "unknown",
+      "unknown_reason": "chroma_only_equal_luma",
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "hold",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999777,
+        "scores": [
+          0.999777,
+          0.000143,
+          5e-06,
+          6.3e-05,
+          1.2e-05,
+          0.0
+        ]
+      },
+      "v4": {
+        "label": "hold",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.846038,
+        "scores": [
+          0.846038,
+          0.08427,
+          0.028463,
+          0.000259,
+          0.040969,
+          1e-06
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "03-01-orbital-atlas-hold",
+      "family": "orbital-atlas",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "hold",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "hold",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.998721,
+        "scores": [
+          0.998721,
+          0.001188,
+          2.2e-05,
+          4.9e-05,
+          2e-05,
+          0.0
+        ]
+      },
+      "v4": {
+        "label": "hold",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.993001,
+        "scores": [
+          0.993001,
+          0.005976,
+          0.000876,
+          2e-06,
+          0.000145,
+          1e-06
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "03-02-orbital-atlas-local_motion",
+      "family": "orbital-atlas",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "local_motion",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999995,
+        "scores": [
+          0.0,
+          0.999995,
+          0.0,
+          2e-06,
+          2e-06,
+          0.0
+        ]
+      },
+      "v4": {
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.999989,
+        "scores": [
+          0.0,
+          0.999989,
+          0.0,
+          1e-06,
+          2e-06,
+          8e-06
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "03-03-orbital-atlas-global_translation",
+      "family": "orbital-atlas",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "global_translation",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "global_translation",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.571927,
+        "scores": [
+          1e-06,
+          0.412197,
+          0.571927,
+          0.000181,
+          2.8e-05,
+          0.015666
+        ]
+      },
+      "v4": {
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.98653,
+        "scores": [
+          8e-06,
+          0.98653,
+          0.013327,
+          7e-06,
+          5.3e-05,
+          7.5e-05
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "03-04-orbital-atlas-cut",
+      "family": "orbital-atlas",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "cut",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "cut",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999821,
+        "scores": [
+          4e-06,
+          0.000118,
+          3e-06,
+          0.999821,
+          4.2e-05,
+          1.1e-05
+        ]
+      },
+      "v4": {
+        "label": "cut",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.998216,
+        "scores": [
+          0.0,
+          0.001434,
+          7.9e-05,
+          0.998216,
+          5.1e-05,
+          0.00022
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "03-05-orbital-atlas-exposure_flash",
+      "family": "orbital-atlas",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "exposure_flash",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "exposure_flash",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999775,
+        "scores": [
+          3.1e-05,
+          9e-06,
+          0.0,
+          6.3e-05,
+          0.999775,
+          0.000122
+        ]
+      },
+      "v4": {
+        "label": "exposure_flash",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.998843,
+        "scores": [
+          0.000258,
+          0.0,
+          0.0,
+          2.7e-05,
+          0.998843,
+          0.000871
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "03-06-orbital-atlas-unknown",
+      "family": "orbital-atlas",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "unknown",
+      "unknown_reason": "zoom_rotation",
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "unknown",
+        "abstained": true,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.941711,
+        "scores": [
+          0.0,
+          0.057023,
+          0.000126,
+          0.001079,
+          6e-05,
+          0.941711
+        ]
+      },
+      "v4": {
+        "label": "unknown",
+        "abstained": true,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.999921,
+        "scores": [
+          0.0,
+          7.1e-05,
+          0.0,
+          7e-06,
+          1e-06,
+          0.999921
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "04-01-paper-theatre-hold",
+      "family": "paper-theatre",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "hold",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "hold",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999211,
+        "scores": [
+          0.999211,
+          0.000719,
+          1.7e-05,
+          4e-05,
+          1.4e-05,
+          0.0
+        ]
+      },
+      "v4": {
+        "label": "hold",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.996809,
+        "scores": [
+          0.996809,
+          0.002766,
+          0.000314,
+          1e-06,
+          0.000109,
+          0.0
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "04-02-paper-theatre-local_motion",
+      "family": "paper-theatre",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "local_motion",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999984,
+        "scores": [
+          3e-06,
+          0.999984,
+          2e-06,
+          6e-06,
+          5e-06,
+          0.0
+        ]
+      },
+      "v4": {
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.999989,
+        "scores": [
+          1e-06,
+          0.999989,
+          2e-06,
+          3e-06,
+          2e-06,
+          3e-06
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "04-03-paper-theatre-global_translation",
+      "family": "paper-theatre",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "global_translation",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "global_translation",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.801541,
+        "scores": [
+          0.0,
+          0.193128,
+          0.801541,
+          0.000147,
+          5e-06,
+          0.00518
+        ]
+      },
+      "v4": {
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.991344,
+        "scores": [
+          4e-06,
+          0.991344,
+          0.008426,
+          1.2e-05,
+          5.1e-05,
+          0.000163
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "04-04-paper-theatre-cut",
+      "family": "paper-theatre",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "cut",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "cut",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999957,
+        "scores": [
+          9e-06,
+          1e-06,
+          1e-06,
+          0.999957,
+          1.3e-05,
+          1.9e-05
+        ]
+      },
+      "v4": {
+        "label": "cut",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.997059,
+        "scores": [
+          0.0,
+          0.002724,
+          0.0,
+          0.997059,
+          2.2e-05,
+          0.000195
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "04-05-paper-theatre-exposure_flash",
+      "family": "paper-theatre",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "exposure_flash",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "exposure_flash",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999766,
+        "scores": [
+          3.4e-05,
+          1e-05,
+          0.0,
+          7e-05,
+          0.999766,
+          0.000119
+        ]
+      },
+      "v4": {
+        "label": "exposure_flash",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.999703,
+        "scores": [
+          0.000171,
+          0.0,
+          0.0,
+          2.9e-05,
+          0.999703,
+          9.6e-05
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "04-06-paper-theatre-unknown",
+      "family": "paper-theatre",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "unknown",
+      "unknown_reason": "mask_wipe_reveal",
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "unknown",
+        "abstained": true,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.946171,
+        "scores": [
+          0.0,
+          0.05352,
+          2.4e-05,
+          0.00023,
+          5.5e-05,
+          0.946171
+        ]
+      },
+      "v4": {
+        "label": "unknown",
+        "abstained": true,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.999767,
+        "scores": [
+          0.0,
+          0.000219,
+          0.0,
+          1.4e-05,
+          0.0,
+          0.999767
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "05-01-gel-poster-hold",
+      "family": "gel-poster",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "hold",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "hold",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.997676,
+        "scores": [
+          0.997676,
+          0.00196,
+          3.5e-05,
+          0.000258,
+          7.1e-05,
+          0.0
+        ]
+      },
+      "v4": {
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.89383,
+        "scores": [
+          0.039963,
+          0.89383,
+          0.05695,
+          0.001702,
+          0.007544,
+          1.2e-05
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "05-02-gel-poster-local_motion",
+      "family": "gel-poster",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "local_motion",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.998913,
+        "scores": [
+          0.0,
+          0.998913,
+          1.4e-05,
+          8e-05,
+          7e-06,
+          0.000985
+        ]
+      },
+      "v4": {
+        "label": "local_motion",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.999527,
+        "scores": [
+          0.0,
+          0.999527,
+          0.0,
+          1e-06,
+          2e-06,
+          0.00047
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "05-03-gel-poster-global_translation",
+      "family": "gel-poster",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "global_translation",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "global_translation",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.978236,
+        "scores": [
+          0.0,
+          0.006513,
+          0.978236,
+          0.000238,
+          1.6e-05,
+          0.014996
+        ]
+      },
+      "v4": {
+        "label": "unknown",
+        "abstained": true,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.990093,
+        "scores": [
+          0.0,
+          0.001454,
+          0.006938,
+          0.000136,
+          0.001378,
+          0.990093
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "05-04-gel-poster-cut",
+      "family": "gel-poster",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "cut",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "cut",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999915,
+        "scores": [
+          3e-06,
+          7e-06,
+          1e-06,
+          0.999915,
+          5.5e-05,
+          1.9e-05
+        ]
+      },
+      "v4": {
+        "label": "cut",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.960318,
+        "scores": [
+          1e-06,
+          0.037712,
+          1e-06,
+          0.960318,
+          0.001455,
+          0.000514
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "05-05-gel-poster-exposure_flash",
+      "family": "gel-poster",
+      "view": "wide",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "exposure_flash",
+      "unknown_reason": null,
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "exposure_flash",
+        "abstained": false,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999711,
+        "scores": [
+          2.2e-05,
+          4.1e-05,
+          0.0,
+          0.0001,
+          0.999711,
+          0.000126
+        ]
+      },
+      "v4": {
+        "label": "exposure_flash",
+        "abstained": false,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.997823,
+        "scores": [
+          0.000165,
+          8.1e-05,
+          1.8e-05,
+          0.000223,
+          0.997823,
+          0.001689
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    },
+    {
+      "id": "05-06-gel-poster-unknown",
+      "family": "gel-poster",
+      "view": "macro",
+      "actual_pts_us": [
+        0,
+        166667,
+        333333,
+        500000,
+        666667,
+        833333
+      ],
+      "truth": "unknown",
+      "unknown_reason": "mixed_parallax_local_glow",
+      "v3": {
+        "trust": "untrusted_model_hypothesis",
+        "label": "unknown",
+        "abstained": true,
+        "review_required": true,
+        "max_softmax_uncalibrated": 0.999965,
+        "scores": [
+          0.0,
+          2.6e-05,
+          1e-06,
+          8e-06,
+          0.0,
+          0.999965
+        ]
+      },
+      "v4": {
+        "label": "unknown",
+        "abstained": true,
+        "review_required": true,
+        "trust": "untrusted_model_hypothesis",
+        "max_softmax_uncalibrated": 0.999983,
+        "scores": [
+          0.0,
+          1.6e-05,
+          0.0,
+          2e-06,
+          0.0,
+          0.999983
+        ],
+        "timed_contract": "in_range"
+      },
+      "reject_all": {
+        "label": "unknown"
+      }
+    }
+  ],
+  "metrics": {
+    "v3": {
+      "n": 30,
+      "matrix": [
+        [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "macro_f1": 0.9326599326599326,
+      "per_class_f1": [
+        0.9090909090909091,
+        0.9090909090909091,
+        0.8888888888888888,
+        1.0,
+        1.0,
+        0.8888888888888888
+      ],
+      "known": 25,
+      "known_accepted": 25,
+      "known_correct_accepted": 24,
+      "known_coverage": 1.0,
+      "accepted_known_accuracy": 0.96,
+      "ood": 5,
+      "ood_abstained": 4,
+      "ood_recall": 0.8,
+      "abstain_precision": 1.0,
+      "abstained_total": 4
+    },
+    "v4": {
+      "n": 30,
+      "matrix": [
+        [
+          4,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "macro_f1": 0.706926406926407,
+      "per_class_f1": [
+        0.8,
+        0.7142857142857143,
+        0.0,
+        1.0,
+        1.0,
+        0.7272727272727273
+      ],
+      "known": 25,
+      "known_accepted": 23,
+      "known_correct_accepted": 19,
+      "known_coverage": 0.92,
+      "accepted_known_accuracy": 0.8260869565217391,
+      "ood": 5,
+      "ood_abstained": 4,
+      "ood_recall": 0.8,
+      "abstain_precision": 0.6666666666666666,
+      "abstained_total": 6
+    },
+    "reject_all": {
+      "n": 30,
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ]
+      ],
+      "macro_f1": 0.047619047619047616,
+      "per_class_f1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2857142857142857
+      ],
+      "known": 25,
+      "known_accepted": 0,
+      "known_correct_accepted": 0,
+      "known_coverage": 0.0,
+      "accepted_known_accuracy": null,
+      "ood": 5,
+      "ood_abstained": 5,
+      "ood_recall": 1.0,
+      "abstain_precision": 0.16666666666666666,
+      "abstained_total": 30
+    }
+  },
+  "per_family": {
+    "gel-poster": {
+      "v3": {
+        "n": 6,
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 1.0,
+        "per_class_f1": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "known": 5,
+        "known_accepted": 5,
+        "known_correct_accepted": 5,
+        "known_coverage": 1.0,
+        "accepted_known_accuracy": 1.0,
+        "ood": 1,
+        "ood_abstained": 1,
+        "ood_recall": 1.0,
+        "abstain_precision": 1.0,
+        "abstained_total": 1
+      },
+      "v4": {
+        "n": 6,
+        "matrix": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 0.5555555555555555,
+        "per_class_f1": [
+          0.0,
+          0.6666666666666666,
+          0.0,
+          1.0,
+          1.0,
+          0.6666666666666666
+        ],
+        "known": 5,
+        "known_accepted": 4,
+        "known_correct_accepted": 3,
+        "known_coverage": 0.8,
+        "accepted_known_accuracy": 0.75,
+        "ood": 1,
+        "ood_abstained": 1,
+        "ood_recall": 1.0,
+        "abstain_precision": 0.5,
+        "abstained_total": 2
+      },
+      "reject_all": {
+        "n": 6,
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 0.047619047619047616,
+        "per_class_f1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2857142857142857
+        ],
+        "known": 5,
+        "known_accepted": 0,
+        "known_correct_accepted": 0,
+        "known_coverage": 0.0,
+        "accepted_known_accuracy": null,
+        "ood": 1,
+        "ood_abstained": 1,
+        "ood_recall": 1.0,
+        "abstain_precision": 0.16666666666666666,
+        "abstained_total": 6
+      }
+    },
+    "orbital-atlas": {
+      "v3": {
+        "n": 6,
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 1.0,
+        "per_class_f1": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "known": 5,
+        "known_accepted": 5,
+        "known_correct_accepted": 5,
+        "known_coverage": 1.0,
+        "accepted_known_accuracy": 1.0,
+        "ood": 1,
+        "ood_abstained": 1,
+        "ood_recall": 1.0,
+        "abstain_precision": 1.0,
+        "abstained_total": 1
+      },
+      "v4": {
+        "n": 6,
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 0.7777777777777778,
+        "per_class_f1": [
+          1.0,
+          0.6666666666666666,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "known": 5,
+        "known_accepted": 5,
+        "known_correct_accepted": 4,
+        "known_coverage": 1.0,
+        "accepted_known_accuracy": 0.8,
+        "ood": 1,
+        "ood_abstained": 1,
+        "ood_recall": 1.0,
+        "abstain_precision": 1.0,
+        "abstained_total": 1
+      },
+      "reject_all": {
+        "n": 6,
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 0.047619047619047616,
+        "per_class_f1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2857142857142857
+        ],
+        "known": 5,
+        "known_accepted": 0,
+        "known_correct_accepted": 0,
+        "known_coverage": 0.0,
+        "accepted_known_accuracy": null,
+        "ood": 1,
+        "ood_abstained": 1,
+        "ood_recall": 1.0,
+        "abstain_precision": 0.16666666666666666,
+        "abstained_total": 6
+      }
+    },
+    "paper-city": {
+      "v3": {
+        "n": 6,
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 0.7777777777777778,
+        "per_class_f1": [
+          1.0,
+          0.6666666666666666,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "known": 5,
+        "known_accepted": 5,
+        "known_correct_accepted": 4,
+        "known_coverage": 1.0,
+        "accepted_known_accuracy": 0.8,
+        "ood": 1,
+        "ood_abstained": 1,
+        "ood_recall": 1.0,
+        "abstain_precision": 1.0,
+        "abstained_total": 1
+      },
+      "v4": {
+        "n": 6,
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 0.7777777777777778,
+        "per_class_f1": [
+          1.0,
+          0.6666666666666666,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "known": 5,
+        "known_accepted": 5,
+        "known_correct_accepted": 4,
+        "known_coverage": 1.0,
+        "accepted_known_accuracy": 0.8,
+        "ood": 1,
+        "ood_abstained": 1,
+        "ood_recall": 1.0,
+        "abstain_precision": 1.0,
+        "abstained_total": 1
+      },
+      "reject_all": {
+        "n": 6,
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 0.047619047619047616,
+        "per_class_f1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2857142857142857
+        ],
+        "known": 5,
+        "known_accepted": 0,
+        "known_correct_accepted": 0,
+        "known_coverage": 0.0,
+        "accepted_known_accuracy": null,
+        "ood": 1,
+        "ood_abstained": 1,
+        "ood_recall": 1.0,
+        "abstain_precision": 0.16666666666666666,
+        "abstained_total": 6
+      }
+    },
+    "paper-theatre": {
+      "v3": {
+        "n": 6,
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 1.0,
+        "per_class_f1": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "known": 5,
+        "known_accepted": 5,
+        "known_correct_accepted": 5,
+        "known_coverage": 1.0,
+        "accepted_known_accuracy": 1.0,
+        "ood": 1,
+        "ood_abstained": 1,
+        "ood_recall": 1.0,
+        "abstain_precision": 1.0,
+        "abstained_total": 1
+      },
+      "v4": {
+        "n": 6,
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 0.7777777777777778,
+        "per_class_f1": [
+          1.0,
+          0.6666666666666666,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "known": 5,
+        "known_accepted": 5,
+        "known_correct_accepted": 4,
+        "known_coverage": 1.0,
+        "accepted_known_accuracy": 0.8,
+        "ood": 1,
+        "ood_abstained": 1,
+        "ood_recall": 1.0,
+        "abstain_precision": 1.0,
+        "abstained_total": 1
+      },
+      "reject_all": {
+        "n": 6,
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 0.047619047619047616,
+        "per_class_f1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2857142857142857
+        ],
+        "known": 5,
+        "known_accepted": 0,
+        "known_correct_accepted": 0,
+        "known_coverage": 0.0,
+        "accepted_known_accuracy": null,
+        "ood": 1,
+        "ood_abstained": 1,
+        "ood_recall": 1.0,
+        "abstain_precision": 0.16666666666666666,
+        "abstained_total": 6
+      }
+    },
+    "signal-glass": {
+      "v3": {
+        "n": 6,
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "macro_f1": 0.7777777777777778,
+        "per_class_f1": [
+          0.6666666666666666,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        "known": 5,
+        "known_accepted": 5,
+        "known_correct_accepted": 5,
+        "known_coverage": 1.0,
+        "accepted_known_accuracy": 1.0,
+        "ood": 1,
+        "ood_abstained": 0,
+        "ood_recall": 0.0,
+        "abstain_precision": null,
+        "abstained_total": 0
+      },
+      "v4": {
+        "n": 6,
+        "matrix": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "macro_f1": 0.611111111111111,
+        "per_class_f1": [
+          0.6666666666666666,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        "known": 5,
+        "known_accepted": 4,
+        "known_correct_accepted": 4,
+        "known_coverage": 0.8,
+        "accepted_known_accuracy": 1.0,
+        "ood": 1,
+        "ood_abstained": 0,
+        "ood_recall": 0.0,
+        "abstain_precision": 0.0,
+        "abstained_total": 1
+      },
+      "reject_all": {
+        "n": 6,
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 0.047619047619047616,
+        "per_class_f1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2857142857142857
+        ],
+        "known": 5,
+        "known_accepted": 0,
+        "known_correct_accepted": 0,
+        "known_coverage": 0.0,
+        "accepted_known_accuracy": null,
+        "ood": 1,
+        "ood_abstained": 1,
+        "ood_recall": 1.0,
+        "abstain_precision": 0.16666666666666666,
+        "abstained_total": 6
+      }
+    }
+  },
+  "per_view": {
+    "macro": {
+      "v3": {
+        "n": 15,
+        "matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "macro_f1": 1.0,
+        "per_class_f1": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "known": 12,
+        "known_accepted": 12,
+        "known_correct_accepted": 12,
+        "known_coverage": 1.0,
+        "accepted_known_accuracy": 1.0,
+        "ood": 3,
+        "ood_abstained": 3,
+        "ood_recall": 1.0,
+        "abstain_precision": 1.0,
+        "abstained_total": 3
+      },
+      "v4": {
+        "n": 15,
+        "matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "macro_f1": 0.7857142857142857,
+        "per_class_f1": [
+          1.0,
+          0.8571428571428571,
+          0.0,
+          1.0,
+          1.0,
+          0.8571428571428571
+        ],
+        "known": 12,
+        "known_accepted": 11,
+        "known_correct_accepted": 10,
+        "known_coverage": 0.9166666666666666,
+        "accepted_known_accuracy": 0.9090909090909091,
+        "ood": 3,
+        "ood_abstained": 3,
+        "ood_recall": 1.0,
+        "abstain_precision": 0.75,
+        "abstained_total": 4
+      },
+      "reject_all": {
+        "n": 15,
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "macro_f1": 0.05555555555555555,
+        "per_class_f1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3333333333333333
+        ],
+        "known": 12,
+        "known_accepted": 0,
+        "known_correct_accepted": 0,
+        "known_coverage": 0.0,
+        "accepted_known_accuracy": null,
+        "ood": 3,
+        "ood_abstained": 3,
+        "ood_recall": 1.0,
+        "abstain_precision": 0.2,
+        "abstained_total": 15
+      }
+    },
+    "wide": {
+      "v3": {
+        "n": 15,
+        "matrix": [
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 0.8539682539682539,
+        "per_class_f1": [
+          0.8571428571428571,
+          0.8,
+          0.8,
+          1.0,
+          1.0,
+          0.6666666666666666
+        ],
+        "known": 13,
+        "known_accepted": 13,
+        "known_correct_accepted": 12,
+        "known_coverage": 1.0,
+        "accepted_known_accuracy": 0.9230769230769231,
+        "ood": 2,
+        "ood_abstained": 1,
+        "ood_recall": 0.5,
+        "abstain_precision": 1.0,
+        "abstained_total": 1
+      },
+      "v4": {
+        "n": 15,
+        "matrix": [
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "macro_f1": 0.623015873015873,
+        "per_class_f1": [
+          0.6666666666666666,
+          0.5714285714285714,
+          0.0,
+          1.0,
+          1.0,
+          0.5
+        ],
+        "known": 13,
+        "known_accepted": 12,
+        "known_correct_accepted": 9,
+        "known_coverage": 0.9230769230769231,
+        "accepted_known_accuracy": 0.75,
+        "ood": 2,
+        "ood_abstained": 1,
+        "ood_recall": 0.5,
+        "abstain_precision": 0.5,
+        "abstained_total": 2
+      },
+      "reject_all": {
+        "n": 15,
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "macro_f1": 0.0392156862745098,
+        "per_class_f1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.23529411764705882
+        ],
+        "known": 13,
+        "known_accepted": 0,
+        "known_correct_accepted": 0,
+        "known_coverage": 0.0,
+        "accepted_known_accuracy": null,
+        "ood": 2,
+        "ood_abstained": 2,
+        "ood_recall": 1.0,
+        "abstain_precision": 0.13333333333333333,
+        "abstained_total": 15
+      }
+    }
+  }
+}

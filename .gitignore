@@ -1,0 +1,9 @@
+/target/
+/demo/
+__pycache__/
+.motion-tmp-*
+**/target/
+*.gguf
+*.private.json
+/private/
+/references-private/

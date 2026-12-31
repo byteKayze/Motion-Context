@@ -1,0 +1,32 @@
+v2 fit raw + H264 decoded train only n=2320
+v2 train combined/learned n=2320, correct=2317, accuracy=0.999
+  hold               [720, 0, 0, 0, 0] F1=0.998
+  local_motion       [3, 397, 0, 0, 0] F1=0.996
+  global_translation [0, 0, 400, 0, 0] F1=1.000
+  cut                [0, 0, 0, 400, 0] F1=1.000
+  exposure_flash     [0, 0, 0, 0, 400] F1=1.000
+  macro-F1=0.9988
+v2 train combined/heuristic n=2320, correct=1857, accuracy=0.800
+  hold               [720, 0, 0, 0, 0] F1=0.768
+  local_motion       [400, 0, 0, 0, 0] F1=0.000
+  global_translation [34, 0, 366, 0, 0] F1=0.956
+  cut                [0, 29, 0, 371, 0] F1=0.962
+  exposure_flash     [0, 0, 0, 0, 400] F1=1.000
+  macro-F1=0.7373
+  learned softmax <0.60: 1 (not calibrated)
+v2 dev/learned n=250, correct=250, accuracy=1.000
+  hold               [50, 0, 0, 0, 0] F1=1.000
+  local_motion       [0, 50, 0, 0, 0] F1=1.000
+  global_translation [0, 0, 50, 0, 0] F1=1.000
+  cut                [0, 0, 0, 50, 0] F1=1.000
+  exposure_flash     [0, 0, 0, 0, 50] F1=1.000
+  macro-F1=1.0000
+v2 dev/heuristic n=250, correct=188, accuracy=0.752
+  hold               [50, 0, 0, 0, 0] F1=0.641
+  local_motion       [50, 0, 0, 0, 0] F1=0.000
+  global_translation [6, 0, 44, 0, 0] F1=0.936
+  cut                [0, 6, 0, 44, 0] F1=0.936
+  exposure_flash     [0, 0, 0, 0, 50] F1=1.000
+  macro-F1=0.7027
+  learned softmax <0.60: 0 (not calibrated)
+v2 dev/extra_flat_hold n=40 [40, 0, 0, 0, 0]

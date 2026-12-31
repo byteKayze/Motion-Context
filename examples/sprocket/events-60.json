@@ -1,0 +1,95 @@
+{
+  "fps": 60,
+  "total_frames": 450,
+  "cut_frames": [
+    144,
+    288
+  ],
+  "events": [
+    {
+      "frame": 0,
+      "type": "feed_start",
+      "time_s": 0.0
+    },
+    {
+      "frame": 4,
+      "type": "initial_travel",
+      "time_s": 0.06666666666666667
+    },
+    {
+      "frame": 8,
+      "type": "pressure_arm_burst",
+      "time_s": 0.13333333333333333
+    },
+    {
+      "frame": 16,
+      "type": "pressure_arm_seated",
+      "time_s": 0.26666666666666666
+    },
+    {
+      "frame": 144,
+      "type": "hard_cut_to_gate",
+      "time_s": 2.4
+    },
+    {
+      "frame": 180,
+      "type": "gate_deceleration",
+      "time_s": 3.0
+    },
+    {
+      "frame": 206,
+      "type": "gate_seat_exposure",
+      "time_s": 3.433333333333333
+    },
+    {
+      "frame": 228,
+      "type": "gate_hold_end",
+      "time_s": 3.8
+    },
+    {
+      "frame": 232,
+      "type": "gate_release",
+      "time_s": 3.8666666666666667
+    },
+    {
+      "frame": 236,
+      "type": "gate_acceleration",
+      "time_s": 3.933333333333333
+    },
+    {
+      "frame": 287,
+      "type": "gate_final_reseat",
+      "time_s": 4.783333333333333
+    },
+    {
+      "frame": 288,
+      "type": "hard_cut_to_lens",
+      "time_s": 4.8
+    },
+    {
+      "frame": 292,
+      "type": "iris_initial_motion",
+      "time_s": 4.866666666666666
+    },
+    {
+      "frame": 296,
+      "type": "iris_opening",
+      "time_s": 4.933333333333334
+    },
+    {
+      "frame": 304,
+      "type": "iris_reveal",
+      "time_s": 5.066666666666666
+    },
+    {
+      "frame": 334,
+      "type": "sun_visible_full",
+      "time_s": 5.566666666666666
+    },
+    {
+      "frame": 349,
+      "type": "end_hold_start",
+      "time_s": 5.816666666666666
+    }
+  ]
+}

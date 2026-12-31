@@ -1,0 +1,572 @@
+{
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "duration_ms": 2400,
+  "background": "#0B1221",
+  "layers": [
+    {
+      "kind": "image",
+      "image_path": "assets/layer-body.png",
+      "fit": "contain",
+      "width": 720,
+      "height": 1280,
+      "keyframes": [
+        {
+          "time_ms": 0,
+          "x": 0,
+          "y": 0,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 1
+        },
+        {
+          "time_ms": 2400,
+          "x": 0,
+          "y": 0,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 1,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "kind": "image",
+      "image_path": "assets/layer-roller.png",
+      "fit": "contain",
+      "width": 74,
+      "height": 74,
+      "keyframes": [
+        {
+          "time_ms": 0,
+          "x": 343.0,
+          "y": 401.0,
+          "scale": 1,
+          "rotation_deg": 0.0,
+          "opacity": 1
+        },
+        {
+          "time_ms": 67,
+          "x": 343.0,
+          "y": 401.0,
+          "scale": 1,
+          "rotation_deg": 1.2133223896888021,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 133,
+          "x": 343.0,
+          "y": 401.0,
+          "scale": 1,
+          "rotation_deg": 8.493256727821615,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 267,
+          "x": 343.0,
+          "y": 401.0,
+          "scale": 1,
+          "rotation_deg": 28.513076157686847,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 700,
+          "x": 343.0,
+          "y": 401.0,
+          "scale": 1,
+          "rotation_deg": 60.66611948444011,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 1400,
+          "x": 343.0,
+          "y": 401.0,
+          "scale": 1,
+          "rotation_deg": 127.39885091732421,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 2383,
+          "x": 343.0,
+          "y": 401.0,
+          "scale": 1,
+          "rotation_deg": 222.03799731305077,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 2400,
+          "x": 343.0,
+          "y": 401.0,
+          "scale": 1,
+          "rotation_deg": 222.03799731305077,
+          "opacity": 1,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "kind": "image",
+      "image_path": "assets/layer-roller.png",
+      "fit": "contain",
+      "width": 74,
+      "height": 74,
+      "keyframes": [
+        {
+          "time_ms": 0,
+          "x": 343.0,
+          "y": 835.0,
+          "scale": 1,
+          "rotation_deg": 0.0,
+          "opacity": 1
+        },
+        {
+          "time_ms": 67,
+          "x": 343.0,
+          "y": 835.0,
+          "scale": 1,
+          "rotation_deg": 1.2133223896888021,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 133,
+          "x": 343.0,
+          "y": 835.0,
+          "scale": 1,
+          "rotation_deg": 8.493256727821615,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 267,
+          "x": 343.0,
+          "y": 835.0,
+          "scale": 1,
+          "rotation_deg": 28.513076157686847,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 700,
+          "x": 343.0,
+          "y": 835.0,
+          "scale": 1,
+          "rotation_deg": 60.66611948444011,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 1400,
+          "x": 343.0,
+          "y": 835.0,
+          "scale": 1,
+          "rotation_deg": 127.39885091732421,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 2383,
+          "x": 343.0,
+          "y": 835.0,
+          "scale": 1,
+          "rotation_deg": 222.03799731305077,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 2400,
+          "x": 343.0,
+          "y": 835.0,
+          "scale": 1,
+          "rotation_deg": 222.03799731305077,
+          "opacity": 1,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "kind": "image",
+      "image_path": "assets/gate-backing-compound.png",
+      "fit": "contain",
+      "width": 312,
+      "height": 142,
+      "keyframes": [
+        {
+          "time_ms": 0,
+          "x": 314,
+          "y": 549,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 1
+        },
+        {
+          "time_ms": 2400,
+          "x": 314,
+          "y": 549,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 1,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "kind": "image",
+      "image_path": "assets/layer-reel-supply.png",
+      "fit": "contain",
+      "width": 310,
+      "height": 310,
+      "keyframes": [
+        {
+          "time_ms": 0,
+          "x": 10.0,
+          "y": 143.0,
+          "scale": 1,
+          "rotation_deg": -9.0,
+          "opacity": 1
+        },
+        {
+          "time_ms": 67,
+          "x": 10.0,
+          "y": 143.0,
+          "scale": 1,
+          "rotation_deg": -9.389178879711503,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 133,
+          "x": 10.0,
+          "y": 143.0,
+          "scale": 1,
+          "rotation_deg": -11.724252157980517,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 267,
+          "x": 10.0,
+          "y": 143.0,
+          "scale": 1,
+          "rotation_deg": -18.14570367322031,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 700,
+          "x": 10.0,
+          "y": 143.0,
+          "scale": 1,
+          "rotation_deg": -28.45894398557513,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 1400,
+          "x": 10.0,
+          "y": 143.0,
+          "scale": 1,
+          "rotation_deg": -49.86378236970777,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 2383,
+          "x": 10.0,
+          "y": 143.0,
+          "scale": 1,
+          "rotation_deg": -80.21973498720496,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 2400,
+          "x": 10.0,
+          "y": 143.0,
+          "scale": 1,
+          "rotation_deg": -80.21973498720496,
+          "opacity": 1,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "kind": "image",
+      "image_path": "assets/layer-reel-takeup.png",
+      "fit": "contain",
+      "width": 290,
+      "height": 290,
+      "keyframes": [
+        {
+          "time_ms": 0,
+          "x": 20.0,
+          "y": 855.0,
+          "scale": 1,
+          "rotation_deg": 17.0,
+          "opacity": 1
+        },
+        {
+          "time_ms": 67,
+          "x": 20.0,
+          "y": 855.0,
+          "scale": 1,
+          "rotation_deg": 16.561138710112562,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 133,
+          "x": 20.0,
+          "y": 855.0,
+          "scale": 1,
+          "rotation_deg": 13.927970970787927,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 267,
+          "x": 20.0,
+          "y": 855.0,
+          "scale": 1,
+          "rotation_deg": 6.686759687645182,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 700,
+          "x": 20.0,
+          "y": 855.0,
+          "scale": 1,
+          "rotation_deg": -4.943064494371953,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 1400,
+          "x": 20.0,
+          "y": 855.0,
+          "scale": 1,
+          "rotation_deg": -29.080435438181098,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 2383,
+          "x": 20.0,
+          "y": 855.0,
+          "scale": 1,
+          "rotation_deg": -63.31161604940135,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 2400,
+          "x": 20.0,
+          "y": 855.0,
+          "scale": 1,
+          "rotation_deg": -63.31161604940135,
+          "opacity": 1,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "kind": "image",
+      "image_path": "assets/layer-gate.png",
+      "fit": "contain",
+      "width": 198.0,
+      "height": 140.4,
+      "keyframes": [
+        {
+          "time_ms": 0,
+          "x": 315.0,
+          "y": 549.8,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 1
+        },
+        {
+          "time_ms": 2400,
+          "x": 315.0,
+          "y": 549.8,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 1,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "kind": "image",
+      "image_path": "assets/pressure-arm.png",
+      "fit": "contain",
+      "width": 96.0,
+      "height": 13.44,
+      "keyframes": [
+        {
+          "time_ms": 0,
+          "x": 488.058875,
+          "y": 574.338875,
+          "scale": 1,
+          "rotation_deg": -135.0,
+          "opacity": 1
+        },
+        {
+          "time_ms": 133,
+          "x": 480.120192,
+          "y": 584.82618,
+          "scale": 1,
+          "rotation_deg": -150.75,
+          "opacity": 1,
+          "easing": "linear",
+          "spatial_bezier": [
+            484.94395122344235,
+            577.453797782649,
+            482.27264970580063,
+            580.9826900102298
+          ]
+        },
+        {
+          "time_ms": 267,
+          "x": 474.0,
+          "y": 608.28,
+          "scale": 1,
+          "rotation_deg": -180.0,
+          "opacity": 1,
+          "easing": "cubic_out",
+          "spatial_bezier": [
+            476.1072522910515,
+            591.9917992538341,
+            474.0,
+            600.0672187521768
+          ]
+        },
+        {
+          "time_ms": 2400,
+          "x": 474.0,
+          "y": 608.28,
+          "scale": 1,
+          "rotation_deg": -180.0,
+          "opacity": 1,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "kind": "circle",
+      "color": "#F38A57",
+      "width": 32,
+      "height": 32,
+      "keyframes": [
+        {
+          "time_ms": 0,
+          "x": 398,
+          "y": 604,
+          "scale": 0.35,
+          "rotation_deg": 0,
+          "opacity": 0.03
+        },
+        {
+          "time_ms": 133,
+          "x": 398,
+          "y": 604,
+          "scale": 0.5,
+          "rotation_deg": 0,
+          "opacity": 0.07,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 267,
+          "x": 398,
+          "y": 604,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 0.12,
+          "easing": "cubic_out"
+        },
+        {
+          "time_ms": 2400,
+          "x": 398,
+          "y": 604,
+          "scale": 1,
+          "rotation_deg": 0,
+          "opacity": 0.045,
+          "easing": "linear"
+        }
+      ],
+      "glow": {
+        "color": "#FF915F",
+        "radius": 18,
+        "opacity": 0.3
+      }
+    }
+  ],
+  "ribbon_layers": [
+    {
+      "image_path": "assets/v3-film-tile-hd.png",
+      "insert_before_layer": 4,
+      "center_x": 380,
+      "center_y": 438,
+      "radius_px": 34,
+      "start_deg": -90,
+      "sweep_deg": 90,
+      "lead_in_px": 215,
+      "middle_tangent_px": 434,
+      "second_sweep_deg": 90,
+      "lead_out_px": 215,
+      "strip_width_px": 54,
+      "tile_length_px": 43.92,
+      "flip_texture_x": true,
+      "opacity": 1,
+      "phase_keyframes": [
+        {
+          "time_ms": 0,
+          "phase_px": 241.24707511102648,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 67,
+          "phase_px": 241.9670751110265,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 133,
+          "phase_px": 246.28707511102644,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 267,
+          "phase_px": 258.16707511102646,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 700,
+          "phase_px": 277.2470751110265,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 1400,
+          "phase_px": 316.8470751110265,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 2383,
+          "phase_px": 373.0070751110265,
+          "easing": "linear"
+        },
+        {
+          "time_ms": 2400,
+          "phase_px": 373.0070751110265,
+          "easing": "linear"
+        }
+      ]
+    }
+  ]
+}

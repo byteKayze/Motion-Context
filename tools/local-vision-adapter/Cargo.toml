@@ -1,0 +1,16 @@
+[package]
+name = "motion-local-vision"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT OR Apache-2.0"
+description = "Bounded local frame-conditioning bridge for Motion Context"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "=0.10.9"
+tempfile = "=3.27.0"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"

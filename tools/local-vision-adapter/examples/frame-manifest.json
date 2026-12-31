@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "time_base_num": 1,
+  "time_base_den": 1000,
+  "frames": [
+    {"pts": -7, "png": "frames/frame-000.png"},
+    {"pts": 42, "png": "frames/frame-001.png"}
+  ]
+}
