@@ -26,6 +26,8 @@ Free, local-first MCP server and portable skill for evidence-driven motion desig
 
 Actual decoded individual frames from the original render, not generated cover art. [Play the 60 FPS example](examples/sprocket/native60/sprocket-original-motion-60.mp4).
 
+**[Watch the real MCP demo (13.8 seconds)](examples/live-demo/screen-demo.mp4)** · [Run the same calls yourself](examples/live-demo/README.md).
+
 ## Quick start
 
 Install Rust (the build was tested with 1.101.0) and FFmpeg + ffprobe on PATH, with PNG decoding/encoding and a `libx264` encoder. FFmpeg is an external dependency, not bundled. Python 3 + Pillow/NumPy are only for test utilities.

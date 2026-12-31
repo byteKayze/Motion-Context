@@ -1,0 +1,19 @@
+1. Подключение: 0.2.0-alpha.5 20 инструментов
+   Настоящие вызовы MCP; локальный stdio, без API-ключа.
+2. SPROCKET: 720×1280, 60 fps, 7.5 s
+   Настоящий PNG: detail-00.png, исходный PTS 2.700000s.
+   450 исходных кадров и их PTS перепроверены через ffprobe.
+   4 последовательных исходных PTS: 1.000000, 1.016667, 1.033333, 1.050000
+   native SHA-256: 0 точных соседних дублей в окне; 12 реальных кадров для RGB/яркости.
+3. MotionOwn RGB v5: шесть заранее размеченных оригинальных клипов
+   pan_right        ожидание global_translation → global_translation OK
+   pan_up           ожидание global_translation → global_translation OK
+   local_gate       ожидание local_motion       → hold               RED
+   still            ожидание hold               → hold               OK
+   compound         ожидание unknown            → global_translation RED
+   opposing_reels   ожидание unknown            → unknown            OK
+   ROI carrier: global_translation — только выбранная область, не весь кадр/направление.
+4. Оригинальный Foley: -23.5 LUFS, -3.2 dBTP.
+5. Изменённый JSON → MP4: 640×360, 30 fps, 60 действительных кадров, без звука.
+   Все 60 PTS перепроверены через ffprobe; перезапись отклонена, входные SHA неизменны.
+Готово: verified-run/edited-tween.mp4, detail-00.png, demo-receipt.json

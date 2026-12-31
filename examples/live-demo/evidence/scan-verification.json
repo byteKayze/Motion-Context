@@ -1,0 +1,64 @@
+{
+  "source_sha256": "eb5018fb752515b7e9f11236fb0ad0b2112ccdad7d49dc69f1f109d11b5cced4",
+  "actual_pts_frames": 450,
+  "transition_count": 449,
+  "rgb_independent_matches": {
+    "global": {
+      "matches": 449,
+      "denominator": 19584000
+    },
+    "roi": {
+      "matches": 449,
+      "denominator": 1211760
+    }
+  },
+  "server": {
+    "name": "motion-mcp",
+    "version": "0.2.0-alpha.5"
+  },
+  "roi_sampling_pixels": [
+    56,
+    62,
+    104,
+    95
+  ],
+  "scan_total_wall_seconds": 1.4621505889999753,
+  "roi_mean_percent": {
+    "before_155_194": 2.670386462665874,
+    "hold_207_227": 0.21080710623194288,
+    "after_239_269": 4.366889962241006
+  },
+  "model": [
+    {
+      "scope": "full",
+      "label": "unknown",
+      "abstained": true,
+      "selected_frames": 6,
+      "source_pts_us": [
+        2400000,
+        2566667,
+        2733333,
+        2900000,
+        3066667,
+        3233333
+      ],
+      "review_required": true
+    },
+    {
+      "scope": "crop",
+      "label": "unknown",
+      "abstained": true,
+      "selected_frames": 6,
+      "source_pts_us": [
+        2400000,
+        2566667,
+        2733333,
+        2900000,
+        3066667,
+        3233333
+      ],
+      "review_required": true
+    }
+  ],
+  "frame_detail_exact": 8
+}
