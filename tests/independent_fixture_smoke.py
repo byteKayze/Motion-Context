@@ -176,7 +176,7 @@ def main():
         w=Wire(exe,root,"legacy")
         try:
             w.initialize()
-            assert len(w.request("tools/list",{})["result"]["tools"])==20
+            assert len(w.request("tools/list",{})["result"]["tools"])==23
             baseline=check_tween(w,truth);check_windows(w,truth,baseline);check_vfr(w,truth);check_audio(w,root)
             check_reference(w,root);check_transform(w,root)
         finally:

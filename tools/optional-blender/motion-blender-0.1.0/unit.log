@@ -1,0 +1,10 @@
+   Compiling motion-blender v0.1.0 (isolated motion-blender checkout)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.18s
+     Running unittests src/main.rs (target/debug/build/motion-blender/3f736a828e112702/out/motion_blender-3f736a828e112702)
+
+running 2 tests
+test tests::strict_bounds_and_no_unknown_inputs ... ok
+test tests::subprocess_deadline_reaps ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+

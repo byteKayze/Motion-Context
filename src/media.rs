@@ -7,7 +7,9 @@ mod motion_own_v5;
 mod motion_phase;
 mod motion_rgb;
 mod motion_selector;
+mod object_vision;
 mod ribbon_layer;
+mod visual_quality;
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
 use std::{
@@ -196,6 +198,13 @@ pub fn tool_list() -> Value {
     let interval = json!({"path":path,"start_ms":{"type":"integer","minimum":0,"maximum":600000},"duration_ms":{"type":"integer","minimum":200,"maximum":30000}});
     json!([
         tool(
+            "visual_quality",
+            "Measure bounded visual QA evidence from authorized local PNG or consecutive source video frames: sampled safe margins, declared overlaps/area rules/contrast, duplicate and flash/flicker/jitter candidates. Not subjective taste, OCR, anatomy, or safety certification.",
+            visual_quality::schema(),
+            json!(["path"]),
+            true
+        ),
+        tool(
             "probe_video",
             "Inspect actual local video: codec, frame rates, dimensions, duration, rotation, audio; no untrusted metadata tags.",
             json!({"path":path}),
@@ -256,6 +265,20 @@ pub fn tool_list() -> Value {
             "Experimental original MotionOwn v5: select six actual PTS-bound RGB24 source frames using the same bounded DP. Seven classes including chroma_change. Optional normalized display ROI is a separate crop-local hypothesis, never full-scene direction. Synthetic/authored holdout only.",
             json!({"path":path,"start_ms":{"type":"integer","minimum":0,"maximum":600000},"roi":{"type":"array","minItems":4,"maxItems":4,"items":{"type":"number","minimum":0,"maximum":1},"description":"Optional normalized display [left,top,right,bottom]; at least 16×16 actual display pixels. Result is only crop-local."}}),
             json!(["path", "start_ms"]),
+            true
+        ),
+        tool(
+            "object_event_video",
+            "Experimental original learned narrow color-coded two-object video events (order, contact, separation, occlusion/reappearance, near-pass, hold, unknown). Requires explicit color_coded_objects scope; actual 12 RGB source frames with exact PTS, no generic semantics or physical proof.",
+            json!({"path":path,"start_ms":{"type":"integer","minimum":0,"maximum":600000},"scope":{"type":"string","enum":["color_coded_objects"],"description":"Required explicit opt-in to the narrow color-coded two-object domain."}}),
+            json!(["path", "start_ms", "scope"]),
+            true
+        ),
+        tool(
+            "object_state_frame",
+            "Experimental original learned narrow color-coded two-object state from first actual video source frame at or after requested time; predicted visible pixels and normalized-model centroids. Explicit color_coded_objects scope required; not generic image understanding.",
+            json!({"path":path,"time_ms":{"type":"integer","minimum":0,"maximum":600000},"scope":{"type":"string","enum":["color_coded_objects"],"description":"Required explicit opt-in to the narrow color-coded two-object domain."}}),
+            json!(["path", "time_ms", "scope"]),
             true
         ),
         tool(
@@ -408,6 +431,7 @@ impl Engine {
     }
     pub fn call(&self, name: &str, args: Value) -> R<Vec<Output>> {
         match name {
+            "visual_quality" => self.visual_quality(&args),
             "probe_video" => {
                 object(&args, &["path"])?;
                 let p = self.path(string(&args, "path")?, false)?;
@@ -429,6 +453,8 @@ impl Engine {
             "motion_model_predict" => self.motion_model_predict(&args),
             "motion_model_predict_spaced" => self.motion_model_predict_spaced(&args, false),
             "motion_model_predict_rgb" => self.motion_model_predict_spaced(&args, true),
+            "object_event_video" => object_vision::video(self, &args),
+            "object_state_frame" => object_vision::frame(self, &args),
             "frame_integrity" => {
                 object(&args, &["path", "start_ms", "frame_count"])?;
                 let p = self.path(string(&args, "path")?, false)?;

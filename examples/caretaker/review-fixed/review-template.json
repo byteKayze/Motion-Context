@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "source_sha256": "9862241381436782154e83b2dcb10ed30599a1877783249b51cb397161ae34ad",
+  "receipt_sha256": "8e32231dda3d1d8021e042b08db755b8c8ad49efc0ec157f2ecbbfd477ed1389",
+  "full_sequence_observed": false,
+  "automatic_quality_review": {
+    "status": "unknown",
+    "note": ""
+  },
+  "reviewer_kind": "vision_host_or_human",
+  "observations": [
+    {
+      "criterion": "composition",
+      "status": "unknown",
+      "anchor_ids": [
+        "start",
+        "recovery",
+        "finish"
+      ],
+      "note": "",
+      "correction": ""
+    },
+    {
+      "criterion": "continuity",
+      "status": "unknown",
+      "anchor_ids": [
+        "approach",
+        "contact",
+        "finish"
+      ],
+      "note": "",
+      "correction": ""
+    },
+    {
+      "criterion": "timing",
+      "status": "unknown",
+      "anchor_ids": [
+        "start",
+        "approach",
+        "contact",
+        "recovery"
+      ],
+      "note": "",
+      "correction": ""
+    },
+    {
+      "criterion": "material_contact",
+      "status": "unknown",
+      "anchor_ids": [
+        "contact",
+        "recovery"
+      ],
+      "note": "",
+      "correction": ""
+    }
+  ]
+}

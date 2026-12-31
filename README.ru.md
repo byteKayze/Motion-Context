@@ -12,6 +12,12 @@ Motion Context соединяет ИИ с локальными инструме�
 
 **[Посмотреть реальную демонстрацию MCP (13,8 с)](examples/live-demo/screen-demo.mp4)** · [Повторить запросы самостоятельно](examples/live-demo/README.ru.md).
 
+**Alpha.6:** [измеряемый визуальный QA](docs/visual-quality.md), [проверка перед выдачей](tools/review-gate/README.md), [исследование собственной taste-модели (RED)](tools/taste-rank/README.md), [отдельный опциональный Blender](tools/optional-blender/README.md). Демо alpha.5 остаётся историческим проверяемым примером.
+
+[Новый 2D этюд CATCH и проверка контакта](examples/caretaker/README.md) · [независимый видеобенчмарк](tools/vision-bench/README.md) · [локальный VLM: RED](tools/semantic-vision-pilot/README.md).
+
+[Собственная обученная Object/Event модель — 16 944 параметра](tools/object-vision/README.md), только явный узкий домен двух цветокодированных объектов; не универсальный video vision.
+
 ## Как работать
 
 1. Собери проект на Rust по проверенной инструкции в репозитории и установи подходящие FFmpeg/ffprobe.
@@ -32,7 +38,7 @@ Motion Context соединяет ИИ с локальными инструме�
 
 ## Реально работает в alpha
 
-20 MCP-инструментов: metadata, отдельные PNG до 1920px, VFR/PTS и последовательные кадры, локальное движение и вспышки, измерения аудио, SHA привязка и поиск наблюдений, редактируемая геометрия, локальная типографика Rustybuzz/Fontdue, истинный cubic Bézier, silent MP4 и склейка. Пример [рендера](examples/original-title.mp4) и [инструкция запуска](README.md#quick-start). Тесты и ограничения описаны в English README. Локальный Qwen3-VL-2B реально проверен на CPU в отдельном эксперименте, но native video reverse-проверка провалена; выводы модели — гипотезы. 40 локальных подсказок, много ключевых кадров, прозрачные слои, clip/glow, native SHA/PTS, ROI-скан, LUFS/true peak, точный микс оригинальных WAV.
+23 MCP-инструмента: metadata, отдельные PNG до 1920px, VFR/PTS и последовательные кадры, локальное движение и вспышки, измерения аудио, SHA привязка и поиск наблюдений, редактируемая геометрия, локальная типографика Rustybuzz/Fontdue, истинный cubic Bézier, silent MP4 и склейка. Пример [рендера](examples/original-title.mp4) и [инструкция запуска](README.md#quick-start). Тесты и ограничения описаны в English README. Локальный Qwen3-VL-2B реально проверен на CPU в отдельном эксперименте, но native video reverse-проверка провалена; выводы модели — гипотезы. 40 локальных подсказок, много ключевых кадров, прозрачные слои, clip/glow, native SHA/PTS, ROI-скан, LUFS/true peak, точный микс оригинальных WAV.
 
 Собственная обученная [MotionOwn v3](tools/motion-own-model/README.md): 3142 параметра, 920 новых синтетических последовательностей после H.264, macro-F1 0.9853, 238/240 отказов на неизвестных случаях. На 10 частных реальных окнах 9 отказов, один hard cut; переносимость не доказана. Не генератор видео.
 

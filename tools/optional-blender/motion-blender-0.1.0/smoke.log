@@ -1,0 +1,9 @@
+PASS 34 typed invalid plans rejected by validate + render, 9 malformed/duplicate/oversize validation rejects; no partial output.
+PASS 22 traversal/absolute/symlink/non-regular/incorrect extension/no-overwrite rejects.
+PASS actual active Blender cancel (SIGTERM, exit130, child reaped, no partial/temp); atomic late output race rejected preserving existing bytes.
+PASS 3 decoded layered frames: front/back/background correct; synthetic PYTHONPATH/user startup marker not executed.
+PASS actual encoded 9×12 frames, each exact PTS, geometry centroid oracle on all 72 Blender frames.
+Blender n=4 vs native: MAE=0.464 RGB bytes, PSNR=37.86 dB, max centroid=0.152px.
+Blender n=16 vs native: MAE=0.470 RGB bytes, PSNR=38.77 dB, max centroid=0.128px.
+Median end-to-end rendering incl encoding/validation: native: 0.184s (runs 0.184, 0.184, 0.241), 4: 1.296s (runs 1.296, 1.499, 1.264), 16: 1.945s (runs 1.951, 1.833, 1.945)
+PASS portrait 180×320: 12/12 exact native PTS and centroid max 0.140px.

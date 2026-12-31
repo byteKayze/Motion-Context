@@ -1,0 +1,676 @@
+{
+  "schema": 1,
+  "source": "video.mp4",
+  "source_sha256": "9862241381436782154e83b2dcb10ed30599a1877783249b51cb397161ae34ad",
+  "plan": {
+    "schema": 1,
+    "width": 1280,
+    "height": 720,
+    "fps": 60,
+    "frames": 372,
+    "audio": false,
+    "required_criteria": [
+      "composition",
+      "continuity",
+      "timing",
+      "material_contact"
+    ],
+    "anchors": [
+      {
+        "id": "start",
+        "frame": 0,
+        "criteria": [
+          "composition",
+          "timing"
+        ],
+        "intent": "Establish caretaker and orb."
+      },
+      {
+        "id": "approach",
+        "frame": 100,
+        "criteria": [
+          "continuity",
+          "timing"
+        ],
+        "intent": "Catch anticipation and stable footing."
+      },
+      {
+        "id": "contact",
+        "frame": 128,
+        "criteria": [
+          "material_contact",
+          "continuity",
+          "timing"
+        ],
+        "intent": "Hands contact orb; no jump or teleport."
+      },
+      {
+        "id": "recovery",
+        "frame": 210,
+        "criteria": [
+          "material_contact",
+          "composition",
+          "timing"
+        ],
+        "intent": "Weight and grip recover."
+      },
+      {
+        "id": "finish",
+        "frame": 371,
+        "criteria": [
+          "composition",
+          "continuity"
+        ],
+        "intent": "Final relief and stable pose."
+      }
+    ]
+  },
+  "server": {
+    "name": "motion-mcp",
+    "version": "0.2.0-alpha.6"
+  },
+  "technical_status": "pass",
+  "checks": [
+    {
+      "id": "file_identity",
+      "pass": true,
+      "actual": "9862241381436782154e83b2dcb10ed30599a1877783249b51cb397161ae34ad",
+      "expected": "9862241381436782154e83b2dcb10ed30599a1877783249b51cb397161ae34ad"
+    },
+    {
+      "id": "dimensions",
+      "pass": true,
+      "actual": [
+        1280,
+        720
+      ],
+      "expected": [
+        1280,
+        720
+      ]
+    },
+    {
+      "id": "fps",
+      "pass": true,
+      "actual": 60.0,
+      "expected": 60
+    },
+    {
+      "id": "audio_expected",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "id": "duration",
+      "pass": true,
+      "actual": 6.2,
+      "expected": 6.2
+    },
+    {
+      "id": "native_pts",
+      "pass": true,
+      "actual": {
+        "count": 372,
+        "first": "0",
+        "last": "371/60"
+      },
+      "expected": {
+        "count": 372,
+        "first": "0",
+        "last": "371/60"
+      }
+    },
+    {
+      "id": "native_full_decode",
+      "pass": true,
+      "actual": 372,
+      "expected": 372
+    },
+    {
+      "id": "anchor:start",
+      "pass": true,
+      "actual": "0",
+      "expected": "0"
+    },
+    {
+      "id": "anchor:approach",
+      "pass": true,
+      "actual": "5/3",
+      "expected": "5/3"
+    },
+    {
+      "id": "anchor:contact",
+      "pass": true,
+      "actual": "32/15",
+      "expected": "32/15"
+    },
+    {
+      "id": "anchor:recovery",
+      "pass": true,
+      "actual": "7/2",
+      "expected": "7/2"
+    },
+    {
+      "id": "anchor:finish",
+      "pass": true,
+      "actual": "371/60",
+      "expected": "371/60"
+    },
+    {
+      "id": "unchanged",
+      "pass": true,
+      "actual": "9862241381436782154e83b2dcb10ed30599a1877783249b51cb397161ae34ad",
+      "expected": "9862241381436782154e83b2dcb10ed30599a1877783249b51cb397161ae34ad"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "start",
+      "frame": 0,
+      "criteria": [
+        "composition",
+        "timing"
+      ],
+      "intent": "Establish caretaker and orb.",
+      "source_pts": "0",
+      "image": {
+        "file": "anchor-start-00.png",
+        "sha256": "44ca78eb98c7cebff25912542009bf717476dd392bc0cd4051a2b290d55e2de0",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "approach",
+      "frame": 100,
+      "criteria": [
+        "continuity",
+        "timing"
+      ],
+      "intent": "Catch anticipation and stable footing.",
+      "source_pts": "5/3",
+      "image": {
+        "file": "anchor-approach-00.png",
+        "sha256": "9508143120daa0a21b3f44c99dc16e351a87f39b2462a552d4aa4a5f7c278f51",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "contact",
+      "frame": 128,
+      "criteria": [
+        "material_contact",
+        "continuity",
+        "timing"
+      ],
+      "intent": "Hands contact orb; no jump or teleport.",
+      "source_pts": "32/15",
+      "image": {
+        "file": "anchor-contact-00.png",
+        "sha256": "d428f2c85abd0cf543116f0a7cb0a5e0936c292ae40a68c6ac4156392a098fdc",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "recovery",
+      "frame": 210,
+      "criteria": [
+        "material_contact",
+        "composition",
+        "timing"
+      ],
+      "intent": "Weight and grip recover.",
+      "source_pts": "7/2",
+      "image": {
+        "file": "anchor-recovery-00.png",
+        "sha256": "34bbb06de492a05614e9526c03dbce4f75e5101e6944443c974e35421f1dba9c",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "finish",
+      "frame": 371,
+      "criteria": [
+        "composition",
+        "continuity"
+      ],
+      "intent": "Final relief and stable pose.",
+      "source_pts": "371/60",
+      "image": {
+        "file": "anchor-finish-00.png",
+        "sha256": "cfeb9dd0355d0037353b5404286b2bb5deac6befd88c2ec6b39948969ba08eaf",
+        "width": 1280,
+        "height": 720
+      }
+    }
+  ],
+  "native_duplicate_count": 1,
+  "audio_loudness": null,
+  "automatic_quality": [
+    {
+      "requested_frame": 0,
+      "requested_count": 120,
+      "source_pts_first": {
+        "index_in_window": 0,
+        "source_pts_seconds": 0.0,
+        "source_pts_ticks": 0,
+        "source_time_base": [
+          1,
+          15360
+        ]
+      },
+      "source_pts_last": {
+        "index_in_window": 119,
+        "source_pts_seconds": 1.9833333333333334,
+        "source_pts_ticks": 30464,
+        "source_time_base": [
+          1,
+          15360
+        ]
+      },
+      "result": {
+        "abstentions": [
+          "Subjective taste, narrative coherence, anatomy, expression, realistic physics and source intent require reviewed semantic/visual evidence.",
+          "No OCR or automatic text content/legibility claims; declared geometry and sampled color contrast only.",
+          "No photosensitivity compliance guarantee. Absence of candidates within this bounded window does not certify design quality.",
+          "Normalized 256x256 raster may miss fine details; PNG nearest sampling, video area resampling; exact source PTS for video. Full native frame inspection remains necessary for confirmation."
+        ],
+        "analysis_grid": [
+          256,
+          256
+        ],
+        "automatic_foreground_geometry": {
+          "abstained_frames": 120,
+          "candidate_edge_contact_frames": 0,
+          "candidate_safe_margin_frames": 0,
+          "confidence": "high for sampled alpha geometry; heuristic for flat-corner RGB; neither proves clipping or artistic intent",
+          "eligible_frames": 0,
+          "note": "Intentional bleed, backgrounds, framing and small content can invalidate apparent problems. Connected components <32 grid pixels excluded.",
+          "status": "abstained_no_confident_foreground",
+          "worst_example": null
+        },
+        "coverage_complete_for_requested_count": true,
+        "declared_geometry": {
+          "findings": [],
+          "hierarchy_area_checks": [],
+          "region_metrics": []
+        },
+        "decoded_frame_count": 120,
+        "requested_frame_count": 120,
+        "safe_area": [
+          0.05,
+          0.05,
+          0.95,
+          0.95
+        ],
+        "sampled_contrast": [],
+        "scope": "deterministic visual quality evidence; no holistic taste or premium score",
+        "source_dimensions_reported": [
+          1280,
+          720
+        ],
+        "source_pts_first": {
+          "index_in_window": 0,
+          "source_pts_seconds": 0.0,
+          "source_pts_ticks": 0,
+          "source_time_base": [
+            1,
+            15360
+          ]
+        },
+        "source_pts_last": {
+          "index_in_window": 119,
+          "source_pts_seconds": 1.9833333333333334,
+          "source_pts_ticks": 30464,
+          "source_time_base": [
+            1,
+            15360
+          ]
+        },
+        "temporal": {
+          "adjacent_rgb_mad_median_0_255": 0.6103006998697916,
+          "broad_flash_candidates": 0,
+          "duplicate_runs": [],
+          "exact_duplicate_adjacent_transitions": 0,
+          "jitter_events": [],
+          "jitter_foreground_eligible_frames": 0,
+          "local_or_broad_flicker_candidates": 0,
+          "max_return_candidates_in_any_1s": 0,
+          "median_source_pts_step_s": 0.016666666666666663,
+          "near_duplicate_transition_count_rgb_mad_le_0_5": 42,
+          "note": "RGB grid duplicates/near-duplicates may be intentional holds. Return candidates use three actual frames <=120ms, relative luma reversals >=46/255, return within13/255, area>=5% (broad>=25%). This is not photosensitivity testing or a semantic edit detector. Centroid oscillation can be intentional.",
+          "return_events": [],
+          "short_cycle_centroid_jitter_runs": 0,
+          "source_pts_gaps_gt_2x_median": 0,
+          "status": "measured_candidates_only"
+        }
+      }
+    },
+    {
+      "requested_frame": 100,
+      "requested_count": 120,
+      "source_pts_first": {
+        "index_in_window": 0,
+        "source_pts_seconds": 1.6666666666666667,
+        "source_pts_ticks": 25600,
+        "source_time_base": [
+          1,
+          15360
+        ]
+      },
+      "source_pts_last": {
+        "index_in_window": 119,
+        "source_pts_seconds": 3.65,
+        "source_pts_ticks": 56064,
+        "source_time_base": [
+          1,
+          15360
+        ]
+      },
+      "result": {
+        "abstentions": [
+          "Subjective taste, narrative coherence, anatomy, expression, realistic physics and source intent require reviewed semantic/visual evidence.",
+          "No OCR or automatic text content/legibility claims; declared geometry and sampled color contrast only.",
+          "No photosensitivity compliance guarantee. Absence of candidates within this bounded window does not certify design quality.",
+          "Normalized 256x256 raster may miss fine details; PNG nearest sampling, video area resampling; exact source PTS for video. Full native frame inspection remains necessary for confirmation."
+        ],
+        "analysis_grid": [
+          256,
+          256
+        ],
+        "automatic_foreground_geometry": {
+          "abstained_frames": 120,
+          "candidate_edge_contact_frames": 0,
+          "candidate_safe_margin_frames": 0,
+          "confidence": "high for sampled alpha geometry; heuristic for flat-corner RGB; neither proves clipping or artistic intent",
+          "eligible_frames": 0,
+          "note": "Intentional bleed, backgrounds, framing and small content can invalidate apparent problems. Connected components <32 grid pixels excluded.",
+          "status": "abstained_no_confident_foreground",
+          "worst_example": null
+        },
+        "coverage_complete_for_requested_count": true,
+        "declared_geometry": {
+          "findings": [],
+          "hierarchy_area_checks": [],
+          "region_metrics": []
+        },
+        "decoded_frame_count": 120,
+        "requested_frame_count": 120,
+        "safe_area": [
+          0.05,
+          0.05,
+          0.95,
+          0.95
+        ],
+        "sampled_contrast": [],
+        "scope": "deterministic visual quality evidence; no holistic taste or premium score",
+        "source_dimensions_reported": [
+          1280,
+          720
+        ],
+        "source_pts_first": {
+          "index_in_window": 0,
+          "source_pts_seconds": 1.6666666666666667,
+          "source_pts_ticks": 25600,
+          "source_time_base": [
+            1,
+            15360
+          ]
+        },
+        "source_pts_last": {
+          "index_in_window": 119,
+          "source_pts_seconds": 3.65,
+          "source_pts_ticks": 56064,
+          "source_time_base": [
+            1,
+            15360
+          ]
+        },
+        "temporal": {
+          "adjacent_rgb_mad_median_0_255": 0.4662831624348958,
+          "broad_flash_candidates": 0,
+          "duplicate_runs": [],
+          "exact_duplicate_adjacent_transitions": 0,
+          "jitter_events": [],
+          "jitter_foreground_eligible_frames": 0,
+          "local_or_broad_flicker_candidates": 0,
+          "max_return_candidates_in_any_1s": 0,
+          "median_source_pts_step_s": 0.016666666666666607,
+          "near_duplicate_transition_count_rgb_mad_le_0_5": 66,
+          "note": "RGB grid duplicates/near-duplicates may be intentional holds. Return candidates use three actual frames <=120ms, relative luma reversals >=46/255, return within13/255, area>=5% (broad>=25%). This is not photosensitivity testing or a semantic edit detector. Centroid oscillation can be intentional.",
+          "return_events": [],
+          "short_cycle_centroid_jitter_runs": 0,
+          "source_pts_gaps_gt_2x_median": 0,
+          "status": "measured_candidates_only"
+        }
+      }
+    },
+    {
+      "requested_frame": 200,
+      "requested_count": 120,
+      "source_pts_first": {
+        "index_in_window": 0,
+        "source_pts_seconds": 3.3333333333333335,
+        "source_pts_ticks": 51200,
+        "source_time_base": [
+          1,
+          15360
+        ]
+      },
+      "source_pts_last": {
+        "index_in_window": 119,
+        "source_pts_seconds": 5.316666666666666,
+        "source_pts_ticks": 81664,
+        "source_time_base": [
+          1,
+          15360
+        ]
+      },
+      "result": {
+        "abstentions": [
+          "Subjective taste, narrative coherence, anatomy, expression, realistic physics and source intent require reviewed semantic/visual evidence.",
+          "No OCR or automatic text content/legibility claims; declared geometry and sampled color contrast only.",
+          "No photosensitivity compliance guarantee. Absence of candidates within this bounded window does not certify design quality.",
+          "Normalized 256x256 raster may miss fine details; PNG nearest sampling, video area resampling; exact source PTS for video. Full native frame inspection remains necessary for confirmation."
+        ],
+        "analysis_grid": [
+          256,
+          256
+        ],
+        "automatic_foreground_geometry": {
+          "abstained_frames": 120,
+          "candidate_edge_contact_frames": 0,
+          "candidate_safe_margin_frames": 0,
+          "confidence": "high for sampled alpha geometry; heuristic for flat-corner RGB; neither proves clipping or artistic intent",
+          "eligible_frames": 0,
+          "note": "Intentional bleed, backgrounds, framing and small content can invalidate apparent problems. Connected components <32 grid pixels excluded.",
+          "status": "abstained_no_confident_foreground",
+          "worst_example": null
+        },
+        "coverage_complete_for_requested_count": true,
+        "declared_geometry": {
+          "findings": [],
+          "hierarchy_area_checks": [],
+          "region_metrics": []
+        },
+        "decoded_frame_count": 120,
+        "requested_frame_count": 120,
+        "safe_area": [
+          0.05,
+          0.05,
+          0.95,
+          0.95
+        ],
+        "sampled_contrast": [],
+        "scope": "deterministic visual quality evidence; no holistic taste or premium score",
+        "source_dimensions_reported": [
+          1280,
+          720
+        ],
+        "source_pts_first": {
+          "index_in_window": 0,
+          "source_pts_seconds": 3.3333333333333335,
+          "source_pts_ticks": 51200,
+          "source_time_base": [
+            1,
+            15360
+          ]
+        },
+        "source_pts_last": {
+          "index_in_window": 119,
+          "source_pts_seconds": 5.316666666666666,
+          "source_pts_ticks": 81664,
+          "source_time_base": [
+            1,
+            15360
+          ]
+        },
+        "temporal": {
+          "adjacent_rgb_mad_median_0_255": 0.07743326822916667,
+          "broad_flash_candidates": 0,
+          "duplicate_runs": [],
+          "exact_duplicate_adjacent_transitions": 0,
+          "jitter_events": [],
+          "jitter_foreground_eligible_frames": 0,
+          "local_or_broad_flicker_candidates": 0,
+          "max_return_candidates_in_any_1s": 0,
+          "median_source_pts_step_s": 0.016666666666666607,
+          "near_duplicate_transition_count_rgb_mad_le_0_5": 119,
+          "note": "RGB grid duplicates/near-duplicates may be intentional holds. Return candidates use three actual frames <=120ms, relative luma reversals >=46/255, return within13/255, area>=5% (broad>=25%). This is not photosensitivity testing or a semantic edit detector. Centroid oscillation can be intentional.",
+          "return_events": [],
+          "short_cycle_centroid_jitter_runs": 0,
+          "source_pts_gaps_gt_2x_median": 0,
+          "status": "measured_candidates_only"
+        }
+      }
+    },
+    {
+      "requested_frame": 300,
+      "requested_count": 72,
+      "source_pts_first": {
+        "index_in_window": 0,
+        "source_pts_seconds": 5.0,
+        "source_pts_ticks": 76800,
+        "source_time_base": [
+          1,
+          15360
+        ]
+      },
+      "source_pts_last": {
+        "index_in_window": 71,
+        "source_pts_seconds": 6.183333333333334,
+        "source_pts_ticks": 94976,
+        "source_time_base": [
+          1,
+          15360
+        ]
+      },
+      "result": {
+        "abstentions": [
+          "Subjective taste, narrative coherence, anatomy, expression, realistic physics and source intent require reviewed semantic/visual evidence.",
+          "No OCR or automatic text content/legibility claims; declared geometry and sampled color contrast only.",
+          "No photosensitivity compliance guarantee. Absence of candidates within this bounded window does not certify design quality.",
+          "Normalized 256x256 raster may miss fine details; PNG nearest sampling, video area resampling; exact source PTS for video. Full native frame inspection remains necessary for confirmation."
+        ],
+        "analysis_grid": [
+          256,
+          256
+        ],
+        "automatic_foreground_geometry": {
+          "abstained_frames": 72,
+          "candidate_edge_contact_frames": 0,
+          "candidate_safe_margin_frames": 0,
+          "confidence": "high for sampled alpha geometry; heuristic for flat-corner RGB; neither proves clipping or artistic intent",
+          "eligible_frames": 0,
+          "note": "Intentional bleed, backgrounds, framing and small content can invalidate apparent problems. Connected components <32 grid pixels excluded.",
+          "status": "abstained_no_confident_foreground",
+          "worst_example": null
+        },
+        "coverage_complete_for_requested_count": true,
+        "declared_geometry": {
+          "findings": [],
+          "hierarchy_area_checks": [],
+          "region_metrics": []
+        },
+        "decoded_frame_count": 72,
+        "requested_frame_count": 72,
+        "safe_area": [
+          0.05,
+          0.05,
+          0.95,
+          0.95
+        ],
+        "sampled_contrast": [],
+        "scope": "deterministic visual quality evidence; no holistic taste or premium score",
+        "source_dimensions_reported": [
+          1280,
+          720
+        ],
+        "source_pts_first": {
+          "index_in_window": 0,
+          "source_pts_seconds": 5.0,
+          "source_pts_ticks": 76800,
+          "source_time_base": [
+            1,
+            15360
+          ]
+        },
+        "source_pts_last": {
+          "index_in_window": 71,
+          "source_pts_seconds": 6.183333333333334,
+          "source_pts_ticks": 94976,
+          "source_time_base": [
+            1,
+            15360
+          ]
+        },
+        "temporal": {
+          "adjacent_rgb_mad_median_0_255": 0.003814697265625,
+          "broad_flash_candidates": 0,
+          "duplicate_runs": [
+            {
+              "end": {
+                "index_in_window": 71,
+                "source_pts_seconds": 6.183333333333334,
+                "source_pts_ticks": 94976,
+                "source_time_base": [
+                  1,
+                  15360
+                ]
+              },
+              "frames": 2,
+              "observed_span_seconds": 0.016666666666666607,
+              "start": {
+                "index_in_window": 70,
+                "source_pts_seconds": 6.166666666666667,
+                "source_pts_ticks": 94720,
+                "source_time_base": [
+                  1,
+                  15360
+                ]
+              }
+            }
+          ],
+          "exact_duplicate_adjacent_transitions": 1,
+          "jitter_events": [],
+          "jitter_foreground_eligible_frames": 0,
+          "local_or_broad_flicker_candidates": 0,
+          "max_return_candidates_in_any_1s": 0,
+          "median_source_pts_step_s": 0.016666666666666607,
+          "near_duplicate_transition_count_rgb_mad_le_0_5": 71,
+          "note": "RGB grid duplicates/near-duplicates may be intentional holds. Return candidates use three actual frames <=120ms, relative luma reversals >=46/255, return within13/255, area>=5% (broad>=25%). This is not photosensitivity testing or a semantic edit detector. Centroid oscillation can be intentional.",
+          "return_events": [],
+          "short_cycle_centroid_jitter_runs": 0,
+          "source_pts_gaps_gt_2x_median": 0,
+          "status": "measured_candidates_only"
+        }
+      }
+    }
+  ],
+  "creative_status": "review_required",
+  "note": "Actual native evidence only. Exact duplicate frames can be intentional. No artistic, semantic or perceptual acceptance is produced by these checks."
+}

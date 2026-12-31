@@ -4,7 +4,7 @@
 [Русский](README.ru.md) · [Quality](docs/quality.md) · [Architecture](docs/architecture.md)
 </div>
 
-# Motion Context — 0.2.0-alpha.5
+# Motion Context — 0.2.0-alpha.6
 
 Free, local-first MCP server and portable skill for evidence-driven motion design and video editing. Russian and English search terms. No API key, account, model download, or network service is needed to run the server. A vision-capable MCP host is needed to inspect returned PNG images; a text-only host gets metadata and measurements, not visual understanding.
 
@@ -27,6 +27,12 @@ Free, local-first MCP server and portable skill for evidence-driven motion desig
 Actual decoded individual frames from the original render, not generated cover art. [Play the 60 FPS example](examples/sprocket/native60/sprocket-original-motion-60.mp4).
 
 **[Watch the real MCP demo (13.8 seconds)](examples/live-demo/screen-demo.mp4)** · [Run the same calls yourself](examples/live-demo/README.md).
+
+**Alpha.6 quality workflow:** [visual-quality evidence](docs/visual-quality.md), [review checkpoint](tools/review-gate/README.md), [original taste training pilot (RED, disabled gate)](tools/taste-rank/README.md), [optional independent Blender adapter](tools/optional-blender/README.md). The alpha.5 screen demo remains historical evidence; current alpha.6 reports 23 tools.
+
+**New original movement regression:** [CATCH / real comparison](examples/caretaker/README.md). [Independent video benchmark](tools/vision-bench/README.md) and [small local VLM results (RED)](tools/semantic-vision-pilot/README.md).
+
+**Own object events:** [16,944 learned parameters, explicit color-coded two-target scope, reproducible training and 192-clip heldout](tools/object-vision/README.md). Not general image or video understanding.
 
 ## Quick start
 
@@ -51,6 +57,7 @@ The `mcpServers` container is illustrative; use your client's native configurati
 
 | Tool | Actual behavior |
 |---|---|
+| `visual_quality` | Bounded local PNG/video QA: declared safe area, overlaps/hierarchy, sampled contrast, flash/jitter/duplicate candidates. Abstains when evidence insufficient; not aesthetic approval. |
 | `probe_video` | Local container, duration, stream dimensions, rotation, frame rates, audio metadata |
 | `frame_samples` | Up to six decoded PNGs, sought times and decoder-reported PTS (not a promise of exact timestamp) |
 | `frame_detail` | One individual high-resolution PNG (up to 1920px), original PTS ticks/time base, no collage |
@@ -63,6 +70,8 @@ The `mcpServers` container is illustrative; use your client's native configurati
 | `audio_loudness` | EBU R128 I/LRA, sample/true peak, source channel preservation, stream offset |
 | `fingerprint_video` | SHA-256 of exact file bytes for evidence binding |
 | `reference_search` | Retrieval from local validated observation index; optional source SHA equality; does not verify claims |
+| `object_event_video` | Own 16,944-parameter event+image model, 12 actual 64×48 RGB PTS; required scope color_coded_objects only, unknown/abstention, not general vision. |
+| `object_state_frame` | One actual decoded video frame, narrow visible A/B counts, centroids and five relation-state scores; explicit same scope. |
 | `motion_model_predict_rgb` | Experimental own v5 RGB24 seven-class classifier, bounded DP/PTS, optional explicit display ROI; narrow evidence only |
 | `motion_model_predict_spaced` | Experimental own v4, six actual source PTS selected by bounded dynamic programming, explicit cadence rejection; synthetic only |
 | `motion_model_predict` | Own Rust-trained selective six-frame grayscale event classifier, six classes, hypotheses only |

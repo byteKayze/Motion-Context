@@ -67,7 +67,7 @@ def main():
            ]}
         w=Wire(exe,root,"legacy")
         try:
-            w.initialize();assert len(w.request("tools/list",{})["result"]["tools"])==20
+            w.initialize();assert len(w.request("tools/list",{})["result"]["tools"])==23
             call(w,"validate_tween_plan",{"plan":p})
             call(w,"render_tween",{"plan":p,"output":"type.mp4"})
             raw=subprocess.check_output(["ffmpeg","-v","error","-i",str(root/"type.mp4"),

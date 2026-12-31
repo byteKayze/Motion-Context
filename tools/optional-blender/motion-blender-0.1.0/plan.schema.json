@@ -1,0 +1,36 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Motion Blender bounded opaque shape plan",
+  "type":"object","additionalProperties":false,
+  "required":["width","height","fps","duration_ms","background","layers"],
+  "properties":{
+    "width":{"type":"integer","minimum":64,"maximum":1280,"multipleOf":2},
+    "height":{"type":"integer","minimum":64,"maximum":1280,"multipleOf":2},
+    "fps":{"type":"integer","minimum":12,"maximum":60},
+    "duration_ms":{"type":"integer","minimum":100,"maximum":5000},
+    "background":{"type":"string","pattern":"^#[0-9a-fA-F]{6}$"},
+    "samples":{"enum":[4,8,16],"default":4},
+    "layers":{"type":"array","minItems":1,"maxItems":12,"items":{"type":"object","additionalProperties":false,
+      "required":["kind","color","width","height","x0","y0","x1","y1","start_ms","end_ms","easing"],
+      "properties":{
+        "kind":{"enum":["rect","circle"]},
+        "color":{"type":"string","pattern":"^#[0-9a-fA-F]{6}$"},
+        "width":{"type":"number","minimum":1,"maximum":2560},
+        "height":{"type":"number","minimum":1,"maximum":2560},
+        "radius":{"type":"number","minimum":0,"default":0},
+        "x0":{"type":"number","minimum":-2560,"maximum":3840},
+        "x1":{"type":"number","minimum":-2560,"maximum":3840},
+        "y0":{"type":"number","minimum":-2560,"maximum":3840},
+        "y1":{"type":"number","minimum":-2560,"maximum":3840},
+        "start_ms":{"type":"integer","minimum":0,"maximum":5000},
+        "end_ms":{"type":"integer","minimum":1,"maximum":5000},
+        "easing":{"enum":["linear","cubic_in","cubic_out","cubic_in_out","quint_out"]},
+        "scale_from":{"type":"number","minimum":0.1,"maximum":3,"default":1},
+        "scale_to":{"type":"number","minimum":0.1,"maximum":3,"default":1},
+        "rotation_from_deg":{"type":"number","minimum":-720,"maximum":720,"default":0},
+        "rotation_to_deg":{"type":"number","minimum":-720,"maximum":720,"default":0}
+      }
+    }}
+  },
+  "$comment":"Additional cross-field Rust validation is mandatory: <=921600 canvas pixels; duration*fps divisible by 1000, 1..120 frames; width*height*frames*samples <=160M; layer positions/size relative to canvas, valid radius and circle geometry, strict start < end <= duration. JSON parser rejects duplicate/unknown fields. The schema documents this subset; it does not replace runtime validation."
+}

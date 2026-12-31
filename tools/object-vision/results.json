@@ -1,0 +1,177 @@
+{
+  "accepted_known_accuracy": 1.0,
+  "accuracy": 0.953125,
+  "confusion": {
+    "a_then_b": {
+      "a_then_b": 8,
+      "b_then_a": 0,
+      "contact": 0,
+      "hold": 0,
+      "occlusion_reappear": 0,
+      "pass_without_contact": 0,
+      "separation": 0,
+      "unknown_mixed": 0
+    },
+    "b_then_a": {
+      "a_then_b": 0,
+      "b_then_a": 8,
+      "contact": 0,
+      "hold": 0,
+      "occlusion_reappear": 0,
+      "pass_without_contact": 0,
+      "separation": 0,
+      "unknown_mixed": 0
+    },
+    "contact": {
+      "a_then_b": 0,
+      "b_then_a": 0,
+      "contact": 5,
+      "hold": 0,
+      "occlusion_reappear": 0,
+      "pass_without_contact": 0,
+      "separation": 0,
+      "unknown_mixed": 3
+    },
+    "hold": {
+      "a_then_b": 0,
+      "b_then_a": 0,
+      "contact": 0,
+      "hold": 8,
+      "occlusion_reappear": 0,
+      "pass_without_contact": 0,
+      "separation": 0,
+      "unknown_mixed": 0
+    },
+    "occlusion_reappear": {
+      "a_then_b": 0,
+      "b_then_a": 0,
+      "contact": 0,
+      "hold": 0,
+      "occlusion_reappear": 8,
+      "pass_without_contact": 0,
+      "separation": 0,
+      "unknown_mixed": 0
+    },
+    "pass_without_contact": {
+      "a_then_b": 0,
+      "b_then_a": 0,
+      "contact": 0,
+      "hold": 0,
+      "occlusion_reappear": 0,
+      "pass_without_contact": 8,
+      "separation": 0,
+      "unknown_mixed": 0
+    },
+    "separation": {
+      "a_then_b": 0,
+      "b_then_a": 0,
+      "contact": 0,
+      "hold": 0,
+      "occlusion_reappear": 0,
+      "pass_without_contact": 0,
+      "separation": 8,
+      "unknown_mixed": 0
+    },
+    "unknown_mixed": {
+      "a_then_b": 0,
+      "b_then_a": 0,
+      "contact": 0,
+      "hold": 0,
+      "occlusion_reappear": 0,
+      "pass_without_contact": 0,
+      "separation": 0,
+      "unknown_mixed": 8
+    }
+  },
+  "correct": 61,
+  "elapsed_inference_sec": 0.4252310500000931,
+  "errors": [
+    {
+      "abstained": true,
+      "family": "etched-copper-tag",
+      "gold": "contact",
+      "group": "etched-copper-tag-0",
+      "id": "ct-3a56a4ea452f",
+      "label": "unknown_mixed",
+      "review_required": true,
+      "scores": [
+        0.000612,
+        0.003318,
+        0.900899,
+        0.000198,
+        0.000268,
+        0.015526,
+        0.000477,
+        0.078702
+      ],
+      "trust": "untrusted_model_hypothesis",
+      "wall_ms": 8.971566000127495
+    },
+    {
+      "abstained": true,
+      "family": "blueprint-orbits",
+      "gold": "contact",
+      "group": "blueprint-orbits-0",
+      "id": "ct-5f50dfebbc7c",
+      "label": "unknown_mixed",
+      "review_required": true,
+      "scores": [
+        0.004974,
+        0.00395,
+        0.60855,
+        0.000528,
+        0.000288,
+        0.112593,
+        0.000719,
+        0.268398
+      ],
+      "trust": "untrusted_model_hypothesis",
+      "wall_ms": 6.532193000111874
+    },
+    {
+      "abstained": true,
+      "family": "night-mosaic",
+      "gold": "contact",
+      "group": "night-mosaic-1",
+      "id": "ct-5a74193745a4",
+      "label": "unknown_mixed",
+      "review_required": true,
+      "scores": [
+        0.00111,
+        0.001089,
+        0.912777,
+        0.000547,
+        0.000217,
+        0.032342,
+        0.000374,
+        0.051545
+      ],
+      "trust": "untrusted_model_hypothesis",
+      "wall_ms": 5.823070999895208
+    }
+  ],
+  "known_abstention": 3,
+  "known_coverage": 0.9464285714285714,
+  "macro_f1": 0.951417004048583,
+  "mask_iou_min": 0.8434799401342152,
+  "model_frame_count": 768,
+  "model_sha": "98bf936944e40f7b69875cf867a54390b2bc53d5b615b3ea993305d6fbba96dc",
+  "native_decoded_count": 1920,
+  "paired_groups_correct_both_of_8": {
+    "a_then_b/b_then_a": 8,
+    "contact/pass_without_contact": 5,
+    "contact/separation": 5
+  },
+  "per_label_correct": {
+    "a_then_b": 8,
+    "b_then_a": 8,
+    "contact": 5,
+    "hold": 8,
+    "occlusion_reappear": 8,
+    "pass_without_contact": 8,
+    "separation": 8,
+    "unknown_mixed": 8
+  },
+  "total": 64,
+  "unknown_recall": 1.0
+}

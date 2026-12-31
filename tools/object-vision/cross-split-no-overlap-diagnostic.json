@@ -1,0 +1,21 @@
+{
+  "our_selected_unique": 661,
+  "comparison": {
+    "train": {
+      "peer_decoded_frames": 9216,
+      "exact_frame_overlap_count": 0
+    },
+    "train_aug": {
+      "peer_decoded_frames": 7680,
+      "exact_frame_overlap_count": 0
+    },
+    "dev": {
+      "peer_decoded_frames": 3072,
+      "exact_frame_overlap_count": 0
+    },
+    "test": {
+      "peer_decoded_frames": 2304,
+      "exact_frame_overlap_count": 0
+    }
+  }
+}

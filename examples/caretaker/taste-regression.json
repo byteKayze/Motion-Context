@@ -1,0 +1,40 @@
+{
+  "scope": "original synthetic authored taste fixture; not a universal aesthetic grader",
+  "clips": {
+    "fixed": {
+      "sha256": "9862241381436782154e83b2dcb10ed30599a1877783249b51cb397161ae34ad",
+      "frames": 372,
+      "exact_pts": true,
+      "audio": null,
+      "actual_orb_max_step_px": 9.349013147972476,
+      "actual_orb_max_step_frame": 122,
+      "actual_orb_centroid_error_p95_px": 2.0413311559318177,
+      "actual_planted_right_boot_horizontal_range_px": 0.0,
+      "actual_right_boot_template_mse_max": 11.283950617283951,
+      "actual_right_boot_lowest_dark_y": 589,
+      "rig_planted_right_foot_slide_px": 0,
+      "rig_floor_penetration_px": 0.0,
+      "actual_ball_to_emitted_grip_radius_max_error_px": 1.643388371471488,
+      "rig_arm_max_reach_px": 113.09524272682943,
+      "rig_leg_max_reach_px": 155.99074450458124
+    },
+    "defective": {
+      "sha256": "8a54739e14b2cff8f5d60917f8357bb8087e23b9855c4f56d351abb5b7fdd022",
+      "frames": 372,
+      "exact_pts": true,
+      "audio": null,
+      "actual_orb_max_step_px": 70.34432326106477,
+      "actual_orb_max_step_frame": 129,
+      "actual_orb_centroid_error_p95_px": 2.0413311559318177,
+      "actual_planted_right_boot_horizontal_range_px": 48.0,
+      "actual_right_boot_template_mse_max": 395.9911816578483,
+      "actual_right_boot_lowest_dark_y": 609,
+      "rig_planted_right_foot_slide_px": 48.0,
+      "rig_floor_penetration_px": 19.0,
+      "actual_ball_to_emitted_grip_radius_max_error_px": 96.74758561476531,
+      "rig_arm_max_reach_px": 113.09524272682943,
+      "rig_leg_max_reach_px": 155.99074450458124
+    }
+  },
+  "verdict": "PASS: fixed physical continuity; deliberately defective same-art variant fails foot slide, floor penetration, teleport and grip contact"
+}
