@@ -4,6 +4,8 @@ Optional offline-oriented Rust CLI that sends **ordered, separately decoded PNG 
 
 ## Build and smoke test
 
+Build works directly. For the mock QA script, first [materialize the pinned QA paths](../../docs/qa-materialization.md) from the repository root, then return to this directory.
+
 ```sh
 cargo build --release --locked
 python3 tests/mock_e2e.py target/release/motion-local-vision

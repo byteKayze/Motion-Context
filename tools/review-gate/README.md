@@ -1,6 +1,8 @@
 # Evidence-first review gate
 Collect a bounded review packet through **real local MCP** calls and independent ffprobe source PTS. It records source SHA, actual dimensions/frame count/rate/duration, audio presence, native byte-hash decode, actual individually decoded PNGs at declared scene anchors, duplicate count (not a defect by itself), and optional audio loudness. No arbitrary aesthetic rating. CFR original rendered clips only, <=600 frames <=30 seconds <=500M source pixels. Split longer sequences; VFR references remain supported by existing tools, not this CFR review contract.
 
+The SPROCKET example and regression script are in pinned QA. [Materialize QA safely](../../docs/qa-materialization.md) first, or supply your own authorized clip and review plan.
+
 ```sh
 cargo build --release --locked
 python tools/review-gate/review_gate.py collect --binary target/release/motion-mcp --input examples/sprocket/native60/sprocket-original-motion-60.mp4 --plan tools/review-gate/sprocket-plan.json --out sprocket-review

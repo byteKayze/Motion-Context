@@ -1,2 +1,4 @@
 # Optional renderer: Motion Blender
 Independent standalone GPL-3.0-or-later executable, not linked to the MIT/Apache core. Source and own sample in [motion-blender-0.1.0](motion-blender-0.1.0/README.md). Blender and FFmpeg must be installed locally; the project does not redistribute Blender, execute arbitrary user scripts, accept arbitrary .blend files, or silently invoke an external service. No claimed speedup over native rendering: in the measured small original scene Blender median 1.296s vs native .184s (7.04x slower). Native remains default; Blender is an optional basis for richer future scene features. Currently bounded opaque 2D layers, no camera animation, shaders/texture or unrestricted 3D support. Linux headless CPU tested only. GPL subdirectory has its own full license.
+
+The current unit tests run in a lean checkout. See [QA reproduction](../../docs/qa-materialization.md) for the archived benchmark and other tests.

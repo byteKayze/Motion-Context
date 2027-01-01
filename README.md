@@ -152,7 +152,10 @@ Optional incoming `spatial_bezier:[c1x,c1y,c2x,c2y]` keyframes define absolute c
 
 ## Verification
 
+The lean checkout supports Rust unit tests directly. Before running the Python regression scripts below, [materialize the pinned QA paths](docs/qa-materialization.md) in a disposable clone.
+
 ```sh
+cargo build --release --locked
 cargo test --locked
 python3 tests/real_media_smoke.py target/release/motion-mcp
 python3 tests/edit_smoke.py target/release/motion-mcp

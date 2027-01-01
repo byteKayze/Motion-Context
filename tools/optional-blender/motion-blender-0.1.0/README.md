@@ -10,7 +10,7 @@ target/release/motion-blender validate demo compare.json
 target/release/motion-blender render demo compare.json output.mp4
 ```
 
-The first parameter after command is an explicitly authorized local project directory. JSON input and MP4 output are relative paths; existing output is never overwritten. No dependency is fetched at render time. `validate` requires no Blender. Render writes one JSON receipt to stdout; subprocess-start receipts/errors go to stderr. `demo/sample-final.mp4` is original silent native 320×180/30fps, 12 frames, with actual Blender output.
+The first parameter after command is an explicitly authorized local project directory. JSON input and MP4 output are relative paths; existing output is never overwritten. No dependency is fetched at render time. `validate` requires no Blender. Render writes one JSON receipt to stdout; subprocess-start receipts/errors go to stderr. The archived `demo/sample-final.mp4` is original silent native 320×180/30fps, 12 frames, with actual Blender output; it is not shipped in the lean checkout.
 
 ## Supported scene
 
@@ -31,11 +31,10 @@ This is not a general OS/network sandbox: Blender's own offline flag is used and
 ## Verification
 
 ```sh
-cargo test --locked
-python3 smoke.py
+cargo test --release --locked
 ```
 
-`smoke.py` assumes the adjacent Motion Context checkout `../motion-context` has the already-built native MCP `target/release/motion-mcp` and its existing `tests/protocol_smoke.py`; NumPy/Pillow not needed by renderer (NumPy used by QA). Real Blender encodes and FFmpeg decodes the resulting 12-frame fixture over three interleaved runs per backend. Independent expected circle centroids, exact rational timestamps, portrait and depth-layer tests, malformed/unknown/duplicate keys and paths, actual interrupt and no-overwrite race. `unit.log`, `smoke.log` contain results. `persistence_bench.py` is **developer-only**, renders additional fixed synthetic scenes to measure Blender persistent-data setting, not a supported plan path. Initial 640×360/30fps/18-frame probe had median ON 2.539s vs OFF 2.377s, noisy, no demonstrated advantage. OFF chosen to avoid storing unnecessary data in simple scenes.
+For the separate historical render benchmark, see [QA reproduction](../../../docs/qa-materialization.md). The archived `smoke.py` assumes the adjacent Motion Context checkout `../motion-context` has the already-built native MCP `target/release/motion-mcp` and its existing `tests/protocol_smoke.py`; NumPy/Pillow not needed by renderer (NumPy used by QA). Real Blender encodes and FFmpeg decodes the resulting 12-frame fixture over three interleaved runs per backend. Independent expected circle centroids, exact rational timestamps, portrait and depth-layer tests, malformed/unknown/duplicate keys and paths, actual interrupt and no-overwrite race. `unit.log`, `smoke.log` contain results. `persistence_bench.py` is **developer-only**, renders additional fixed synthetic scenes to measure Blender persistent-data setting, not a supported plan path. Initial 640×360/30fps/18-frame probe had median ON 2.539s vs OFF 2.377s, noisy, no demonstrated advantage. OFF chosen to avoid storing unnecessary data in simple scenes.
 
 Native is substantially faster for this simple scene. For 320×180, 30fps, 12 frames, native around 0.18s; Blender 4 samples around 1.3s; Blender 16 samples around 1.9s (end-to-end encode/verify, this machine only; exact latest log). This explicitly **does not claim acceleration over native**. Blender vs native decoded MAE ~0.46 RGB byte; PSNR ~38–39 dB, not bit-identical; this comparison is only the synthetic fixture.
 
