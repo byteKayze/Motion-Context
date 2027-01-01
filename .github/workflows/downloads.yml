@@ -22,6 +22,22 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      # The complete test inventory is preserved separately at an immutable revision.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: c96e6652a335709df6913a94c25dd7236f19bd2e
+          path: .qa-source
+          persist-credentials: false
+      - name: Materialize pinned QA files (not shipped)
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C .qa-source rev-parse HEAD)" = c96e6652a335709df6913a94c25dd7236f19bd2e
+          paths=(
+            tests
+          )
+          for path in "${paths[@]}"; do test ! -e "$path"; done
+          git -C .qa-source archive --format=tar HEAD "${paths[@]}" | tar -xf -
       - name: Install Linux media tools
         if: runner.os == 'Linux'
         run: sudo apt-get update && sudo apt-get install -y ffmpeg

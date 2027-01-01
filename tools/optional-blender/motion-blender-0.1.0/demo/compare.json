@@ -1,8 +1,0 @@
-{
-  "width": 320, "height": 180, "fps": 30, "duration_ms": 400, "background": "#151b26", "samples": 4,
-  "layers": [
-    {"kind":"rect","color":"#3e5a89","width":120,"height":65,"radius":10,"x0":32,"y0":95,"x1":32,"y1":95,"start_ms":0,"end_ms":400,"easing":"linear"},
-    {"kind":"circle","color":"#f2ca65","width":35,"height":35,"x0":45,"y0":36,"x1":250,"y1":123,"start_ms":0,"end_ms":400,"easing":"cubic_in_out"},
-    {"kind":"rect","color":"#9de2ca","width":47,"height":23,"radius":5,"x0":220,"y0":32,"x1":220,"y1":32,"start_ms":0,"end_ms":400,"easing":"linear","rotation_from_deg":0,"rotation_to_deg":90}
-  ]
-}

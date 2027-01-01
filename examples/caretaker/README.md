@@ -1,6 +1,0 @@
-# CATCH / Поймал
-Original authored 2D contact-and-acting study, 6.2 seconds, 1280×720, 60fps, silent. Original rig/vector source in the editable package; never a copied reference animation. [Corrected version](fixed.mp4) · [side-by-side same-art comparison](comparison.mp4).
-
-An independent scene-specific decoded pixel tracker measures planted boot movement (48→0px), object teleport max delta (70.344→9.349px), object-to-emitted grip error (96.748→1.643px), and rig penetration (19→0px). 372 exact native PTS per clip. The corrected scene is a test of authored movement continuity, not an accepted full production cartoon.
-
-Crucial negative result: the generic `visual_quality` candidate check on both complete clips returned **0 eligible foreground frames** in 4 overlapping windows and did not recognize the planted-foot and contact defects. Both technically decodable exports passed resolution/rate/PTS, but both are creative HOLD until real visual review. See receipts and [scene-specific metrics](taste-regression.json); the specialized tracker used known appearance/rig coordinates, not general AI taste. A scene that cannot be interpreted must not be approved. The source package includes original fixed and defective MP4, reproducible code and decoded tracking evidence.

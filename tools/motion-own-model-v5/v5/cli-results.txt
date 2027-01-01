@@ -1,2 +1,0 @@
-{"v5_timed_module_fresh_process_runs": 30, "median_wall_ms": 2.592053499938629, "p95_wall_ms": 3.788555999562959, "max_rss_kib": 9796, "no_video_decode": true}
-48/48 actual CLI/module assertions PASS

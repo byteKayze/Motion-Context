@@ -10,11 +10,11 @@ Free, local-first MCP server and portable skill for evidence-driven motion desig
 
 ## Quick start
 
-> The source branch is a code-only preview with cancellation, FFmpeg single-frame compatibility and independently tested visual/review integrity fixes. The full alpha.7 research artifacts and new experimental weights are not included. Verified alpha.6 downloads below remain available until replacement packages pass CI.
+> The source branch is a code-only preview with cancellation, FFmpeg single-frame compatibility and independently tested visual/review integrity fixes. The full alpha.7 research artifacts and new experimental weights are not included. Verified native code.1 packages are available below. The full QA corpus and detailed examples are preserved in a separate pinned snapshot.
 
 **[Watch the 14-second real demo](examples/live-demo/screen-demo.mp4)** — no installation required.
 
-1. Download and unpack **[Windows x64 (.zip)](https://github.com/byteKayze/Motion-Context/releases/download/v0.2.0-alpha.6/Motion-Context-alpha6-windows-x64.zip)** or **[Linux x64 (.tar.gz)](https://github.com/byteKayze/Motion-Context/releases/download/v0.2.0-alpha.6/Motion-Context-alpha6-linux-x64.tar.gz)**. [Release notes and checksums](https://github.com/byteKayze/Motion-Context/releases/tag/v0.2.0-alpha.6). It includes the executable and a sample video. You do not need Rust for a prebuilt package. If your platform has no verified download, see [Build from source](#build-from-source).
+1. Download and unpack **[Windows x64 (.zip)](https://github.com/byteKayze/Motion-Context/releases/download/v0.2.0-alpha.7-code.1/Motion-Context-alpha7-code1-windows-x64.zip)** or **[Linux x64 (.tar.gz)](https://github.com/byteKayze/Motion-Context/releases/download/v0.2.0-alpha.7-code.1/Motion-Context-alpha7-code1-linux-x64.tar.gz)**. [Release notes and checksums](https://github.com/byteKayze/Motion-Context/releases/tag/v0.2.0-alpha.7-code.1). It includes the executable and a sample video. You do not need Rust for a prebuilt package. If your platform has no verified download, see [Build from source](#build-from-source).
 2. Install [FFmpeg](https://ffmpeg.org/download.html) with `ffmpeg` and `ffprobe` on your PATH. In your local MCP-enabled client's settings, add the executable as a **stdio** server. Use the actual absolute paths to the unpacked executable and the existing `project` folder.
 3. Restart or reload the client. Ask: **“Use Motion Context to analyse example.mp4. Give me the duration, frame rate, three actual frames and the main motion changes.”** The packaged example lives in `project/`; you can replace it with an authorized working copy of your own video.
 
@@ -36,11 +36,13 @@ Linux (adjust paths):
 This is an illustrative local MCP configuration; use your client's native settings. When connected, `tools/list` should show 23 tools in alpha.6. A text-only client gets measurements, not automatic image vision. The server itself is free and local; the chosen AI client may have separate charges. It is not a standalone video editor.
 </details>
 
-**For more:** [repeat the real demo](examples/live-demo/README.md) · [original video example](examples/sprocket/README.md) · [advanced / developer documentation](#developer-details-and-evidence).
+**For more:** [repeat the real demo](examples/live-demo/README.md) · [original video example](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/sprocket/README.md) · [advanced / developer documentation](#developer-details-and-evidence).
 
 ---
 
 ## Developer details and evidence
+
+**QA and research:** the [immutable QA snapshot](https://github.com/byteKayze/Motion-Context/tree/c96e6652a335709df6913a94c25dd7236f19bd2e) contains regression scripts, licensed experimental data, detailed example evidence and the complete original checks. CI retrieves only the required QA files at that exact commit into its temporary worktree. The default branch keeps functional source, the skill, and a compact demo.
 
 **Implementation languages:** Rust is the MCP server and renderer. Python is used for research, test tooling, packaging and optional review/Blender workflows. GitHub’s language bar excludes explicitly auxiliary tests, fixtures, demo examples and evidence via `.gitattributes`; all remain in the repository. Functional Python tools are still counted.
 
@@ -51,24 +53,24 @@ This is an illustrative local MCP configuration; use your client's native settin
 | Local reference inspection | Native source PTS, individual image blocks, luma/RGB phase measurements |
 | Editable original motion | Bezier timing/paths, shaped text, PNG alpha, masks, glow, temporal exposure, continuous ribbon UV |
 | Own experimental model | Three frozen trained Rust models, explicit abstention, original regeneration source |
-| Real verified output | [Sprocket V3](examples/sprocket/README.md), 450/450 native frames, 60 FPS and original Foley |
+| Real verified output | [Sprocket V3](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/sprocket/README.md), 450/450 native frames, 60 FPS and original Foley |
 | General video understanding | **Not established**: visual host required and real-reference model pilot remains RED |
 
 <p align="center">
-  <img src="examples/sprocket/native60/proof/frame-084.png" width="27%" alt="Actual decoded frame: continuous film transport">
-  <img src="examples/sprocket/native60/proof/frame-287.png" width="27%" alt="Actual decoded frame: registered aperture">
-  <img src="examples/sprocket/native60/proof/frame-349.png" width="27%" alt="Actual decoded frame: optical reveal">
+  <img src="https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/sprocket/native60/proof/frame-084.png" width="27%" alt="Actual decoded frame: continuous film transport">
+  <img src="https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/sprocket/native60/proof/frame-287.png" width="27%" alt="Actual decoded frame: registered aperture">
+  <img src="https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/sprocket/native60/proof/frame-349.png" width="27%" alt="Actual decoded frame: optical reveal">
 </p>
 
-Actual decoded individual frames from the original render, not generated cover art. [Play the 60 FPS example](examples/sprocket/native60/sprocket-original-motion-60.mp4).
+Actual decoded individual frames from the original render, not generated cover art. [Play the 60 FPS example](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/sprocket/native60/sprocket-original-motion-60.mp4).
 
 **[Watch the real MCP demo (13.8 seconds)](examples/live-demo/screen-demo.mp4)** · [Run the same calls yourself](examples/live-demo/README.md).
 
-**Alpha.6 quality workflow:** [visual-quality evidence](docs/visual-quality.md), [review checkpoint](tools/review-gate/README.md), [original taste training pilot (RED, disabled gate)](tools/taste-rank/README.md), [optional independent Blender adapter](tools/optional-blender/README.md). The alpha.5 screen demo remains historical evidence; current alpha.6 reports 23 tools.
+**Alpha.6 quality workflow:** [visual-quality evidence](docs/visual-quality.md), [review checkpoint](tools/review-gate/README.md), [original taste training pilot (RED, disabled gate)](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/tools/taste-rank/README.md), [optional independent Blender adapter](tools/optional-blender/README.md). The alpha.5 screen demo remains historical evidence; current alpha.6 reports 23 tools.
 
-**New original movement regression:** [CATCH / real comparison](examples/caretaker/README.md). [Independent video benchmark](tools/vision-bench/README.md) and [small local VLM results (RED)](tools/semantic-vision-pilot/README.md).
+**New original movement regression:** [CATCH / real comparison](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/caretaker/README.md). [Independent video benchmark](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/tools/vision-bench/README.md) and [small local VLM results (RED)](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/tools/semantic-vision-pilot/README.md).
 
-**Own object events:** [16,944 learned parameters, explicit color-coded two-target scope, reproducible training and 192-clip heldout](tools/object-vision/README.md). Not general image or video understanding.
+**Own object events:** [16,944 learned parameters, explicit color-coded two-target scope, reproducible training and 192-clip heldout](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/tools/object-vision/README.md). Not general image or video understanding.
 
 ## Build from source
 
@@ -130,13 +132,13 @@ Local files up to 512 MiB, duration ≤600 s, decoded image dimensions ≤4096 e
 
 ## Optional actual offline vision
 
-The [local Rust adapter](tools/local-vision-adapter/README.md) consumes `export_vision_frames` manifests with exact source PTS. [Measured CPU pilot](docs/local-vision-pilot.md): Qwen3-VL-2B passed both ordered-PNG directions on a simple independent synthetic pair, but direct MP4 reversed control failed even at 2 fps; SmolVLM2 was weaker. Results are hypotheses requiring source verification. Local runtime and weights are not bundled. The adapter does not hard-isolate network by itself (use a sandbox if needed).
+The [local Rust adapter](tools/local-vision-adapter/README.md) consumes `export_vision_frames` manifests with exact source PTS. [Measured CPU pilot](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/docs/local-vision-pilot.md): Qwen3-VL-2B passed both ordered-PNG directions on a simple independent synthetic pair, but direct MP4 reversed control failed even at 2 fps; SmolVLM2 was weaker. Results are hypotheses requiring source verification. Local runtime and weights are not bundled. The adapter does not hard-isolate network by itself (use a sandbox if needed).
 
-[SPROCKET V3](examples/sprocket/README.md): original motion-system demo actually rendered at 720×1280 / 60 fps, 450 frames, three editorial scenes, seamless two-bend UV film transport, real layer masks and a verified original Foley mix. [Rendered MP4](examples/sprocket/native60/sprocket-original-motion-60.mp4). Technical motion demonstration, not natural-video generation or a finished narrative cartoon.
+[SPROCKET V3](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/sprocket/README.md): original motion-system demo actually rendered at 720×1280 / 60 fps, 450 frames, three editorial scenes, seamless two-bend UV film transport, real layer masks and a verified original Foley mix. [Rendered MP4](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/sprocket/native60/sprocket-original-motion-60.mp4). Technical motion demonstration, not natural-video generation or a finished narrative cartoon.
 
 ## Own narrow learned model
 
-[MotionOwn v3](tools/motion-own-model/README.md) includes complete MIT-licensed Rust training, data generation, frozen weights, independent parity and synthetic test outputs. 3,142 parameters; 920 new decoded synthetic sequences: macro-F1 0.9853, abstained on 238/240 unknown cases. On a private exploratory ten-window real-media check it abstained nine times and identified one hard cut; this is **not validated transfer**, and the six frames span different elapsed time at differing native frame rates (synthetic training 6 fps; an independently tested slow pan at 60 fps was falsely labeled local motion), and classification is never a substitute for actually observing ordered frames. Not a video generator. The standalone training proof video is 920 s, beyond the MCP 600 s input limit; short slices alone are intended for MCP integration.
+[MotionOwn v3](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/tools/motion-own-model/README.md) includes complete MIT-licensed Rust training, data generation, frozen weights, independent parity and synthetic test outputs. 3,142 parameters; 920 new decoded synthetic sequences: macro-F1 0.9853, abstained on 238/240 unknown cases. On a private exploratory ten-window real-media check it abstained nine times and identified one hard cut; this is **not validated transfer**, and the six frames span different elapsed time at differing native frame rates (synthetic training 6 fps; an independently tested slow pan at 60 fps was falsely labeled local motion), and classification is never a substitute for actually observing ordered frames. Not a video generator. The standalone training proof video is 920 s, beyond the MCP 600 s input limit; short slices alone are intended for MCP integration.
 
 MotionOwn v4 transfer variant: original 113→36→6 MLP, 4,326 parameters; independently generated multi-layer 128×96 scenes, H.264 CRF18/30/40 then 64×48 gray. On the same fresh synthetic 608 clips CRF40 macro-F1 .9551 versus v3 .7546; unknown recall 93.12% versus 80.62%. Timed inference requires six strictly increasing actual PTS, intervals 125–210ms and span 700–950ms. Spaced sampler chooses actual source frames using timestamp-only dynamic programming (first source frame anchored; minimum squared deviation from 166667µs intervals), not synthetic duplicates. Up to 240 candidates over 1.5s, estimated 1G source-pixel decode cap; no feasible schedule or cap reached abstains without fabricated scores. Not an OS decoder sandbox. Private exploratory real-media sample: 10/10 abstained, no usable transfer established. On a separate frozen, complex original authored 2D benchmark (30 independent clips, 810 source frames, 180 actual spaced PTS), v3 macro-F1 .9327 versus v4 .7069; v4 global pan 0/5 correct. Synthetic domain improvement does not imply transfer; keep both models explicitly experimental. Both miss equal-luma chroma-only change. Mixed/parallax remains RED. Detect brief events with native-frame tools instead.
 

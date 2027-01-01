@@ -1,8 +1,0 @@
-[package]
-name = "motion-own-model"
-version = "0.1.0"
-edition = "2021"
-license = "MIT"
-description = "Standalone learned motion-event classifier for fixed grayscale clips"
-[profile.release]
-opt-level = 3

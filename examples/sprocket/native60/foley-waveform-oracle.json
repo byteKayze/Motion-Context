@@ -1,9 +1,0 @@
-{
-  "reference_samples": 360000,
-  "decoded_samples_playback_window": 360000,
-  "waveform_corr_zero_lag": 0.9346826773246408,
-  "best_lag_samples": 0,
-  "best_lag_ms": 0.0,
-  "best_corr": 0.9346826751193501,
-  "peak_abs": 0.6768614053726196
-}

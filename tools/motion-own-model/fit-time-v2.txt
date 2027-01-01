@@ -1,1 +1,0 @@
-{"wall_seconds": 1.8309909849999713, "peak_rss_kib": 28812, "user_seconds": 1.700227, "system_seconds": 0.09244899999999999, "exit": 0}

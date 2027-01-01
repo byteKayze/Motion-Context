@@ -14,13 +14,15 @@ Motion Context соединяет ИИ с локальными инструме�
 
 ## Быстрый старт
 
+[Отдельный QA snapshot](https://github.com/byteKayze/Motion-Context/tree/c96e6652a335709df6913a94c25dd7236f19bd2e) содержит тесты, экспериментальные материалы и подробные доказательства. CI получает необходимые файлы по зафиксированному коммиту, пользовательские сборки их не содержат.
+
 Основной MCP и рендерер написаны на Rust. Python используется в тестах, исследованиях, упаковке и дополнительных инструментах проверки/Blender. Диаграмма GitHub исключает только вспомогательные тесты, примеры и материалы доказательств, которые остаются в репозитории; функциональный Python-код учитывается.
 
-> Текущий код — отдельная alpha.7-code.1: исправления отмены, одного кадра FFmpeg и независимых визуальных проверок. Полный экспериментальный архив alpha.7 и новые веса не включены. Ниже пока проверенные сборки alpha.6; новые появятся после CI.
+> Текущий код — отдельная alpha.7-code.1: исправления отмены, одного кадра FFmpeg и независимых визуальных проверок. Полный экспериментальный архив alpha.7 и новые веса не включены. Ниже проверенные нативные сборки code.1. Корпус QA и подробные эксперименты сохранены отдельно.
 
 **[Посмотреть реальную демонстрацию за 14 секунд](examples/live-demo/screen-demo.mp4)** — без установки.
 
-1. Скачай и распакуй **[Windows x64 (.zip)](https://github.com/byteKayze/Motion-Context/releases/download/v0.2.0-alpha.6/Motion-Context-alpha6-windows-x64.zip)** или **[Linux x64 (.tar.gz)](https://github.com/byteKayze/Motion-Context/releases/download/v0.2.0-alpha.6/Motion-Context-alpha6-linux-x64.tar.gz)**. [Описание релиза и контрольные суммы](https://github.com/byteKayze/Motion-Context/releases/tag/v0.2.0-alpha.6). В готовом пакете есть исполняемый файл и пример видео; Rust не нужен. Если сборки для твоей ОС пока нет, используй [сборку из исходников](README.md#build-from-source).
+1. Скачай и распакуй **[Windows x64 (.zip)](https://github.com/byteKayze/Motion-Context/releases/download/v0.2.0-alpha.7-code.1/Motion-Context-alpha7-code1-windows-x64.zip)** или **[Linux x64 (.tar.gz)](https://github.com/byteKayze/Motion-Context/releases/download/v0.2.0-alpha.7-code.1/Motion-Context-alpha7-code1-linux-x64.tar.gz)**. [Описание релиза и контрольные суммы](https://github.com/byteKayze/Motion-Context/releases/tag/v0.2.0-alpha.7-code.1). В готовом пакете есть исполняемый файл и пример видео; Rust не нужен. Если сборки для твоей ОС пока нет, используй [сборку из исходников](README.md#build-from-source).
 2. Установи [FFmpeg](https://ffmpeg.org/download.html), чтобы `ffmpeg` и `ffprobe` находились в PATH. В настройках локального MCP-клиента добавь сервер **stdio**. Укажи реальные абсолютные пути к файлу программы и существующей папке `project`.
 3. Перезапусти клиент и напиши: **«через Motion Context проанализируй example.mp4: длительность, fps, три настоящих кадра и основные изменения движения»**. Пример лежит в `project/`; можно положить туда своё разрешённое видео.
 
@@ -42,17 +44,17 @@ Linux (замени пути на свои):
 Формат примерный: используй штатный раздел MCP своего клиента. После подключения `tools/list` показывает 23 инструмента alpha.6. Текстовая модель получает измерения, а не зрение автоматически. Сам сервер бесплатный и локальный; клиент/модель могут стоить денег. Это не отдельный видеоредактор.
 </details>
 
-**[Повтори демо](examples/live-demo/README.ru.md)** · [примеры рендера](examples/sprocket/README.md) · [документация для разработчиков](#для-разработчиков-и-исследователей).
+**[Повтори демо](examples/live-demo/README.ru.md)** · [примеры рендера](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/sprocket/README.md) · [документация для разработчиков](#для-разработчиков-и-исследователей).
 
 ---
 
 ## Для разработчиков и исследователей
 
-**Alpha.6:** [измеряемый визуальный QA](docs/visual-quality.md), [проверка перед выдачей](tools/review-gate/README.md), [исследование собственной taste-модели (RED)](tools/taste-rank/README.md), [отдельный опциональный Blender](tools/optional-blender/README.md). Демо alpha.5 остаётся историческим проверяемым примером.
+**Alpha.6:** [измеряемый визуальный QA](docs/visual-quality.md), [проверка перед выдачей](tools/review-gate/README.md), [исследование собственной taste-модели (RED)](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/tools/taste-rank/README.md), [отдельный опциональный Blender](tools/optional-blender/README.md). Демо alpha.5 остаётся историческим проверяемым примером.
 
-[Новый 2D этюд CATCH и проверка контакта](examples/caretaker/README.md) · [независимый видеобенчмарк](tools/vision-bench/README.md) · [локальный VLM: RED](tools/semantic-vision-pilot/README.md).
+[Новый 2D этюд CATCH и проверка контакта](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/caretaker/README.md) · [независимый видеобенчмарк](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/tools/vision-bench/README.md) · [локальный VLM: RED](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/tools/semantic-vision-pilot/README.md).
 
-[Собственная обученная Object/Event модель — 16 944 параметра](tools/object-vision/README.md), только явный узкий домен двух цветокодированных объектов; не универсальный video vision.
+[Собственная обученная Object/Event модель — 16 944 параметра](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/tools/object-vision/README.md), только явный узкий домен двух цветокодированных объектов; не универсальный video vision.
 
 ## Как работать
 
@@ -76,7 +78,7 @@ Linux (замени пути на свои):
 
 23 MCP-инструмента: metadata, отдельные PNG до 1920px, VFR/PTS и последовательные кадры, локальное движение и вспышки, измерения аудио, SHA привязка и поиск наблюдений, редактируемая геометрия, локальная типографика Rustybuzz/Fontdue, истинный cubic Bézier, silent MP4 и склейка. Пример [рендера](examples/original-title.mp4) и [инструкция запуска](README.md#build-from-source). Тесты и ограничения описаны в English README. Локальный Qwen3-VL-2B реально проверен на CPU в отдельном эксперименте, но native video reverse-проверка провалена; выводы модели — гипотезы. 40 локальных подсказок, много ключевых кадров, прозрачные слои, clip/glow, native SHA/PTS, ROI-скан, LUFS/true peak, точный микс оригинальных WAV.
 
-Собственная обученная [MotionOwn v3](tools/motion-own-model/README.md): 3142 параметра, 920 новых синтетических последовательностей после H.264, macro-F1 0.9853, 238/240 отказов на неизвестных случаях. На 10 частных реальных окнах 9 отказов, один hard cut; переносимость не доказана. Не генератор видео.
+Собственная обученная [MotionOwn v3](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/tools/motion-own-model/README.md): 3142 параметра, 920 новых синтетических последовательностей после H.264, macro-F1 0.9853, 238/240 отказов на неизвестных случаях. На 10 частных реальных окнах 9 отказов, один hard cut; переносимость не доказана. Не генератор видео.
 
 V4: 4326 параметров; CRF40 на новых синтетических данных F1 0.9551 против 0.7546 у v3, реальное видео 10/10 unknown пока RED. Новая выборка реальных кадров через ~150 мс, точные PTS, без синтетических кадров. Фигуры и PNG-слои теперь имеют пространственный cubic Bézier отдельно от easing.
 
@@ -84,6 +86,6 @@ Alpha.3: DP выбирает 6 действительных PTS из ≤240 ис
 
 Alpha.4: непрерывная текстурная лента с 1–2 касательными дугами, UV phase, реальными прозрачными отверстиями и z-order; RGB-измерения в scan_timeline (один декодер, проверяемая точная привязка PTS, не путать с семантическим анализом).
 
-V5 RGB: 8 675 параметров, 224 свежих авторских тестовых клипа, F1 0.9866, global32/32, chroma31/32; один цветовой false hold и смешанный false accept RED. 224/224 повторены через MCP. Первичные families и seed раздельные, однако в hard-cut destination мотивы частично пересекают split; отдельный post-hoc subset 144 полностью новых без cuts: 95/96 common, chroma23/24. Не заявляем real-video generalization. [SPROCKET V3, реальный 60fps ролик и слои](examples/sprocket/README.md).
+V5 RGB: 8 675 параметров, 224 свежих авторских тестовых клипа, F1 0.9866, global32/32, chroma31/32; один цветовой false hold и смешанный false accept RED. 224/224 повторены через MCP. Первичные families и seed раздельные, однако в hard-cut destination мотивы частично пересекают split; отдельный post-hoc subset 144 полностью новых без cuts: 95/96 common, chroma23/24. Не заявляем real-video generalization. [SPROCKET V3, реальный 60fps ролик и слои](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/sprocket/README.md).
 
 Alpha.5: явный ROI для RGB v5, точные display-pixel координаты и PTS, только прогноз внутри crop; полный кадр и область не смешиваются. На 9 оригинальных application clips заранее оценивались 6: 4/6, local gate ложный hold, compound ложный global. В заранее заданном crop обнаружено движение carrier, но iris всё ещё hold.

@@ -49,3 +49,5 @@ Official sources consulted (Blender 4.3):
 - [Blender license](https://www.blender.org/about/license/): GPL for published bpy scripts; rendered artwork not automatically GPL.
 
 No source footage or protected audio included.
+
+The full historical benchmark, smoke scripts, demo receipts and logs are preserved at [the pinned QA snapshot](https://github.com/byteKayze/Motion-Context/tree/c96e6652a335709df6913a94c25dd7236f19bd2e/tools/optional-blender/motion-blender-0.1.0). The default checkout contains the optional functional adapter only.

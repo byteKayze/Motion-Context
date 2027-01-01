@@ -1,5 +1,7 @@
 # Как работает Motion Context вживую
 
+> Полные фикстуры и доказательства демонстрации сохранены в [зафиксированном QA snapshot](https://github.com/byteKayze/Motion-Context/tree/c96e6652a335709df6913a94c25dd7236f19bd2e). Для полного воспроизведения используйте эту ревизию, компактное видео осталось в пользовательской ветке.
+
 [English](README.md) · [Репозиторий](../../README.ru.md)
 
 **Это реальный MCP-клиент, а не видео с выдуманным интерфейсом.** Он отправляет запросы локальному Rust-серверу, получает настоящие кадры и измерения, проверяет гипотезы своей модели и рендерит редактируемый JSON. Для запуска демо не нужны API-ключи, внешний сервис или скачивание модели.
@@ -22,7 +24,7 @@ cargo build --release --locked && python3 examples/live-demo/run_demo.py --outpu
 4. **Звук.** Замер оригинальных Foley-эффектов: −23,5 LUFS / −3,2 dBTP за весь ролик.
 5. **Редактирование и рендер.** В исходном примере меняем FPS и финальную Y-координату круга; получаем настоящий 640×360 MP4, 30 fps, 60 кадров. Все PTS проверены независимо, звука нет, повторное создание того же имени отклоняется.
 
-<img src="evidence/detail-00.png" width="300" alt="Настоящий PNG, полученный через MCP на PTS 2,7 секунды">
+<img src="https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/live-demo/evidence/detail-00.png" width="300" alt="Настоящий PNG, полученный через MCP на PTS 2,7 секунды">
 
 Это исходный кадр, декодированный из оригинального SPROCKET, а не новая генерация. Последовательные PTS окна в 1с: 1,000000 / 1,016667 / 1,033333 / 1,050000. В этих четырёх кадрах 0 точных соседних дублей по native SHA-256.
 
@@ -41,12 +43,12 @@ cargo build --release --locked && python3 examples/live-demo/run_demo.py --outpu
 
 ### Редактируемый результат
 
-[JSON-план](evidence/editable-demo-plan.json) → [скачать действительный 2-секундный MP4](evidence/edited-tween.mp4).
+[JSON-план](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/live-demo/evidence/editable-demo-plan.json) → [скачать действительный 2-секундный MP4](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/live-demo/evidence/edited-tween.mp4).
 
-![Фактический кадр нового рендера в 1,5 секунды](evidence/edited-frame-00.png)
+![Фактический кадр нового рендера в 1,5 секунды](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/live-demo/evidence/edited-frame-00.png)
 
-Минималистичная геометрия здесь специально прозрачна для проверки рендера. Более сложный художественно-технический пример — [SPROCKET V3 с UV-лентой, слоями и оригинальным Foley](../sprocket/README.md).
+Минималистичная геометрия здесь специально прозрачна для проверки рендера. Более сложный художественно-технический пример — [SPROCKET V3 с UV-лентой, слоями и оригинальным Foley](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/sprocket/README.md).
 
-[Полный консольный вывод](evidence/console.txt) · [Результаты 18 запросов в JSON](evidence/demo-receipt.json) · [Контрольные суммы](evidence/MANIFEST.sha256).
+[Полный консольный вывод](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/live-demo/evidence/console.txt) · [Результаты 18 запросов в JSON](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/live-demo/evidence/demo-receipt.json) · [Контрольные суммы](https://github.com/byteKayze/Motion-Context/blob/c96e6652a335709df6913a94c25dd7236f19bd2e/examples/live-demo/evidence/MANIFEST.sha256).
 
 На записанных примерах работала версия 0.2.0-alpha.5. Это специализированный локальный набор инструментов, а не обещание заменить видеоредактор или модель, понимающую любой ролик.

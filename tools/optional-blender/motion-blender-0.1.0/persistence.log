@@ -1,7 +1,0 @@
-persistent=False: 2.840s
-persistent=True: 2.539s
-persistent=True: 2.782s
-persistent=False: 2.321s
-persistent=False: 2.377s
-persistent=True: 2.428s
-median persistent OFF=2.377s, ON=2.539s; ratio ON/OFF=1.068

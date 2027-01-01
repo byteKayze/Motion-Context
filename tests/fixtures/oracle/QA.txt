@@ -1,1 +1,0 @@
-96/96 actual lossless decoded centroids match truth exactly; 96/96 monotonic PTS, max rounding 333 us; 3/3 nonmusical impulse onsets exact samples [24000, 48000, 144000]; VFR 6/6 exact PTS [0, 40000, 160000, 240000, 480000, 520000]; intervals irregular. One intentional low-amplitude single-frame flash and planned holds. Not a showcase, no protected media.

@@ -113,9 +113,7 @@ mod tests {
             e.iter()
                 .all(|x| x.primary_source.starts_with("https://") && !x.tags.is_empty())
         );
-        let a: Value =
-            serde_json::from_str(include_str!("../tests/fixtures/knowledge/acceptance.json"))
-                .unwrap();
+        let a: Value = serde_json::from_str(include_str!("knowledge_testdata.json")).unwrap();
         let mut top = 0;
         let mut top3 = 0;
         for row in a.as_array().unwrap() {
