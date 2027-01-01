@@ -12,7 +12,7 @@ Free, local-first MCP server and portable skill for evidence-driven motion desig
 
 **[Watch the 14-second real demo](examples/live-demo/screen-demo.mp4)** — no installation required.
 
-1. Open **[Downloads / Releases](https://github.com/byteKayze/Motion-Context/releases)** and unpack the package for your OS, when available. It includes the executable and a sample video. You do not need Rust for a prebuilt package. If your platform has no verified download, see [Build from source](#build-from-source).
+1. Download and unpack **[Windows x64 (.zip)](https://github.com/byteKayze/Motion-Context/releases/download/v0.2.0-alpha.6/Motion-Context-alpha6-windows-x64.zip)** or **[Linux x64 (.tar.gz)](https://github.com/byteKayze/Motion-Context/releases/download/v0.2.0-alpha.6/Motion-Context-alpha6-linux-x64.tar.gz)**. [Release notes and checksums](https://github.com/byteKayze/Motion-Context/releases/tag/v0.2.0-alpha.6). It includes the executable and a sample video. You do not need Rust for a prebuilt package. If your platform has no verified download, see [Build from source](#build-from-source).
 2. Install [FFmpeg](https://ffmpeg.org/download.html) with `ffmpeg` and `ffprobe` on your PATH. In your local MCP-enabled client's settings, add the executable as a **stdio** server. Use the actual absolute paths to the unpacked executable and the existing `project` folder.
 3. Restart or reload the client. Ask: **“Use Motion Context to analyse example.mp4. Give me the duration, frame rate, three actual frames and the main motion changes.”** The packaged example lives in `project/`; you can replace it with an authorized working copy of your own video.
 

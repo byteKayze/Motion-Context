@@ -16,7 +16,7 @@ Motion Context соединяет ИИ с локальными инструме�
 
 **[Посмотреть реальную демонстрацию за 14 секунд](examples/live-demo/screen-demo.mp4)** — без установки.
 
-1. Открой **[Скачать / Releases](https://github.com/byteKayze/Motion-Context/releases)** и распакуй пакет для своей ОС, если он доступен. В готовом пакете есть исполняемый файл и пример видео; Rust не нужен. Если сборки для твоей ОС пока нет, используй [сборку из исходников](README.md#build-from-source).
+1. Скачай и распакуй **[Windows x64 (.zip)](https://github.com/byteKayze/Motion-Context/releases/download/v0.2.0-alpha.6/Motion-Context-alpha6-windows-x64.zip)** или **[Linux x64 (.tar.gz)](https://github.com/byteKayze/Motion-Context/releases/download/v0.2.0-alpha.6/Motion-Context-alpha6-linux-x64.tar.gz)**. [Описание релиза и контрольные суммы](https://github.com/byteKayze/Motion-Context/releases/tag/v0.2.0-alpha.6). В готовом пакете есть исполняемый файл и пример видео; Rust не нужен. Если сборки для твоей ОС пока нет, используй [сборку из исходников](README.md#build-from-source).
 2. Установи [FFmpeg](https://ffmpeg.org/download.html), чтобы `ffmpeg` и `ffprobe` находились в PATH. В настройках локального MCP-клиента добавь сервер **stdio**. Укажи реальные абсолютные пути к файлу программы и существующей папке `project`.
 3. Перезапусти клиент и напиши: **«через Motion Context проанализируй example.mp4: длительность, fps, три настоящих кадра и основные изменения движения»**. Пример лежит в `project/`; можно положить туда своё разрешённое видео.
 
