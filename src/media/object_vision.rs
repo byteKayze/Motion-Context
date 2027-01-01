@@ -55,6 +55,14 @@ fn decode(engine: &Engine, args: &Value, time_key: &str, single_frame: bool) -> 
         c.args(["-t", "1.5"]);
     }
     c.args(["-threads", "1", "-i"]).arg(path);
+    // Bound the filter graph itself before recording frame ordinals. Older
+    // FFmpeg can feed more frames into showinfo than the output -frames limit
+    // ultimately emits. trim does not change timestamps or synthesize frames.
+    let vf = if single_frame {
+        "trim=end_frame=1,showinfo=checksum=0,scale=64:48:flags=bicubic,setsar=1,format=rgb24"
+    } else {
+        "showinfo=checksum=0,scale=64:48:flags=bicubic,setsar=1,format=rgb24"
+    };
     c.args([
         "-map",
         "0:v:0",
@@ -64,7 +72,7 @@ fn decode(engine: &Engine, args: &Value, time_key: &str, single_frame: bool) -> 
         "-frames:v",
         &cap.to_string(),
         "-vf",
-        "showinfo=checksum=0,scale=64:48:flags=bicubic,setsar=1,format=rgb24",
+        vf,
         "-filter_threads",
         "1",
         "-fps_mode",
