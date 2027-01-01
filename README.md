@@ -167,4 +167,4 @@ The Python smoke tool creates short synthetic video and nonmusical diagnostic te
 
 ## Support the project
 
-A verified project support page will be linked here when available.
+bc1q6sft7m0wt8c9sdnll5zk93evl7guvvk65pqf94 BTC. TG STARS @ykKayze
