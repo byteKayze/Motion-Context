@@ -2974,8 +2974,12 @@ impl Plan {
         }
     }
     fn frame_at_ms(&self, ms: f64, rgb: &mut [u8]) {
-        for p in rgb.chunks_exact_mut(3) {
-            p.copy_from_slice(&self.bg)
+        if self.bg[0] == self.bg[1] && self.bg[1] == self.bg[2] {
+            rgb.fill(self.bg[0]);
+        } else {
+            for p in rgb.chunks_exact_mut(3) {
+                p.copy_from_slice(&self.bg)
+            }
         }
         for (index, l) in self.layers.iter().enumerate() {
             for ribbon in self.ribbons.iter().filter(|r| r.before_layer == index) {
@@ -3040,6 +3044,12 @@ impl Plan {
                     let coverage = (0.5 - distance_px).clamp(0.0, 1.0);
                     let a = coverage * alpha;
                     let off = (yy * self.width as usize + xx) * 3;
+                    // A fully opaque fill replaces the destination exactly,
+                    // including any halo. Keep the fractional edge path unchanged.
+                    if a == 1.0 {
+                        rgb[off..off + 3].copy_from_slice(&l.color);
+                        continue;
+                    }
                     if let Some(g) = glow {
                         // Only the exterior (including subpixel edge coverage) receives
                         // the halo, so an alpha-faded fill is not tinted inside. No blur
