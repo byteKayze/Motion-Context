@@ -72,9 +72,10 @@ Install Rust (the build was tested with 1.101.0) and FFmpeg + ffprobe on PATH, w
 
 ```sh
 cargo build --release --locked
-mkdir -p demo
-cp -r examples/fonts demo/fonts
-./target/release/motion-mcp --root "$PWD/demo"
+mkdir -p project
+cp examples/original-title.mp4 project/example.mp4
+cp -r examples/fonts project/fonts
+./target/release/motion-mcp --root "$PWD/project"
 ```
 
 This speaks newline-delimited MCP JSON-RPC on stdin/stdout, not an interactive terminal. For a supported local MCP client, configure an absolute executable and a dedicated absolute project root, e.g.:

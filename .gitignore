@@ -1,5 +1,6 @@
 /target/
 /demo/
+/project/
 __pycache__/
 .motion-tmp-*
 **/target/
