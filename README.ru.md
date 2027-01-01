@@ -14,6 +14,8 @@ Motion Context соединяет ИИ с локальными инструме�
 
 ## Быстрый старт
 
+> Текущий код — отдельная alpha.7-code.1: исправления отмены, одного кадра FFmpeg и независимых визуальных проверок. Полный экспериментальный архив alpha.7 и новые веса не включены. Ниже пока проверенные сборки alpha.6; новые появятся после CI.
+
 **[Посмотреть реальную демонстрацию за 14 секунд](examples/live-demo/screen-demo.mp4)** — без установки.
 
 1. Скачай и распакуй **[Windows x64 (.zip)](https://github.com/byteKayze/Motion-Context/releases/download/v0.2.0-alpha.6/Motion-Context-alpha6-windows-x64.zip)** или **[Linux x64 (.tar.gz)](https://github.com/byteKayze/Motion-Context/releases/download/v0.2.0-alpha.6/Motion-Context-alpha6-linux-x64.tar.gz)**. [Описание релиза и контрольные суммы](https://github.com/byteKayze/Motion-Context/releases/tag/v0.2.0-alpha.6). В готовом пакете есть исполняемый файл и пример видео; Rust не нужен. Если сборки для твоей ОС пока нет, используй [сборку из исходников](README.md#build-from-source).

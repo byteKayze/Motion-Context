@@ -260,8 +260,78 @@ struct Frame {
     rgb: Vec<u8>,
     alpha: Option<Vec<u8>>,
     stamp: Option<Stamp>,
+    native_edge: Option<NativeEdge>,
 }
-fn parse_png(path: &Path) -> R<(Frame, [u64; 2])> {
+#[derive(Clone, Copy)]
+struct NativeEdge {
+    pixels: usize,
+    outside_safe: usize,
+    minimum: usize,
+    method: &'static str,
+}
+// Inspect the perimeter of the already validated, bounded PNG buffer. This
+// supplements the nearest-neighbor grid, not a semantic foreground detector.
+fn inspect_native_edge(
+    raw: &[u8],
+    w: usize,
+    h: usize,
+    c: usize,
+    frame: &Frame,
+    safe: Rect,
+) -> Option<NativeEdge> {
+    let alpha = (c == 2 || c == 4) && raw.chunks_exact(c).any(|p| p[c - 1] != 255);
+    let background = if alpha {
+        None
+    } else {
+        let bg = flat_bg(frame)?;
+        let occupied = (0..N).filter(|i| dist(pixel(frame, *i), bg) >= 30).count();
+        if occupied > N * 85 / 100 {
+            return None;
+        }
+        Some(bg)
+    };
+    let mut pixels = 0;
+    let mut outside_safe = 0;
+    let border = (0..w)
+        .map(|x| (x, 0))
+        .chain((0..w).filter(|_| h > 1).map(|x| (x, h - 1)))
+        .chain((1..h.saturating_sub(1)).map(|y| (0, y)))
+        .chain(
+            (1..h.saturating_sub(1))
+                .filter(|_| w > 1)
+                .map(|y| (w - 1, y)),
+        );
+    for (x, y) in border {
+        let i = (y * w + x) * c;
+        let occupied = if alpha {
+            raw[i + c - 1] >= 64
+        } else {
+            let color = if c >= 3 {
+                [raw[i], raw[i + 1], raw[i + 2]]
+            } else {
+                [raw[i]; 3]
+            };
+            dist(color, background?) >= 30
+        };
+        if occupied {
+            pixels += 1;
+            if !safe.contains((x as f64 + 0.5) / w as f64, (y as f64 + 0.5) / h as f64) {
+                outside_safe += 1;
+            }
+        }
+    }
+    Some(NativeEdge {
+        pixels,
+        outside_safe,
+        minimum: w.max(h).div_ceil(64).max(4),
+        method: if alpha {
+            "native_alpha_border"
+        } else {
+            "native_border_with_flat_grid_background"
+        },
+    })
+}
+fn parse_png(path: &Path, safe: Rect) -> R<(Frame, [u64; 2])> {
     let bytes = bounded(
         File::open(path).map_err(|_| "PNG unavailable")?,
         PNG_BYTES as usize,
@@ -358,14 +428,14 @@ fn parse_png(path: &Path) -> R<(Frame, [u64; 2])> {
         }
     }
     let alpha = alpha.iter().any(|x| *x != 255).then_some(alpha);
-    Ok((
-        Frame {
-            rgb,
-            alpha,
-            stamp: None,
-        },
-        [w as u64, h as u64],
-    ))
+    let mut frame = Frame {
+        rgb,
+        alpha,
+        stamp: None,
+        native_edge: None,
+    };
+    frame.native_edge = inspect_native_edge(&raw, w, h, c, &frame, safe);
+    Ok((frame, [w as u64, h as u64]))
 }
 fn decode_video(path: &Path, start: u64, count: u64) -> R<(Vec<Frame>, [u64; 2])> {
     let meta = probe(path)?;
@@ -430,6 +500,7 @@ fn decode_video(path: &Path, start: u64, count: u64) -> R<(Vec<Frame>, [u64; 2])
                 rgb: rgb.to_vec(),
                 alpha: None,
                 stamp: Some(stamp),
+                native_edge: None,
             })
             .collect(),
         [w, h],
@@ -604,15 +675,29 @@ fn norm_bbox(b: [usize; 4]) -> [f64; 4] {
     b.map(|x| x as f64 / GRID as f64)
 }
 fn auto_geometry(frames: &[Frame], fg: &[Option<Foreground>]) -> Value {
-    let count = fg.iter().filter(|x| x.is_some()).count();
-    let safe = fg
+    let supported = |f: &Frame| f.native_edge.is_some_and(|e| e.pixels >= e.minimum);
+    let count = frames
         .iter()
-        .filter(|x| x.as_ref().is_some_and(|f| f.outside >= MIN_COMPONENT))
+        .zip(fg)
+        .filter(|(f, g)| g.is_some() || supported(f))
         .count();
-    let edge = fg
+    let safe = frames
         .iter()
-        .filter(|x| x.as_ref().is_some_and(|f| f.edge >= 4))
+        .zip(fg)
+        .filter(|(f, g)| {
+            g.as_ref().is_some_and(|g| g.outside >= MIN_COMPONENT)
+                || f.native_edge.is_some_and(|e| e.outside_safe >= e.minimum)
+        })
         .count();
+    let edge = frames
+        .iter()
+        .zip(fg)
+        .filter(|(f, g)| g.as_ref().is_some_and(|g| g.edge >= 4) || supported(f))
+        .count();
+    let native = frames.iter().find_map(|f| f.native_edge).map(|e| json!({
+        "method":e.method,"native_contact_edge_pixels":e.pixels,"native_outside_safe_border_pixels":e.outside_safe,
+        "minimum_edge_pixels":e.minimum,"candidate_edge_contact":e.pixels>=e.minimum,
+        "note":"Only PNG perimeter occupancy; coarse background model or source alpha, not proof of clipping."}));
     let worst = fg
         .iter()
         .enumerate()
@@ -622,7 +707,7 @@ fn auto_geometry(frames: &[Frame], fg: &[Option<Foreground>]) -> Value {
                 .total_cmp(&(b.1.outside as f64 / b.1.pixels as f64))
         });
     let evidence=worst.map(|(i,f)|json!({"frame":stamp(&frames[i],i),"method":f.method,"background_rgb":f.background,"normalized_foreground_bbox":norm_bbox(f.bbox),"foreground_pixels":f.pixels,"safe_outside_fraction":f.outside as f64/f.pixels as f64,"contact_edge_pixels":f.edge,"largest_components":f.components.iter().take(3).map(|x|json!({"area_fraction":x.area as f64/N as f64,"bbox":norm_bbox(x.bbox),"centroid":[x.cx,x.cy]})).collect::<Vec<_>>()}));
-    json!({"eligible_frames":count,"abstained_frames":frames.len()-count,"candidate_safe_margin_frames":safe,"candidate_edge_contact_frames":edge,"worst_example":evidence,"status":if count==0{"abstained_no_confident_foreground"}else if safe>0||edge>0{"review_candidate"}else{"no_candidate_in_eligible_frames"},"confidence":"high for sampled alpha geometry; heuristic for flat-corner RGB; neither proves clipping or artistic intent","note":"Intentional bleed, backgrounds, framing and small content can invalidate apparent problems. Connected components <32 grid pixels excluded."})
+    json!({"eligible_frames":count,"abstained_frames":frames.len()-count,"candidate_safe_margin_frames":safe,"candidate_edge_contact_frames":edge,"worst_example":evidence,"native_png_geometry":native,"status":if count==0{"abstained_no_confident_foreground"}else if safe>0||edge>0{"review_candidate"}else{"no_candidate_in_eligible_frames"},"confidence":"high for sampled alpha geometry; heuristic for flat-corner RGB; neither proves clipping or artistic intent","note":"Intentional bleed, backgrounds, framing and small content can invalidate apparent problems. Connected components <32 grid pixels excluded; native PNG border occupancy supplements the grid."})
 }
 fn linear(c: u8) -> f64 {
     let x = c as f64 / 255.;
@@ -640,7 +725,11 @@ fn ratio(a: [u8; 3], b: [u8; 3]) -> f64 {
     let b = luminance(b);
     (a.max(b) + 0.05) / (a.min(b) + 0.05)
 }
-fn sample_color(f: &Frame, p: [f64; 2]) -> Option<[u8; 3]> {
+struct ColorNeighborhood {
+    center: [u8; 3],
+    samples: Vec<[u8; 3]>,
+}
+fn sample_color(f: &Frame, p: [f64; 2]) -> Option<ColorNeighborhood> {
     let x = (p[0] * GRID as f64).floor().min((GRID - 1) as f64) as usize;
     let y = (p[1] * GRID as f64).floor().min((GRID - 1) as f64) as usize;
     let mut rows = Vec::new();
@@ -657,28 +746,41 @@ fn sample_color(f: &Frame, p: [f64; 2]) -> Option<[u8; 3]> {
     if rows.iter().filter(|x| dist(**x, m) <= 20).count() * 4 < rows.len() * 3 {
         return None;
     }
-    Some(m)
+    Some(ColorNeighborhood {
+        center: m,
+        samples: rows,
+    })
 }
 fn contrast_checks(frames: &[Frame], pairs: &[Contrast]) -> Value {
     let mut out = Vec::new();
     for p in pairs {
-        let (mut eligible, mut low) = (0, 0);
+        let (mut eligible, mut low, mut uncertain) = (0, 0, 0);
+        let mut min_sampled_pair: Option<f64> = None;
         let mut best: Option<(usize, f64, [u8; 3], [u8; 3])> = None;
         let mut max: Option<f64> = None;
         for (i, f) in frames.iter().enumerate() {
             let (Some(a), Some(b)) = (sample_color(f, p.fg), sample_color(f, p.bg)) else {
                 continue;
             };
-            let r = ratio(a, b);
+            let r = ratio(a.center, b.center);
+            // Every actual sampled color-pair is considered; a favorable
+            // median is not sufficient if another observed pair is below the gate.
+            let min_pair = a
+                .samples
+                .iter()
+                .flat_map(|x| b.samples.iter().map(move |y| ratio(*x, *y)))
+                .fold(21.0, f64::min);
+            min_sampled_pair = Some(min_sampled_pair.map_or(min_pair, |v| v.min(min_pair)));
+            uncertain += usize::from(r >= p.min && min_pair < p.min);
             eligible += 1;
             low += usize::from(r < p.min);
             if best.is_none_or(|x| r < x.1) {
-                best = Some((i, r, a, b));
+                best = Some((i, r, a.center, b.center));
             }
             max = Some(max.map_or(r, |x| x.max(r)));
         }
         let worst=best.map(|(i,r,a,b)|json!({"frame":stamp(&frames[i],i),"contrast_ratio":r,"foreground_rgb":a,"background_rgb":b}));
-        out.push(json!({"id":p.id,"minimum_ratio":p.min,"eligible_frames":eligible,"abstained_frames":frames.len()-eligible,"below_threshold_frames":low,"worst":worst,"maximum_observed_ratio":max,"status":if eligible==0{"abstained_nonuniform_or_transparent_points"}else if low>0{"sampled_contrast_below_explicit_threshold"}else{"threshold_met_in_eligible_samples"},"confidence":"sampled local color only","note":"Measured sRGB-assumed relative luminance ratio of declared 3x3 sampled points, not whole text WCAG conformance or legibility."}));
+        out.push(json!({"id":p.id,"minimum_ratio":p.min,"eligible_frames":eligible,"abstained_frames":frames.len()-eligible,"below_threshold_frames":low,"uncertain_pass_frames":uncertain,"minimum_observed_neighborhood_pair_ratio":min_sampled_pair,"worst":worst,"maximum_observed_ratio":max,"status":if eligible==0{"abstained_nonuniform_or_transparent_points"}else if low>0{"sampled_contrast_below_explicit_threshold"}else if uncertain>0{"abstained_neighborhood_contrast_spans_threshold"}else{"threshold_met_in_eligible_samples"},"confidence":"sampled local color only","note":"Median and actual neighborhood color-pair ratios; do not claim a pass if any observed pair falls below threshold. Not whole text WCAG conformance or legibility."}));
     }
     json!(out)
 }
@@ -740,30 +842,47 @@ fn temporal(frames: &[Frame], fg: &[Option<Foreground>]) -> Value {
     let (mut flash_count, mut local_count) = (0, 0);
     let mut flash_events = Vec::new();
     let mut rapid_times = Vec::new();
+    // One strong onset can have a short plateau. Pair it with the first
+    // observed opposing return whose full source-PTS span is <=120ms.
     for i in 1..frames.len() - 1 {
-        if t[i + 1] - t[i - 1] > 0.12 {
+        let possible = (0..N)
+            .filter(|&j| luma[i][j].abs_diff(luma[i - 1][j]) >= 46)
+            .count();
+        if possible * 20 < N {
             continue;
         }
-        let n = (0..N)
-            .filter(|&j| {
-                let a = luma[i - 1][j] as i16;
-                let b = luma[i][j] as i16;
-                let c = luma[i + 1][j] as i16;
-                let d = b - a;
-                let e = c - b;
-                d.abs() >= 46 && e.abs() >= 46 && d.signum() != e.signum() && (c - a).abs() <= 13
-            })
-            .count();
-        let fraction = n as f64 / N as f64;
-        if fraction >= 0.05 {
+        for k in i + 1..frames.len().min(i + 17) {
+            let span = t[k] - t[i - 1];
+            if span > 0.12 + 1e-9 {
+                break;
+            }
+            let n = (0..N)
+                .filter(|&j| {
+                    let a = luma[i - 1][j] as i16;
+                    let b = luma[i][j] as i16;
+                    let prev = luma[k - 1][j] as i16;
+                    let c = luma[k][j] as i16;
+                    let d = b - a;
+                    let e = c - prev;
+                    d.abs() >= 46
+                        && e.abs() >= 46
+                        && d.signum() != e.signum()
+                        && (c - a).abs() <= 13
+                })
+                .count();
+            let fraction = n as f64 / N as f64;
+            if fraction < 0.05 {
+                continue;
+            }
             local_count += 1;
             rapid_times.push(t[i]);
             if fraction >= 0.25 {
                 flash_count += 1;
             }
             if flash_events.len() < EVENT_LIMIT {
-                flash_events.push(json!({"frame":stamp(&frames[i],i),"return_frame":stamp(&frames[i+1],i+1),"returning_luma_fraction":fraction,"kind":if fraction>=0.25{"broad_A_B_A_flash_candidate"}else{"localized_A_B_A_flicker_candidate"}}));
+                flash_events.push(json!({"frame":stamp(&frames[i],i),"return_frame":stamp(&frames[k],k),"returning_luma_fraction":fraction,"return_span_seconds":span,"intervening_frames":k-i-1,"kind":if fraction>=0.25{"broad_A_B_A_flash_candidate"}else{"localized_A_B_A_flicker_candidate"}}));
             }
+            break;
         }
     }
     let repeated = rapid_times
@@ -845,7 +964,7 @@ fn temporal(frames: &[Frame], fg: &[Option<Foreground>]) -> Value {
         "short_cycle_centroid_jitter_runs":jitter_runs,"jitter_events":jitter_events,
         "jitter_foreground_eligible_frames":fg.iter().filter(|x|x.as_ref().is_some_and(|f|f.components[0].area*5>=f.pixels*4)).count(),
         "median_source_pts_step_s":median,"source_pts_gaps_gt_2x_median":cadence,
-        "note":"RGB grid duplicates/near-duplicates may be intentional holds. Return candidates use three actual frames <=120ms, relative luma reversals >=46/255, return within13/255, area>=5% (broad>=25%). This is not photosensitivity testing or a semantic edit detector. Centroid oscillation can be intentional."
+        "note":"RGB grid duplicates/near-duplicates may be intentional holds. Return candidates use actual source PTS <=120ms with up to 16-frame lookahead, relative luma reversals >=46/255, return within13/255, area>=5% (broad>=25%). This is not photosensitivity testing or a semantic edit detector. Centroid oscillation can be intentional."
     })
 }
 pub(super) fn schema() -> Value {
@@ -891,7 +1010,7 @@ impl Engine {
                 return Err("PNG does not accept a video window".into());
             }
             let p = self.safe_path(name, false, &["png"], PNG_BYTES)?;
-            let (f, size) = parse_png(&p)?;
+            let (f, size) = parse_png(&p, safe)?;
             (vec![f], size, 1)
         } else {
             let p = self.path(name, false)?;
@@ -924,6 +1043,7 @@ mod tests {
             rgb: c.repeat(N),
             alpha: None,
             stamp: None,
+            native_edge: None,
         }
     }
     fn rect_frame(x: usize, y: usize, w: usize, h: usize) -> Frame {

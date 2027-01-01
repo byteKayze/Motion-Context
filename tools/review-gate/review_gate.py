@@ -34,6 +34,71 @@ def validate_plan(plan):
  if covered!=set(crit):raise ValueError("all required review criteria need evidence anchors")
  return plan
 
+def display_correct(stream, plan):
+ """The review plan describes an upright square-pixel canvas, not just coded size."""
+ try:
+  if [stream.get("width"),stream.get("height")] != [plan["width"],plan["height"]]:return False
+  for key,expected in (("sample_aspect_ratio",Fraction(1)),("display_aspect_ratio",Fraction(plan["width"],plan["height"]))):
+   value=stream.get(key)
+   if value not in (None,"N/A","0:1") and Fraction(value.replace(":","/"))!=expected:return False
+  for row in stream.get("side_data_list",[]):
+   if row.get("side_data_type")=="Display Matrix":
+    matrix=[int(x) for line in row.get("displaymatrix","").splitlines() if ":" in line for x in line.split(":",1)[1].split()]
+    if matrix!=[65536,0,0,0,65536,0,0,0,1073741824] or row.get("rotation",0)!=0:return False
+  return True
+ except (ValueError,TypeError,AttributeError,ZeroDivisionError):return False
+
+def anchor_matches(image,plan):
+ try:
+  w,h=image["width"],image["height"]
+  # The decoder can round a proportional resize by one pixel.
+  return valid_int(w,1,4096) and valid_int(h,1,4096) and abs(w*plan["height"]-h*plan["width"])<=max(plan["width"],plan["height"])
+ except (KeyError,TypeError):return False
+
+def quality_stamp(row, index, instant):
+ try:
+  ticks,base=row["source_pts_ticks"],row["source_time_base"]
+  if not valid_int(row["index_in_window"],index,index) or not valid_int(ticks,-(1<<63),(1<<63)-1) or not isinstance(base,list) or len(base)!=2 or not all(valid_int(x,1,(1<<63)-1) for x in base):return False
+  observed=row["source_pts_seconds"]
+  return type(observed) in (float,int) and math.isfinite(observed) and Fraction(ticks)*Fraction(*base)==instant and math.isclose(observed,float(instant),rel_tol=0,abs_tol=1e-8)
+ except (KeyError,TypeError,ValueError,ZeroDivisionError,OverflowError):return False
+
+def quality_window_valid(window, first, count, plan):
+ """Structural local evidence consistency; not a signature or semantic attestation."""
+ try:
+  if not valid_int(window["requested_frame"],first,first) or not valid_int(window["requested_count"],count,count):return False
+  result=window["result"]
+  if result["requested_frame_count"]!=count or result["decoded_frame_count"]!=count or result["coverage_complete_for_requested_count"] is not True:return False
+  if result["source_dimensions_reported"]!=[plan["width"],plan["height"]] or result["analysis_grid"]!=[256,256] or result["scope"]!="deterministic visual quality evidence; no holistic taste or premium score":return False
+  for key,i in (("source_pts_first",0),("source_pts_last",count-1)):
+   if window[key]!=result[key] or not quality_stamp(result[key],i,Fraction(first+i,plan["fps"])):return False
+  if result["source_pts_first"]["source_time_base"]!=result["source_pts_last"]["source_time_base"]:return False
+  geometry=result["automatic_foreground_geometry"]
+  counts=("eligible_frames","abstained_frames","candidate_safe_margin_frames","candidate_edge_contact_frames")
+  if not all(valid_int(geometry[k],0,count) for k in counts):return False
+  eligible=geometry["eligible_frames"]
+  if eligible+geometry["abstained_frames"]!=count or max(geometry["candidate_safe_margin_frames"],geometry["candidate_edge_contact_frames"])>eligible:return False
+  status=("abstained_no_confident_foreground" if not eligible else "review_candidate" if geometry["candidate_safe_margin_frames"] or geometry["candidate_edge_contact_frames"] else "no_candidate_in_eligible_frames")
+  if geometry["status"]!=status:return False
+  worst=geometry["worst_example"]
+  if eligible:
+   frame=worst["frame"];j=frame["index_in_window"]
+   if not valid_int(j,0,count-1) or not quality_stamp(frame,j,Fraction(first+j,plan["fps"])):return False
+  elif worst is not None:return False
+  temporal=result["temporal"]
+  if not isinstance(temporal.get("note"),str) or not temporal["note"].strip():return False
+  if count<3:return temporal["status"]=="abstained_no_temporal_sequence"
+  if temporal["status"]!="measured_candidates_only":return False
+  counters={"exact_duplicate_adjacent_transitions":count-1,"near_duplicate_transition_count_rgb_mad_le_0_5":count-1,"broad_flash_candidates":count-2,"local_or_broad_flicker_candidates":count-2,"max_return_candidates_in_any_1s":count-2,"short_cycle_centroid_jitter_runs":count-2,"source_pts_gaps_gt_2x_median":count-1}
+  if not all(valid_int(temporal[k],0,upper) for k,upper in counters.items()):return False
+  if temporal["broad_flash_candidates"]>temporal["local_or_broad_flicker_candidates"] or temporal["exact_duplicate_adjacent_transitions"]>temporal["near_duplicate_transition_count_rgb_mad_le_0_5"]:return False
+  for field in ("duplicate_runs","return_events","jitter_events"):
+   if not isinstance(temporal[field],list) or len(temporal[field])>32:return False
+  if len(temporal["return_events"])!=min(32,temporal["local_or_broad_flicker_candidates"]):return False
+  if len(temporal["jitter_events"])!=min(32,temporal["short_cycle_centroid_jitter_runs"]):return False
+  return True
+ except (KeyError,TypeError,AttributeError,ValueError,ZeroDivisionError):return False
+
 def collect(binary,input,plan_path,out):
  plan=validate_plan(load(plan_path));input=Path(input).resolve()
  if input.suffix.lower() not in (".mp4",".m4v",".mov") or not input.is_file() or input.stat().st_size>128*1024*1024:raise ValueError("explicit local MP4/MOV <=128 MiB")
@@ -53,11 +118,13 @@ def collect(binary,input,plan_path,out):
   # The probe audio field is a JSON object or null. No audio content is extracted here.
   check("audio_expected",audio==plan["audio"],audio,plan["audio"])
   check("duration",abs(meta["duration_s"]-plan["frames"]/plan["fps"])<=1/plan["fps"],meta["duration_s"],plan["frames"]/plan["fps"])
-  argv=["ffprobe","-v","error","-protocol_whitelist","file,pipe","-format_whitelist","mov","-select_streams","v:0","-show_frames","-show_entries","stream=time_base:frame=best_effort_timestamp","-of","json","-i",str(source)]
+  argv=["ffprobe","-v","error","-protocol_whitelist","file,pipe","-format_whitelist","mov","-select_streams","v:0","-show_frames","-show_entries","stream=time_base,width,height,sample_aspect_ratio,display_aspect_ratio:stream_side_data=side_data_type,displaymatrix,rotation:frame=best_effort_timestamp","-of","json","-i",str(source)]
   if meta["duration_s"]>31:raise ValueError("actual clip exceeds review window")
   raw=subprocess.check_output(argv,timeout=40)
   if len(raw)>2_000_000:raise ValueError("ffprobe output cap")
   data=json.loads(raw);base=Fraction(data["streams"][0]["time_base"]);pts=[Fraction(int(x["best_effort_timestamp"]))*base for x in data["frames"]]
+  stream=data["streams"][0]
+  check("display_geometry",display_correct(stream,plan),{k:stream.get(k) for k in ("width","height","sample_aspect_ratio","display_aspect_ratio","side_data_list")},{"width":plan["width"],"height":plan["height"],"upright_square_pixels":True})
   expected=[Fraction(i,plan["fps"]) for i in range(plan["frames"])]
   check("native_pts",pts==expected,{"count":len(pts),"first":str(pts[0]) if pts else None,"last":str(pts[-1]) if pts else None},{"count":len(expected),"first":str(expected[0]),"last":str(expected[-1])})
   if len(pts)>600:raise ValueError("actual decoded frame cap exceeded")
@@ -70,14 +137,17 @@ def collect(binary,input,plan_path,out):
    t,imgs=client.call("anchor-"+x["id"],"frame_detail",{"path":source.name,"time_ms":ms,"max_size":min(max(plan["width"],plan["height"]),1920) if max(plan["width"],plan["height"])>=640 else 640})
    actual=demo.exact_time(t)
    check("anchor:"+x["id"],actual==Fraction(x["frame"],plan["fps"]) and len(imgs)==1,str(actual),str(Fraction(x["frame"],plan["fps"])))
+   check("anchor_aspect:"+x["id"],len(imgs)==1 and anchor_matches(imgs[0],plan),[imgs[0]["width"],imgs[0]["height"]] if imgs else None,[plan["width"],plan["height"]])
    anchors.append({**x,"source_pts":str(actual),"image":imgs[0]})
+  check("visual_quality_available","visual_quality" in available,"visual_quality" in available,True)
   if "visual_quality" in available:
    # Overlap windows to keep boundary transitions in at least one call.
    for i in range(0,len(pts),100):
     count=min(120,len(pts)-i)
-    if count<3:continue
     value,_=client.call("quality-"+str(i),"visual_quality",{"path":source.name,"start_ms":(1000*i)//plan["fps"],"frame_count":count})
-    quality.append({"requested_frame":i,"requested_count":count,"source_pts_first":value.get("source_pts_first"),"source_pts_last":value.get("source_pts_last"),"result":value})
+    window={"requested_frame":i,"requested_count":count,"source_pts_first":value.get("source_pts_first"),"source_pts_last":value.get("source_pts_last"),"result":value}
+    quality.append(window)
+    check("quality_window:"+str(i),quality_window_valid(window,i,count,plan),{"count":value.get("decoded_frame_count"),"first":value.get("source_pts_first"),"last":value.get("source_pts_last")}, {"count":count,"first":str(Fraction(i,plan["fps"])),"last":str(Fraction(i+count-1,plan["fps"]))})
   if plan["audio"] and plan["frames"]/plan["fps"]>=.2:
    loudness,_=client.call("loudness","audio_loudness",{"path":source.name,"start_ms":0,"duration_ms":max(200,round(plan["frames"]*1000/plan["fps"]))})
   else:loudness=None
@@ -93,10 +163,37 @@ def verdict(directory,review_path):
  source=directory/r["source"]; reasons=[]
  if source.parent!=directory or source.is_symlink() or not source.is_file() or demo.sha(source)!=r["source_sha256"]:reasons.append("source bytes changed")
  byid={a["id"]:a for a in r["anchors"]}
+ planned={a["id"]:a for a in p["anchors"]}
+ if len(byid)!=len(r["anchors"]) or set(byid)!=set(planned):reasons.append("anchor inventory differs from plan")
+ for id,a in byid.items():
+  expected=planned.get(id)
+  try:
+   if expected is None or any(a.get(k)!=expected[k] for k in ("frame","criteria","intent")) or Fraction(a["source_pts"])!=Fraction(expected["frame"],p["fps"]) or not anchor_matches(a["image"],p):reasons.append("anchor evidence differs from plan: "+id)
+  except (KeyError,TypeError,ValueError,ZeroDivisionError):reasons.append("invalid anchor evidence: "+id)
  for a in byid.values():
   f=directory/a["image"]["file"]
   if f.parent!=directory or f.is_symlink() or not f.is_file() or demo.sha(f)!=a["image"]["sha256"]:reasons.append("anchor bytes changed: "+a["id"])
  if r["technical_status"]!="pass":reasons.append("technical failure")
+ starts=list(range(0,p["frames"],100))
+ required={"file_identity","dimensions","fps","audio_expected","duration","display_geometry","native_pts","native_full_decode","visual_quality_available","unchanged"}
+ required.update("quality_window:"+str(i) for i in starts)
+ for id in planned:required.update(("anchor:"+id,"anchor_aspect:"+id))
+ checks=r.get("checks")
+ if not isinstance(checks,list) or not all(isinstance(c,dict) and isinstance(c.get("id"),str) and c.get("pass") is True for c in checks):reasons.append("technical check failed or missing")
+ else:
+  ids=[c["id"] for c in checks]
+  if len(ids)!=len(set(ids)) or not required<=set(ids):reasons.append("technical check inventory incomplete; recollect")
+ quality=r.get("automatic_quality")
+ if not isinstance(quality,list) or len(quality)!=len(starts) or not all(quality_window_valid(v,i,min(120,p["frames"]-i),p) for i,v in zip(starts,quality)):
+  reasons.append("quality evidence is missing or inconsistent; recollect")
+ elif isinstance(checks,list) and all(isinstance(c,dict) and isinstance(c.get("id"),str) for c in checks):
+  bycheck={c["id"]:c for c in checks}
+  for i,window in zip(starts,quality):
+   count=min(120,p["frames"]-i)
+   row=bycheck.get("quality_window:"+str(i),{})
+   actual={"count":count,"first":window["source_pts_first"],"last":window["source_pts_last"]}
+   expected={"count":count,"first":str(Fraction(i,p["fps"])),"last":str(Fraction(i+count-1,p["fps"]))}
+   if row.get("actual")!=actual or row.get("expected")!=expected:reasons.append("quality check contradicts receipt; recollect")
  if not v["full_sequence_observed"] or v["reviewer_kind"]=="text_only":reasons.append("continuous visual review unconfirmed")
  aq=v["automatic_quality_review"]
  if not isinstance(aq,dict) or set(aq)!={"status","note"} or aq["status"] not in STATUSES or not isinstance(aq["note"],str):raise ValueError("invalid automatic-quality review")

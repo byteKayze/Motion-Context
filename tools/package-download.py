@@ -24,7 +24,7 @@ def main():
         raise SystemExit("missing or empty release binary")
     out = args.output.resolve()
     out.mkdir(parents=True, exist_ok=True)
-    name = "Motion-Context-alpha6-" + args.platform
+    name = "Motion-Context-alpha7-code1-" + args.platform
     suffix = ".zip" if args.platform == "windows-x64" else ".tar.gz"
     archive = out / (name + suffix)
     sidecar = archive.with_suffix(archive.suffix + ".sha256")

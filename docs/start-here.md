@@ -1,4 +1,4 @@
-# Motion Context alpha.6 — Start here / Начни здесь
+# Motion Context alpha.7-code.1 — Start here / Начни здесь
 
 Motion Context is a local MCP server, not a standalone editor. It needs a local AI client with stdio MCP support and FFmpeg + ffprobe on PATH. The binary and sample are included; no Rust or Python is needed to use the packaged server. Install FFmpeg from https://ffmpeg.org/download.html if `ffmpeg -version` and `ffprobe -version` do not work.
 

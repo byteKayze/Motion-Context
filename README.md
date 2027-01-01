@@ -4,11 +4,13 @@
 [Русский](README.ru.md) · [Quality](docs/quality.md) · [Architecture](docs/architecture.md)
 </div>
 
-# Motion Context — 0.2.0-alpha.6
+# Motion Context — 0.2.0-alpha.7-code.1
 
 Free, local-first MCP server and portable skill for evidence-driven motion design and video editing. Russian and English search terms. No API key, account, model download, or network service is needed to run the server. A vision-capable MCP host is needed to inspect returned PNG images; a text-only host gets metadata and measurements, not visual understanding.
 
 ## Quick start
+
+> The source branch is a code-only preview with cancellation, FFmpeg single-frame compatibility and independently tested visual/review integrity fixes. The full alpha.7 research artifacts and new experimental weights are not included. Verified alpha.6 downloads below remain available until replacement packages pass CI.
 
 **[Watch the 14-second real demo](examples/live-demo/screen-demo.mp4)** — no installation required.
 

@@ -415,7 +415,7 @@ dependencies = [
 
 [[package]]
 name = "motion-mcp"
-version = "0.2.0-alpha.6"
+version = "0.2.0-alpha.7-code.1"
 dependencies = [
  "base64 0.22.1",
  "fontdue",
