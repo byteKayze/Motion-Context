@@ -69,6 +69,7 @@ jobs:
           /usr/bin/python3 tests/edit_smoke.py target/release/motion-mcp
           /usr/bin/python3 tests/independent_fixture_smoke.py target/release/motion-mcp --oracle tests/fixtures/oracle --skill tests/fixtures/skill
           /usr/bin/python3 tests/typography_smoke.py target/release/motion-mcp --fonts tests/fixtures/visual/fonts --cyrillic-font tests/fixtures/visual/fonts/ibm-plex-sans/IBMPlexSans_700Bold.ttf
+          /usr/bin/python3 tools/test-font-cache.py target/release/motion-mcp
           /usr/bin/python3 tests/advanced_mcp_smoke.py target/release/motion-mcp
           /usr/bin/python3 tests/vision_export_smoke.py target/release/motion-mcp --oracle tests/fixtures/oracle
           /usr/bin/python3 tests/visual_effects_smoke.py target/release/motion-mcp

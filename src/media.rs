@@ -550,8 +550,9 @@ impl Engine {
             if rows.len() > 6 {
                 return Err("at most 6 text layers".into());
             }
+            let mut font_cache = None;
             for row in rows {
-                p.texts.push(self.text_layer(row, &p)?);
+                p.texts.push(self.text_layer(row, &p, &mut font_cache)?);
             }
         }
         if p.layers.is_empty() && p.texts.is_empty() && p.ribbons.is_empty() {
@@ -562,7 +563,12 @@ impl Engine {
         }
         Ok(p)
     }
-    fn text_layer(&self, v: &Value, p: &Plan) -> R<TextLayer> {
+    fn text_layer(
+        &self,
+        v: &Value,
+        p: &Plan,
+        font_cache: &mut Option<TextFontCache>,
+    ) -> R<TextLayer> {
         object(
             v,
             &[
@@ -592,7 +598,7 @@ impl Engine {
             5 * 1024 * 1024,
         )?;
         let font_size = numeric(v, "font_size", 10.0, 180.0)?;
-        let (mask, mw, mh, minx, miny) = shape_text(&bytes, content, font_size)?;
+        let (mask, mw, mh, minx, miny) = shape_text(&bytes, content, font_size, font_cache)?;
         let start = integer(v, "start_ms", 0, p.duration)?;
         let end = integer(v, "end_ms", 0, p.duration)?;
         if start >= end {
@@ -2549,11 +2555,34 @@ struct TextLayer {
     reveal0: f64,
     reveal1: f64,
 }
+// Request-local, one-entry cache. Each layer still reads its bounded checked file;
+// only byte-identical input can reuse parsed raster data. Never retain across plans.
+struct TextFontCache {
+    bytes: Vec<u8>,
+    raster: fontdue::Font,
+}
 // HarfBuzz-compatible shaping, then rasterize each actual glyph once. Explicit baseline anchor.
-fn shape_text(data: &[u8], content: &str, px: f64) -> R<(Vec<u8>, usize, usize, i32, i32)> {
+fn shape_text(
+    data: &[u8],
+    content: &str,
+    px: f64,
+    cache: &mut Option<TextFontCache>,
+) -> R<(Vec<u8>, usize, usize, i32, i32)> {
     let face = rustybuzz::Face::from_slice(data, 0).ok_or("invalid font face")?;
-    let font = fontdue::Font::from_bytes(data, fontdue::FontSettings::default())
-        .map_err(|_| "unsupported font glyphs")?;
+    if !cache
+        .as_ref()
+        .is_some_and(|entry| entry.bytes.as_slice() == data)
+    {
+        // Drop the previous font before parsing a different one to bound memory.
+        *cache = None;
+        let raster = fontdue::Font::from_bytes(data, fontdue::FontSettings::default())
+            .map_err(|_| "unsupported font glyphs")?;
+        *cache = Some(TextFontCache {
+            bytes: data.to_vec(),
+            raster,
+        });
+    }
+    let font = &cache.as_ref().ok_or("font cache unavailable")?.raster;
     let mut b = rustybuzz::UnicodeBuffer::new();
     b.push_str(content);
     b.guess_segment_properties();
