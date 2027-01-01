@@ -82,6 +82,17 @@ jobs:
           /usr/bin/python3 tests/visual_quality_lumi_regression.py target/release/motion-mcp
           /usr/bin/python3 tests/review_gate_lumi_regression.py target/release/motion-mcp
           /usr/bin/python3 tools/review-gate/smoke.py --binary "$PWD/target/release/motion-mcp"
+          /usr/bin/python3 tools/review-gate/landmark_smoke.py --binary "$PWD/target/release/motion-mcp" --review-gate tools/review-gate/review_gate.py --out "$RUNNER_TEMP/landmark-smoke"
+          /usr/bin/python3 tools/review-gate/landmark_controls.py --fixture "$RUNNER_TEMP/landmark-smoke" --out "$RUNNER_TEMP/landmark-controls.json"
+          # Native optional HTTP proof uses only a generated silent loopback fixture.
+          cargo +1.101.0 test --locked --all-targets --features http-proof
+          cargo +1.101.0 build --release --locked --features http-proof
+          cargo +1.101.0 build --release --locked --manifest-path tools/http-proof/sdk-client/Cargo.toml
+          export MOTION_NATIVE_BINARY="$PWD/target/release/motion-mcp"
+          export MOTION_SDK_CLIENT="$PWD/tools/http-proof/sdk-client/target/release/motion-http-sdk-client-proof"
+          /usr/bin/python3 -B tools/http-proof/test_native_http.py
+          /usr/bin/python3 -B tools/http-proof/test_native_staging.py
+          /usr/bin/python3 -B tools/http-proof/test_native_sdk.py
           cd tools/local-vision-adapter
           cargo +1.101.0 build --release --locked
           /usr/bin/python3 tests/mock_e2e.py target/release/motion-local-vision
