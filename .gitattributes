@@ -1,0 +1,8 @@
+# GitHub Linguist describes the shipped application and functional tools.
+# Test harnesses, examples and their evidence are retained and explicitly excluded.
+# Do not reclassify Python as Rust or hide application/research source.
+tests/** -linguist-detectable
+examples/** -linguist-detectable
+**/tests/** -linguist-detectable
+**/fixtures/** -linguist-detectable
+**/evidence/** -linguist-detectable

@@ -1,7 +1,7 @@
 <div align="center">
 <img src="docs/assets/hero.png" alt="Motion Context — evidence-first motion design" width="100%">
 
-[Русский](README.ru.md) · [Quality](docs/quality.md) · [Architecture](docs/architecture.md)
+[Русский](README.ru.md) · [Quality](docs/quality.md) · [Architecture](docs/architecture.md) · [Contributors](CONTRIBUTORS.md)
 </div>
 
 # Motion Context — 0.2.0-alpha.7-code.1
@@ -41,6 +41,8 @@ This is an illustrative local MCP configuration; use your client's native settin
 ---
 
 ## Developer details and evidence
+
+**Implementation languages:** Rust is the MCP server and renderer. Python is used for research, test tooling, packaging and optional review/Blender workflows. GitHub’s language bar excludes explicitly auxiliary tests, fixtures, demo examples and evidence via `.gitattributes`; all remain in the repository. Functional Python tools are still counted.
 
 ## What works today
 
