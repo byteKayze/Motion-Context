@@ -15,6 +15,7 @@ Platform, exact revision and test limitations:
 ## Review checklist
 
 - [ ] Scope is narrow and documentation agrees with the implementation.
+- [ ] Source manifest covers the exact tracked tree (excluding itself) and all recorded SHA-256 values match.
 - [ ] Relevant regressions are tested; unavailable checks are explicitly marked.
 - [ ] No credentials, private media or unlicensed assets are included.
 - [ ] Changes to dependencies, data handling or permissions are documented.

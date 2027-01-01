@@ -16,7 +16,7 @@ Motion Context welcomes focused improvements to local video analysis, editing, r
 
    Follow [QA materialization](docs/qa-materialization.md) for the full pinned integration corpus. Include the exact command, platform and outcome; a test that did not run is not a pass.
 4. For media changes, attach only original or redistributable examples. Show actual decoded frames, timestamps and any remaining visual defects. For performance, compare identical inputs and report hardware, time and memory.
-5. Update the documentation and limitations together with the feature.
+5. Update the documentation and limitations together with the feature. Regenerate the root `SHA256SUMS` from the exact tracked source tree, excluding the manifest itself; verify coverage and hashes before submitting.
 
 Use the [security policy](SECURITY.md) for sensitive reports instead of public issues. Don't include credentials, private files or unauthorized media. Contributions must be compatible with the repository's [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE) licensing; identify any additional third-party obligations.
 
