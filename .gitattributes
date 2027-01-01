@@ -6,3 +6,6 @@ examples/** -linguist-detectable
 **/tests/** -linguist-detectable
 **/fixtures/** -linguist-detectable
 **/evidence/** -linguist-detectable
+
+# Source integrity manifests hash exact checked-out bytes on all platforms.
+* -text
