@@ -5,6 +5,7 @@ permissions:
 jobs:
   linux:
     runs-on: ubuntu-24.04
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -15,6 +16,11 @@ jobs:
           ref: c96e6652a335709df6913a94c25dd7236f19bd2e
           path: .qa-source
           persist-credentials: false
+      - name: Verify tracked-source integrity
+        run: |
+          python3 tools/verify-source-manifest.py
+          python3 tools/test-source-manifest.py
+          python3 tools/test-release-integrity.py
       - name: Materialize pinned QA files (not shipped)
         shell: bash
         run: |

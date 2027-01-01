@@ -18,6 +18,7 @@ jobs:
             binary: target/release/motion-mcp.exe
             executable: motion-mcp.exe
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -28,6 +29,12 @@ jobs:
           ref: c96e6652a335709df6913a94c25dd7236f19bd2e
           path: .qa-source
           persist-credentials: false
+      - name: Verify tracked-source integrity
+        shell: bash
+        run: |
+          python tools/verify-source-manifest.py
+          python tools/test-source-manifest.py
+          python tools/test-release-integrity.py
       - name: Materialize pinned QA files (not shipped)
         shell: bash
         run: |
