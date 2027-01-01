@@ -164,3 +164,7 @@ python3 tests/typography_smoke.py target/release/motion-mcp --fonts tests/fixtur
 ```
 
 The Python smoke tool creates short synthetic video and nonmusical diagnostic test signals, calls actual MCP stdio in both modes, decodes all output frames with FFmpeg, checks resolution, frame count, silence/no audio stream and decoded hash parity. External FFmpeg license obligations depend on the build you use. Source is MIT OR Apache-2.0; dependencies retain their own licenses. See `docs/architecture.md` for design choices, sources and roadmap.
+
+## Support the project
+
+If you would like to support Motion Context with Telegram Stars, contact [@ykKayze](https://t.me/ykKayze). This is a contact link, not an automatic payment page.
