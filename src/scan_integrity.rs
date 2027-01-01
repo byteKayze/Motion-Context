@@ -1,5 +1,6 @@
 //! Bounded exact SHA-256 checksums of decoded native-size rawvideo packets.
-//! Copy this standalone module into Motion Context; Engine must pass its validated local path.
+//! Engine supplies a validated local path and request-scoped cooperative cancellation.
+use crate::media::check_cancelled;
 use serde_json::{Value, json};
 use std::{
     fs,
@@ -30,6 +31,7 @@ fn bounded_read(r: impl Read, cap: usize) -> R<Vec<u8>> {
 }
 
 fn run(mut cmd: Command, stdout_cap: usize, timeout_s: u64, label: &str) -> R<Vec<u8>> {
+    check_cancelled()?;
     let mut child = cmd
         .stdin(Stdio::null())
         .stdout(Stdio::piped())
@@ -42,6 +44,11 @@ fn run(mut cmd: Command, stdout_cap: usize, timeout_s: u64, label: &str) -> R<Ve
     let read_err = thread::spawn(move || bounded_read(err, 256 * 1024));
     let began = Instant::now();
     let result = loop {
+        if let Err(e) = check_cancelled() {
+            let _ = child.kill();
+            let _ = child.wait();
+            break Err(e);
+        }
         match child.try_wait() {
             Ok(Some(s)) => break Ok(s),
             Ok(None) if began.elapsed() < Duration::from_secs(timeout_s) => {
@@ -59,9 +66,15 @@ fn run(mut cmd: Command, stdout_cap: usize, timeout_s: u64, label: &str) -> R<Ve
             }
         }
     };
-    let out = read_out.join().map_err(|_| "stdout reader failed")??;
-    let _ = read_err.join().map_err(|_| "stderr reader failed")??;
-    if !result?.success() {
+    // Join both pipe readers after reap, including on cancellation. Report
+    // the cancellation before interpreting a truncated decoder stream.
+    let out = read_out.join().map_err(|_| "stdout reader failed");
+    let err = read_err.join().map_err(|_| "stderr reader failed");
+    let status = result?;
+    let out = out??;
+    let _ = err??;
+    check_cancelled()?;
+    if !status.success() {
         return Err(format!(
             "{label} rejected input; FFmpeg must support passthrough, -enc_time_base demux and native rawvideo"
         ));

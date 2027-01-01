@@ -1,7 +1,7 @@
 //! Typed, local SFX-only mix and stream-copy mux. No external fetch or synthesis.
 use super::{
-    Engine, MAX_FILE, Output, R, TEMP_SEQ, audio_loudness, ffmpeg, integer, numeric, object,
-    parse_num, probe, run, string, text,
+    Engine, MAX_FILE, Output, R, TEMP_SEQ, audio_loudness, check_cancelled, ffmpeg, integer,
+    numeric, object, parse_num, probe, run, string, text,
 };
 use serde_json::{Value, json};
 use std::{
@@ -495,6 +495,7 @@ impl Engine {
         if self.path(output, true)? != dest {
             return Err("output path changed".into());
         }
+        check_cancelled()?;
         fs::hard_link(&out, &dest)
             .map_err(|_| "could not publish new output (possibly already exists)")?;
         Ok(text(

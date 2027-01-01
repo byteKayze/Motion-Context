@@ -117,7 +117,7 @@ impl ServerHandler for Server {
     async fn call_tool(
         &self,
         request: CallToolRequestParams,
-        _context: RequestContext<RoleServer>,
+        context: RequestContext<RoleServer>,
     ) -> Result<CallToolResponse, McpError> {
         if self.get_tool(&request.name).is_none() {
             return Err(McpError::new(
@@ -138,12 +138,16 @@ impl ServerHandler for Server {
         let engine = self.engine.clone();
         let name = request.name.into_owned();
         let args = Value::Object(request.arguments.unwrap_or_default());
-        // Keep protocol processing independent of synchronous media execution.
-        // Dropping the MCP future does not terminate a blocking operation; the
-        // media layer must impose its own bounded subprocess timeout.
+        // SDK cancellation is cooperative: keep the actual request token
+        // scoped to this blocking job, even if the async response is dropped.
+        // Media checks terminate a running child and prevent pre-commit publish.
+        let ct = context.ct;
         let result = tokio::task::spawn_blocking(move || {
             let _permit = permit;
-            engine.call(&name, args).and_then(encode_output)
+            media::with_cancellation(
+                move || ct.is_cancelled(),
+                || engine.call(&name, args).and_then(encode_output),
+            )
         })
         .await;
         Ok(match result {

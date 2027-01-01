@@ -447,6 +447,7 @@ pub(super) fn prepare_ribbons(
         let asset = image_layer::decode(&bytes, MAX_TILE_PIXELS)?;
         let mut pixels = Vec::new();
         for y in 0..h {
+            super::check_cancelled()?;
             for x in 0..w {
                 if let Some((s, v, coverage)) = r.geometry.uv(P(x as f64 + 0.5, y as f64 + 0.5)) {
                     if total + pixels.len() >= MAX_VISIBLE {

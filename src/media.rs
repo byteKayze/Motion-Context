@@ -13,12 +13,16 @@ mod visual_quality;
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
 use std::{
+    cell::RefCell,
     collections::HashSet,
     fs,
     io::{Read, Write},
     path::{Component, Path, PathBuf},
     process::{Child, Command, Stdio},
-    sync::atomic::{AtomicU64, Ordering},
+    sync::{
+        Arc,
+        atomic::{AtomicU64, Ordering},
+    },
     thread,
     time::{Duration, Instant},
 };
@@ -37,6 +41,40 @@ const MAX_DURATION: f64 = 600.0;
 const FORMATS: &str = "mov,matroska,webm,avi";
 static TEMP_SEQ: AtomicU64 = AtomicU64::new(0);
 
+// One SDK token per synchronous media job. Every call to run()/wait_child()
+// (including private helpers) sees the same request cancellation without a
+// global flag; restore it on every exit, including unwinding. Worker threads
+// spawned below explicitly inherit the checker when needed.
+type CancelCheck = Arc<dyn Fn() -> bool + Send + Sync>;
+thread_local! {
+    static CANCEL_CHECK: RefCell<Option<CancelCheck>> = const { RefCell::new(None) };
+}
+pub fn with_cancellation<T>(
+    check: impl Fn() -> bool + Send + Sync + 'static,
+    job: impl FnOnce() -> T,
+) -> T {
+    struct Restore(Option<CancelCheck>);
+    impl Drop for Restore {
+        fn drop(&mut self) {
+            CANCEL_CHECK.with(|slot| {
+                slot.replace(self.0.take());
+            });
+        }
+    }
+    let previous = CANCEL_CHECK.with(|slot| slot.replace(Some(Arc::new(check))));
+    let _restore = Restore(previous);
+    job()
+}
+fn current_cancel_check() -> Option<CancelCheck> {
+    CANCEL_CHECK.with(|slot| slot.borrow().clone())
+}
+pub(crate) fn check_cancelled() -> R<()> {
+    if CANCEL_CHECK.with(|slot| slot.borrow().as_ref().is_some_and(|check| check())) {
+        Err("media operation cancelled".into())
+    } else {
+        Ok(())
+    }
+}
 fn text(v: Value) -> Vec<Output> {
     vec![Output::Text(v.to_string())]
 }
@@ -430,6 +468,7 @@ impl Engine {
         Ok(p)
     }
     pub fn call(&self, name: &str, args: Value) -> R<Vec<Output>> {
+        check_cancelled()?;
         match name {
             "visual_quality" => self.visual_quality(&args),
             "probe_video" => {
@@ -752,6 +791,7 @@ impl Engine {
         let mut pngs = Vec::new();
         let mut total = 0usize;
         for (i, t) in times.iter().enumerate() {
+            check_cancelled()?;
             let ms = t.as_u64().ok_or("invalid time")?;
             if prev_ms.is_some_and(|p| ms <= p) {
                 return Err("requested timestamps must strictly increase".into());
@@ -815,10 +855,12 @@ impl Engine {
             return Err("source bytes changed during export".into());
         }
         let proof = json!({"source_sha256":source_digest,"source_path_relative":source,"frames":provenance,"note":"Exact source decoder PTS and exported PNG bytes. Local vision results are separate untrusted hypotheses."});
+        check_cancelled()?;
         fs::create_dir(&dest).map_err(|_| "could not create new frame export directory")?;
         let mut created = Vec::new();
         let result = (|| -> R<()> {
             for (name, png) in pngs {
+                check_cancelled()?;
                 let p = dest.join(name);
                 let mut f = fs::OpenOptions::new()
                     .write(true)
@@ -832,6 +874,7 @@ impl Engine {
                 ("provenance.json", proof),
                 ("frame-manifest.json", manifest),
             ] {
+                check_cancelled()?;
                 let p = dest.join(name);
                 let mut f = fs::OpenOptions::new()
                     .write(true)
@@ -845,7 +888,9 @@ impl Engine {
                 )
                 .map_err(|_| "could not write manifest")?;
             }
-            Ok(())
+            // Cancellation during the export writes must remove our newly
+            // created files; after successful completion, do not roll back.
+            check_cancelled()
         })();
         if let Err(e) = result {
             for p in created {
@@ -1605,6 +1650,7 @@ impl Engine {
         let mut total = 0u64;
         let mut total_pixels = 0u64;
         for clip in clips {
+            check_cancelled()?;
             object(clip, &["path", "start_ms", "duration_ms"])?;
             let p = self.path(string(clip, "path")?, false)?;
             let start = integer(clip, "start_ms", 0, 600000)?;
@@ -1728,6 +1774,7 @@ impl Engine {
             {
                 return Err("cut output did not match expected frame count or format".into());
             }
+            check_cancelled()?;
             fs::hard_link(&tmp, &dest)
                 .map_err(|_| "could not publish new output (possibly already exists)")?;
             Ok(
@@ -1739,6 +1786,7 @@ impl Engine {
         Ok(text(result?))
     }
     fn render(&self, plan: &Plan, dest: &Path) -> R<Value> {
+        check_cancelled()?;
         let parent = dest.parent().ok_or("output parent")?;
         let temp = loop {
             let name = format!(
@@ -1798,6 +1846,7 @@ impl Engine {
             let stdin = child.stdin.take().ok_or("missing encoder stdin")?;
             let stderr = child.stderr.take().ok_or("missing encoder stderr")?;
             let job = plan.clone();
+            let cancel = current_cancel_check();
             let writer = thread::spawn(move || -> R<()> {
                 let mut pipe = std::io::BufWriter::new(stdin);
                 let mut rgb = vec![0u8; job.width as usize * job.height as usize * 3];
@@ -1805,6 +1854,9 @@ impl Engine {
                 // shutter retains the original one-pass memory and pixel path.
                 let mut exposure = job.exposure_buffer(rgb.len());
                 for i in 0..job.frames() {
+                    if cancel.as_ref().is_some_and(|check| check()) {
+                        return Err("media operation cancelled".into());
+                    }
                     job.frame_into(i, &mut rgb, &mut exposure);
                     pipe.write_all(&rgb).map_err(|_| "encoder input failed")?
                 }
@@ -1834,6 +1886,10 @@ impl Engine {
             {
                 return Err("output metadata does not match plan".into());
             }
+            // Commit boundary: if cancellation was already observed, never
+            // publish. An already committed unrelated/existing file is not
+            // removed if the notification arrives after publication.
+            check_cancelled()?;
             // hard_link is atomic create-if-absent, unlike a check followed by rename.
             fs::hard_link(&tmp, dest)
                 .map_err(|_| "could not publish new output (possibly already exists)")?;
@@ -2040,6 +2096,11 @@ fn bounded(mut r: impl Read, cap: usize) -> R<Vec<u8>> {
 fn wait_child(child: &mut Child, timeout: Duration) -> R<std::process::ExitStatus> {
     let start = Instant::now();
     loop {
+        if let Err(e) = check_cancelled() {
+            let _ = child.kill();
+            let _ = child.wait();
+            return Err(e);
+        }
         match child.try_wait() {
             Ok(Some(s)) => return Ok(s),
             Ok(None) => {}
@@ -2063,6 +2124,7 @@ fn run(
     stderr_cap: usize,
     timeout: Duration,
 ) -> R<(Vec<u8>, Vec<u8>)> {
+    check_cancelled()?;
     let mut child = c
         .stdin(Stdio::null())
         .stdout(Stdio::piped())
@@ -2074,9 +2136,13 @@ fn run(
     let a = thread::spawn(move || bounded(out, stdout_cap));
     let b = thread::spawn(move || bounded(err, stderr_cap));
     let status = wait_child(&mut child, timeout);
-    let out = a.join().map_err(|_| "stdout reader failed")??;
-    let err = b.join().map_err(|_| "stderr reader failed")??;
-    if !status?.success() {
+    let out = a.join().map_err(|_| "stdout reader failed");
+    let err = b.join().map_err(|_| "stderr reader failed");
+    let status = status?;
+    let out = out??;
+    let err = err??;
+    check_cancelled()?;
+    if !status.success() {
         return Err("local media decoder rejected input".into());
     }
     Ok((out, err))
@@ -2499,6 +2565,7 @@ fn shape_text(data: &[u8], content: &str, px: f64) -> R<(Vec<u8>, usize, usize, 
     let (mut min_x, mut min_y, mut max_x, mut max_y) = (i32::MAX, i32::MAX, i32::MIN, i32::MIN);
     let mut glyph_area = 0usize;
     for (g, pos) in shaped.glyph_infos().iter().zip(shaped.glyph_positions()) {
+        check_cancelled()?;
         let id = u16::try_from(g.glyph_id).map_err(|_| "glyph ID out of range")?;
         if id == 0 || id >= font.glyph_count() {
             return Err("font missing shaped glyph; select a suitable explicit font".into());
@@ -3055,6 +3122,7 @@ fn fingerprint(p: &Path) -> R<String> {
     let mut buf = [0u8; 65536];
     let mut len = 0u64;
     loop {
+        check_cancelled()?;
         let n = r.read(&mut buf).map_err(|_| "source read failed")?;
         if n == 0 {
             break;
@@ -3818,5 +3886,38 @@ mod temporal_motion_tests {
         );
         high["motion_blur"]["shutter_angle"] = json!(0);
         assert!(Plan::parse(&high).is_ok());
+    }
+}
+
+#[cfg(test)]
+mod cancellation_scope_tests {
+    use super::*;
+    use std::sync::atomic::AtomicBool;
+
+    #[test]
+    fn pre_cancel_prevents_spawn_and_scope_resets() {
+        assert!(check_cancelled().is_ok());
+        let flag = Arc::new(AtomicBool::new(true));
+        let changed = flag.clone();
+        let err = with_cancellation(
+            move || flag.load(Ordering::Acquire),
+            || {
+                // A nonexistent child proves spawn is not attempted.
+                let cmd = Command::new("nonexistent-motion-cancellation-test-command");
+                let err = run(cmd, 1024, 1024, Duration::from_secs(1)).err().unwrap();
+                changed.store(false, Ordering::Release);
+                assert!(check_cancelled().is_ok());
+                with_cancellation(|| true, || assert!(check_cancelled().is_err()));
+                assert!(check_cancelled().is_ok());
+                err
+            },
+        );
+        assert_eq!(err, "media operation cancelled");
+        assert!(check_cancelled().is_ok());
+        let _ = std::panic::catch_unwind(|| with_cancellation(|| true, || panic!("test unwind")));
+        assert!(
+            check_cancelled().is_ok(),
+            "cancel scope must reset on unwind"
+        );
     }
 }
