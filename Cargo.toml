@@ -19,3 +19,20 @@ fontdue = "=0.9.5"
 rustybuzz = "=0.20.1"
 
 png = "=0.18.1"
+
+[features]
+http-proof = ["rmcp/transport-streamable-http-server", "dep:axum", "dep:subtle", "tokio/net", "dep:libc"]
+
+[dependencies.axum]
+version = "=0.8.9"
+optional = true
+default-features = false
+features = ["http1", "tokio"]
+
+[dependencies.subtle]
+version = "=2.6.1"
+optional = true
+
+[dependencies.libc]
+version = "=0.2.192"
+optional = true

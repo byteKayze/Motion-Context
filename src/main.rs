@@ -1,4 +1,6 @@
 //! Local MCP server. All protocol traffic is managed by the official rmcp SDK.
+#[cfg(feature = "http-proof")]
+mod http_proof;
 mod knowledge;
 mod media;
 mod scan_integrity;
@@ -22,6 +24,7 @@ const PNG_SIGNATURE: &[u8] = b"\x89PNG\r\n\x1a\n";
 const MAX_RESULT_BYTES: usize = 12 * 1024 * 1024;
 const MAX_RESULT_BLOCKS: usize = 32;
 
+#[derive(Clone)]
 struct Server {
     engine: Arc<media::Engine>,
     tools: Vec<Tool>,
@@ -173,16 +176,45 @@ fn parse_root() -> Result<PathBuf, String> {
     Ok(root)
 }
 
-#[tokio::main]
-async fn main() {
-    if let Err(e) = run().await {
+fn main() {
+    if let Err(e) = entry() {
         // stdout is reserved for MCP JSON-RPC messages, never diagnostics.
         eprintln!("{e}");
         std::process::exit(1);
     }
 }
 
+fn entry() -> Result<(), String> {
+    #[cfg(feature = "http-proof")]
+    {
+        let args: Vec<_> = std::env::args_os().skip(1).collect();
+        if args.first().is_some_and(|x| x == "--http-proof-worker") {
+            if args.len() != 4 {
+                return Err("Invalid worker invocation".into());
+            }
+            // No Tokio runtime or worker threads are created before resource caps.
+            return http_proof::worker_entry(
+                PathBuf::from(&args[1]),
+                args[2].to_str().ok_or("Invalid worker name")?,
+                args[3].to_str().ok_or("Invalid worker arguments")?,
+            );
+        }
+    }
+    run()
+}
+
+#[tokio::main]
 async fn run() -> Result<(), String> {
+    #[cfg(feature = "http-proof")]
+    {
+        let args: Vec<_> = std::env::args_os().skip(1).collect();
+        if args.first().is_some_and(|x| x == "--http-proof") {
+            if args.len() != 2 {
+                return Err("Usage: motion-mcp --http-proof <synthetic fixture directory>".into());
+            }
+            return http_proof::serve(PathBuf::from(&args[1])).await;
+        }
+    }
     let root = parse_root()?;
     let engine = media::Engine::new(&root)?;
     let server = Server::new(engine)?;
