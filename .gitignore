@@ -7,3 +7,7 @@ __pycache__/
 *.private.json
 /private/
 /references-private/
+
+/dist/
+*.orig
+*.rej

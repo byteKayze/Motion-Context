@@ -8,6 +8,38 @@
 
 Free, local-first MCP server and portable skill for evidence-driven motion design and video editing. Russian and English search terms. No API key, account, model download, or network service is needed to run the server. A vision-capable MCP host is needed to inspect returned PNG images; a text-only host gets metadata and measurements, not visual understanding.
 
+## Quick start
+
+**[Watch the 14-second real demo](examples/live-demo/screen-demo.mp4)** — no installation required.
+
+1. Open **[Downloads / Releases](https://github.com/byteKayze/Motion-Context/releases)** and unpack the package for your OS, when available. It includes the executable and a sample video. You do not need Rust for a prebuilt package. If your platform has no verified download, see [Build from source](#build-from-source).
+2. Install [FFmpeg](https://ffmpeg.org/download.html) with `ffmpeg` and `ffprobe` on your PATH. In your local MCP-enabled client's settings, add the executable as a **stdio** server. Use the actual absolute paths to the unpacked executable and the existing `project` folder.
+3. Restart or reload the client. Ask: **“Use Motion Context to analyse example.mp4. Give me the duration, frame rate, three actual frames and the main motion changes.”** The packaged example lives in `project/`; you can replace it with an authorized working copy of your own video.
+
+<details>
+<summary>Copyable example configuration (Windows / Linux)</summary>
+
+Windows (adjust paths):
+
+```json
+{"mcpServers":{"motion-context":{"command":"C:/MotionContext/motion-mcp.exe","args":["--root","C:/MotionContext/project"]}}}
+```
+
+Linux (adjust paths):
+
+```json
+{"mcpServers":{"motion-context":{"command":"/home/me/MotionContext/motion-mcp","args":["--root","/home/me/MotionContext/project"]}}}
+```
+
+This is an illustrative local MCP configuration; use your client's native settings. When connected, `tools/list` should show 23 tools in alpha.6. A text-only client gets measurements, not automatic image vision. The server itself is free and local; the chosen AI client may have separate charges. It is not a standalone video editor.
+</details>
+
+**For more:** [repeat the real demo](examples/live-demo/README.md) · [original video example](examples/sprocket/README.md) · [advanced / developer documentation](#developer-details-and-evidence).
+
+---
+
+## Developer details and evidence
+
 ## What works today
 
 | Capability | Evidence |
@@ -34,7 +66,7 @@ Actual decoded individual frames from the original render, not generated cover a
 
 **Own object events:** [16,944 learned parameters, explicit color-coded two-target scope, reproducible training and 192-clip heldout](tools/object-vision/README.md). Not general image or video understanding.
 
-## Quick start
+## Build from source
 
 Install Rust (the build was tested with 1.101.0) and FFmpeg + ffprobe on PATH, with PNG decoding/encoding and a `libx264` encoder. FFmpeg is an external dependency, not bundled. Python 3 + Pillow/NumPy are only for test utilities.
 
