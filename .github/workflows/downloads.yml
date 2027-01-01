@@ -1,6 +1,25 @@
 name: build-verified-downloads
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/downloads.yml'
+      - '.gitattributes'
+      - '.cargo/**'
+      - 'build.rs'
+      - 'Cargo.toml'
+      - 'Cargo.lock'
+      - 'src/**'
+      - 'assets/**'
+      - 'tools/package-download.py'
+      - 'tools/release-notices/**'
+      - 'tools/verify-release-notices.py'
+      - 'tools/test-release*.py'
+      - 'tools/verify-source-manifest.py'
+      - 'tools/test-source-manifest.py'
+      - 'docs/start-here.md'
+      - 'examples/original-title.mp4'
+      - 'LICENSE-*'
 permissions:
   contents: read
 jobs:
