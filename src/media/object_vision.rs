@@ -27,8 +27,9 @@ struct Candidates {
     cap: usize,
     area: u64,
     complete: bool,
+    single_frame: bool,
 }
-fn decode(engine: &Engine, args: &Value, time_key: &str) -> R<Candidates> {
+fn decode(engine: &Engine, args: &Value, time_key: &str, single_frame: bool) -> R<Candidates> {
     let path = engine.path(string(args, "path")?, false)?;
     let meta = probe(&path)?;
     let start = integer(args, time_key, 0, 600000)?;
@@ -41,22 +42,19 @@ fn decode(engine: &Engine, args: &Value, time_key: &str) -> R<Candidates> {
     let h = meta["video"]["height"]
         .as_u64()
         .ok_or("source height unavailable")?;
-    let (cap, area) = motion_selector::candidate_cap(w, h)?;
-    if cap == 0 {
+    let (window_cap, area) = motion_selector::candidate_cap(w, h)?;
+    let cap = if single_frame { 1 } else { window_cap };
+    if window_cap == 0 {
         return Err("candidate pixel budget too small".into());
     }
     let mut c = ffmpeg("info");
-    c.args([
-        "-copyts",
-        "-ss",
-        &format!("{:.3}", start as f64 / 1000.),
-        "-t",
-        "1.5",
-        "-threads",
-        "1",
-        "-i",
-    ])
-    .arg(path);
+    c.args(["-copyts", "-ss", &format!("{:.3}", start as f64 / 1000.)]);
+    // Single-image inference needs only the first actual frame. A temporal
+    // window cap or a long gap before the next frame is not an image failure.
+    if !single_frame {
+        c.args(["-t", "1.5"]);
+    }
+    c.args(["-threads", "1", "-i"]).arg(path);
     c.args([
         "-map",
         "0:v:0",
@@ -82,8 +80,9 @@ fn decode(engine: &Engine, args: &Value, time_key: &str) -> R<Candidates> {
         return Err("invalid object-model candidate RGB bytes".into());
     }
     let count = data.len() / FRAME_BYTES;
-    // Full cap is conservatively incomplete; no inference or misleading PTS.
-    if count == cap {
+    // Full *temporal* cap is conservatively incomplete. One frame is the
+    // complete result for a single-image request, not a truncated video window.
+    if !single_frame && count == cap {
         return Ok(Candidates {
             data,
             pts: vec![],
@@ -91,6 +90,7 @@ fn decode(engine: &Engine, args: &Value, time_key: &str) -> R<Candidates> {
             cap,
             area,
             complete: false,
+            single_frame,
         });
     }
     let stamps = exact_model_stamps(&log, count, area)?;
@@ -123,6 +123,7 @@ fn decode(engine: &Engine, args: &Value, time_key: &str) -> R<Candidates> {
         cap,
         area,
         complete: true,
+        single_frame,
     })
 }
 /// Select each actual source frame nearest a first-frame anchored 1/12s grid.
@@ -153,14 +154,15 @@ fn base(c: &Candidates, kind: &str) -> Value {
     json!({"model":"Own Vision Events RGB v3","trained_parameters":16944,"weights_sha256":SHA,
  "scope":model::SUPPORTED_SCOPE,"task":kind,"review_required":true,"trust":model::TRUST,
  "input_format":"RGB24 normalized 64x48","decoded_frames":c.data.len()/FRAME_BYTES,
- "candidate_frame_cap":c.cap,"candidate_window_ms":WINDOW_MS,"candidate_window_complete":c.complete,
+ "candidate_frame_cap":c.cap,"candidate_window_ms":if c.single_frame { Value::Null } else { json!(WINDOW_MS) },"candidate_window_complete":c.complete,
+ "candidate_window_mode":if c.single_frame { "first_frame_search" } else { "bounded_temporal_window" },
  "candidate_source_pixel_budget":motion_selector::SOURCE_PIXEL_BUDGET,"candidate_source_frame_pixels":c.area,
  "candidate_timeline":c.timeline,"source_timeline":[],"selected_frames":0,"caution":CAVEAT})
 }
 pub(super) fn video(engine: &Engine, args: &Value) -> R<Vec<Output>> {
     object(args, &["path", "start_ms", "scope"])?;
     let s = scope(args)?;
-    let c = decode(engine, args, "start_ms")?;
+    let c = decode(engine, args, "start_ms", false)?;
     let mut out = base(&c, "ordered_object_event");
     out["labels"] = json!(model::EVTL);
     out["label"] = json!("unknown_mixed");
@@ -215,7 +217,7 @@ pub(super) fn video(engine: &Engine, args: &Value) -> R<Vec<Output>> {
 pub(super) fn frame(engine: &Engine, args: &Value) -> R<Vec<Output>> {
     object(args, &["path", "time_ms", "scope"])?;
     let s = scope(args)?;
-    let c = decode(engine, args, "time_ms")?;
+    let c = decode(engine, args, "time_ms", true)?;
     let mut out = base(&c, "single_object_state");
     out["labels"] = json!(model::IMGL);
     out["label"] = json!("ambiguous");

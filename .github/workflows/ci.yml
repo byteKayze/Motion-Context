@@ -40,6 +40,7 @@ jobs:
           /usr/bin/python3 tests/motion_model_rgb_smoke.py target/release/motion-mcp
           /usr/bin/python3 tests/motion_model_roi_smoke.py target/release/motion-mcp
           /usr/bin/python3 tests/object_vision_smoke.py target/release/motion-mcp
+          /usr/bin/python3 tests/object_single_frame_regression.py target/release/motion-mcp
           /usr/bin/python3 tests/visual_quality_smoke.py target/release/motion-mcp
           /usr/bin/python3 tools/review-gate/smoke.py --binary "$PWD/target/release/motion-mcp"
           cd tools/local-vision-adapter
