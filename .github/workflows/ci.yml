@@ -21,6 +21,7 @@ jobs:
           python3 tools/verify-source-manifest.py
           python3 tools/test-source-manifest.py
           python3 tools/test-release-integrity.py
+          python3 tools/test-release-notices.py
       - name: Materialize pinned QA files (not shipped)
         shell: bash
         run: |
@@ -59,6 +60,10 @@ jobs:
           cargo +1.101.0 fmt --all -- --check
           cargo +1.101.0 test --release --locked --manifest-path tools/optional-blender/motion-blender-0.1.0/Cargo.toml
           cargo +1.101.0 test --locked
+          cargo +1.101.0 tree --locked --target x86_64-unknown-linux-gnu --edges normal,build --prefix none --format '{p}' > "$RUNNER_TEMP/notice-linux.tree"
+          cargo +1.101.0 tree --locked --target x86_64-pc-windows-msvc --edges normal,build --prefix none --format '{p}' > "$RUNNER_TEMP/notice-windows.tree"
+          python3 tools/verify-release-notices.py tools/release-notices/linux-x64.zip "$RUNNER_TEMP/notice-linux.tree" linux-x64
+          python3 tools/verify-release-notices.py tools/release-notices/windows-x64.zip "$RUNNER_TEMP/notice-windows.tree" windows-x64
           cargo +1.101.0 build --release --locked
           /usr/bin/python3 tests/real_media_smoke.py target/release/motion-mcp
           /usr/bin/python3 tests/edit_smoke.py target/release/motion-mcp

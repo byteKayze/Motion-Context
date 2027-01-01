@@ -13,7 +13,7 @@ def check(cond,label):
     if not cond: raise AssertionError(label)
     print("PASS",label)
 def run(platform,binary,out):
-    return subprocess.run([sys.executable,str(ROOT/'tools/package-download.py'),'--platform',platform,'--binary',str(binary),'--output',str(out)],capture_output=True,timeout=60)
+    return subprocess.run([sys.executable,str(ROOT/'tools/package-download.py'),'--platform',platform,'--binary',str(binary),'--output',str(out),'--notice-bundle',str(ROOT/'tools/release-notices'/f'{platform}.zip'),'--notice-tree',str(ROOT/'tools/release-notices'/f'{platform}.tree')],capture_output=True,timeout=60)
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def pe_fixture(machine=0x8664):
     # Format-only fixture: not runnable, not a release.
@@ -42,7 +42,7 @@ with tempfile.TemporaryDirectory(prefix='motion-package-test-') as name:
         old=digest(archive)
         check(run(platform,source,a).returncode!=0 and digest(archive)==old,title+' no overwrite')
         if suffix=='.zip':
-            with zipfile.ZipFile(archive) as z:check(z.testzip() is None and len(z.namelist())==6,title+' CRC/members')
+            with zipfile.ZipFile(archive) as z:check(z.testzip() is None and len(z.namelist())==7,title+' CRC/members')
         else:
-            with tarfile.open(archive) as t:check(all(m.isfile() for m in t.getmembers()) and len(t.getmembers())==6,title+' regular members')
+            with tarfile.open(archive) as t:check(all(m.isfile() for m in t.getmembers()) and len(t.getmembers())==7,title+' regular members')
 print('Synthetic fixture assertions completed; PE is not native Windows execution.')

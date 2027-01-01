@@ -9,6 +9,7 @@ import shutil
 import tarfile
 import tempfile
 import zipfile
+import importlib.util
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -97,6 +98,8 @@ def main():
     p.add_argument("--platform", choices=("linux-x64", "windows-x64"), required=True)
     p.add_argument("--binary", type=Path, required=True)
     p.add_argument("--output", type=Path, required=True)
+    p.add_argument("--notice-bundle", type=Path, required=True)
+    p.add_argument("--notice-tree", type=Path, required=True)
     args = p.parse_args()
     if args.binary.is_symlink():
         raise SystemExit("refusing symlink release binary")
@@ -107,6 +110,15 @@ def main():
         validate_binary(binary, args.platform)
     except (OSError, ValueError, struct.error) as e:
         raise SystemExit(f"binary preflight failed: {e}")
+    try:
+        if args.notice_bundle.is_symlink() or args.notice_tree.is_symlink():
+            raise ValueError("refusing symlink notice inputs")
+        spec = importlib.util.spec_from_file_location("verify_release_notices", ROOT / "tools/verify-release-notices.py")
+        notice_verifier = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(notice_verifier)
+        notice_verifier.verify(args.notice_bundle, args.notice_tree, args.platform)
+    except (OSError, ValueError, KeyError, zipfile.BadZipFile) as e:
+        raise SystemExit(f"notice preflight failed: {e}")
     out = args.output.resolve()
     out.mkdir(parents=True, exist_ok=True)
     name = "Motion-Context-alpha7-code1-" + args.platform
@@ -125,6 +137,8 @@ def main():
         for filename in ("LICENSE-MIT", "LICENSE-APACHE"):
             shutil.copyfile(ROOT / filename, base / filename)
         shutil.copyfile(ROOT / "docs/start-here.md", base / "START-HERE.md")
+        shutil.copyfile(args.notice_bundle, base / "THIRD-PARTY-NOTICES.zip")
+        notice_verifier.verify(base / "THIRD-PARTY-NOTICES.zip", args.notice_tree, args.platform)
         shutil.copyfile(ROOT / "examples/original-title.mp4", base / "project/example.mp4")
         files = sorted(x for x in base.rglob("*") if x.is_file())
         manifest = {f.relative_to(base).as_posix(): sha(f) for f in files}
