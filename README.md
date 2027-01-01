@@ -167,4 +167,4 @@ The Python smoke tool creates short synthetic video and nonmusical diagnostic te
 
 ## Support the project
 
-If you would like to support Motion Context with Telegram Stars, contact [@ykKayze](https://t.me/ykKayze). This is a contact link, not an automatic payment page.
+A verified project support page will be linked here when available.
